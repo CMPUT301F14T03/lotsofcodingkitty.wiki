@@ -23,3 +23,5 @@ Brief Use Case Description Table
 |Attach picture to comments, questions and answers|Allows the author to attach pictures to questions, answers and comments
 |Device saves questions asked|The local device must remember all questions that the author has asked
 |Ensure pictures are < 64KB|Allows the sysadmin to check and ensure that pictures are of appropriate size (<64kb)
+  
+As described by the project specs as of: October 3, 2014
