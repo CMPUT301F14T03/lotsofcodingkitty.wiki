@@ -25,4 +25,4 @@ Textual Use Case Model
 |Device saves questions asked|Author
 |Ensure pictures are < 64KB|Sysadmin
   
-As described by the project specs as of: October 3, 2014
+As described by the project specs as of: *October 3, 2014*
