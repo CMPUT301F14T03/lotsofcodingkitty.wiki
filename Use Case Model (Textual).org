@@ -1,22 +1,22 @@
 Textual Use Case Model
 |**Use Case** |**External Actor**
 |Browse questions|User
-|View questions	|User
-|View answers|User
-|View by upvotes|User
-|View number of answers to a question|User
-|View cached questions and answers|User
-|View favorites|User
-|Upvote question|User
-|Upvote answers|User
-|Sort questions by date|User
-|Sort questions by picture|User
-|Sort questions by score|User
-|Search|User
-|Save read questions and answers to local memory|User
-|Cache read questions and answers|User
-|Mark questions as favorite and save to local drive|User
-|View newest comment by default|User
+|View questions	|User, Author
+|View answers|User, Author
+|View by upvotes|User, Author
+|View number of answers to a question|User, Author
+|View cached questions and answers|User, Author
+|View favorites|User, Author
+|Upvote question|User, Author
+|Upvote answers|User, Author
+|Sort questions by date|User, Author
+|Sort questions by picture|User, Author
+|Sort questions by score|User, Author
+|Search|User, Author
+|Save read questions and answers to local memory|User, Author
+|Cache read questions and answers|User, Author
+|Mark questions as favorite and save to local drive|User, Author
+|View newest comment by default|User, Author
 |Write comments, questions and answers offline|Author
 |Push comments, questions and answers when connected|Author
 |Write comments, questions and answers|Author
