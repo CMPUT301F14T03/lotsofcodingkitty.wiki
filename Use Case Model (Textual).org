@@ -1,6 +1,6 @@
 Textual Use Case Model
 |**Use Case** |**External Actor**
-|Browse questions|User
+|Browse questions|User, Author
 |View questions	|User, Author
 |View answers|User, Author
 |View by upvotes|User, Author
