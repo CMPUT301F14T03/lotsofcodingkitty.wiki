@@ -1,0 +1,26 @@
+Textual Use Case Model
+|**Use Case** |**External Actor**
+|Browse questions|User
+|View questions	|User
+|View answers|User
+|View by upvotes|User
+|View number of answers to a question|User
+|View cached questions and answers|User
+|View favorites|User
+|Upvote question|User
+|Upvote answers|User
+|Sort questions by date|User
+|Sort questions by picture|User
+|Sort questions by score|User
+|Search|User
+|Save read questions and answers to local memory|User
+|Cache read questions and answers|User
+|Mark questions as favorite and save to local drive|User
+|View newest comment by default|User
+|Write comments, questions and answers offline|Author
+|Push comments, questions and answers when connected|Author
+|Write comments, questions and answers|Author
+|Set username|Author
+|Attach picture to comments, questions and answers|Author
+|Device saves questions asked|Author
+|Ensure pictures are < 64KB|Sysadmin
