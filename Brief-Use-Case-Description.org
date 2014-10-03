@@ -1,0 +1,25 @@
+Brief Use Case Description Table
+|**Use Case**|**Brief Use Case Description**
+|Browse questions|Allows the user to view at a list of questions
+|View questions|Allows the user to select a question and view the body of the question
+|View answers|Allows the user to select  an answer and view the body of the answer
+|View by upvotes|Allows the user to view the most  upvoted questions and  answers
+|View number of answers to a question|Allows  the user to see the number of answers to any one question
+|View cached questions and answers|Allows the user to view questions and answers saved to local cache when offline
+|View favorites|Allows the user to view favorited questions and answers while online and offline 
+|Upvote question|Allows the user to increase the rating of a question
+|Upvote answers|Allows the user to increase the rating of an answer
+|Sort questions by date|Allows the user to sort a list of questions by the date they were posted
+|Sort questions by picture|Allows the user to sort a list of questions based of whether there is a picture or not
+|Sort questions by score|Allows the user to sort a list of questions by overall score
+|Search|Allows the user to search for a particular question or answer
+|Cache read questions and answers|Allows the user save read questions/answers and questions/answers marked as read to be automatically saved to local cache
+|Mark questions as favorite and save to local drive|Allows user to select favorites (and the associated replies) and have them auto-save to local device for later access 
+|View newest comment by default|Default setting: newest comments are shown first
+|Write comments, questions and answers offline|Allows the author to write and save questions, answers and comments while offline
+|Push comments, questions and answers when connected|Allows the author to push saved questions, answers and comments written while offline to the server when connectivity is restored 
+|Write comments, questions and answers|Allows the author to write questions, answers and comments (online)
+|Set username|Allows the author to choose an alias that is used when posting
+|Attach picture to comments, questions and answers|Allows the author to attach pictures to questions, answers and comments
+|Device saves questions asked|The local device must remember all questions that the author has asked
+|Ensure pictures are < 64KB|Allows the sysadmin to check and ensure that pictures are of appropriate size (<64kb)
