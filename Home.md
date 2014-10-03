@@ -5,7 +5,7 @@ Welcome to the lotsofcodingkitty wiki!
 ##Terminology
 A **_user_** is defined as a person who can use and operate the application. The user is able to view questions, answers and replies posted and can upvote them. The user, however, cannot post questions, answers, or replies.
 
-An **_author_** is defined as a person who can use and operate the application. The author is able to view questions, answers and replies posted and can upvote them. The author must have a unique username and password, and he is able to post questions, answers, and replies.  **_An author is also a user; has access to all the  functions and permissions that a user has_**
+An **_author_** is defined as a person who can use and operate the application. The author is able to view questions, answers and replies posted and can upvote them. The author must have a unique username and password, and he is able to post questions, answers, and replies.  **_An author is also a user; has access to all the  functions and permissions that a user has._**
 
 A **_system admin_** maintains and monitors resource uses. In this application, the system admin will ensure a picture posted on a question/answer will not exceed 64kb.
 
