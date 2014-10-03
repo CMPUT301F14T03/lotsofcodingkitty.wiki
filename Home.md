@@ -9,7 +9,7 @@ An **_author_** is defined as a person who can use and operate the application. 
 
 A **_system admin_** maintains and monitors resource uses. In this application, the system admin will ensure a picture posted on a question/answer will not exceed 64kb.
 
-A **_reply_** is a response to a question or answer. Replies are written by authors and can only contain text and cannot be upvoted.
+A **_comment_** is a response to a question or answer. Replies are written by authors and can only contain text and cannot be upvoted.
 
 An **_answer_** is a response to a question. Answers are written by authors and can contain both text and pictures, and answers can be upvoted.
 
