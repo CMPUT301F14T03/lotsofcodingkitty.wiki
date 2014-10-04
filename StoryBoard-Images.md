@@ -8,4 +8,4 @@
 
 [StoryBoard: Response Dialog](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeR05MZk42WUxhNlk/view?usp=sharing)
 
-[Login and Signup Activity](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkedFVZdnpSRXZEaHM/view?usp=sharing)
+[StoryBoard: Login and Signup Activity](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkedFVZdnpSRXZEaHM/view?usp=sharing)
