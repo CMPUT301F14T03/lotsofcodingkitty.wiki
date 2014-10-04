@@ -3,3 +3,5 @@
 [StoryBoard: Question Activity - no pic](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNked3Y5ZkF1YUdxQ0U/view?usp=sharing)
 
 [StoryBoard: Question Activity - has pic](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeZC1ubGRvZDRYTVU/view?usp=sharing)
+
+[StoryBoard: App menus](https://www.lucidchart.com/invitations/accept/6b76eb44-5bdd-4486-992f-fc9053d067bd)
