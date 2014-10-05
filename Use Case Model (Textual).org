@@ -14,15 +14,15 @@ Textual Use Case Model
 |12|Sort questions by score|User, Author
 |13|Search|User, Author
 |14|Cache read questions and answers|User, Author
-|15|Mark questions as favorite and save to local drive|User, Author
+|15|Mark questions as favorite and save to local drive|User, Author --> carly
 |16|View newest comment by default|User, Author
 |17|Write comments, questions and answers offline|Author
 |18|Push comments, questions and answers when connected|Author
 |19|Write comments, questions and answers|Author
-|20|Set username|Author
-|21|Attach picture to comments, questions and answers|Author
-|22|Device saves questions asked|Author
-|23|Ensure pictures are < 64KB|Sysadmin
+|20|Set username|Author --> eric
+|21|Attach picture to comments, questions and answers|Author --> dominique
+|22|Device saves questions asked|Author --> meee
+|23|Ensure pictures are < 64KB|Sysadmin ---> josh
 
 Josh added this:
 |Author should be able to set a profile picture|Author
