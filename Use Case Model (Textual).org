@@ -1,28 +1,30 @@
 Textual Use Case Model
 |**Use Case** |**External Actor**
-|Browse questions|User, Author
-|View questions	|User, Author
-|View answers|User, Author
-|View by upvotes|User, Author
-|View number of answers to a question|User, Author
-|View cached questions and answers|User, Author
-|View favorites|User, Author
-|Upvote question|User, Author
-|Upvote answers|User, Author
-|Sort questions by date|User, Author
-|Sort questions by picture|User, Author
-|Sort questions by score|User, Author
-|Search|User, Author
-|Cache read questions and answers|User, Author
-|Mark questions as favorite and save to local drive|User, Author
-|View newest comment by default|User, Author
-|Write comments, questions and answers offline|Author
-|Push comments, questions and answers when connected|Author
-|Write comments, questions and answers|Author
-|Set username|Author
-|Attach picture to comments, questions and answers|Author
-|Device saves questions asked|Author
-|Ensure pictures are < 64KB|Sysadmin
+|1 |Browse questions|User, Author
+|2 |View questions	|User, Author
+|3 |View answers|User, Author
+|4 |View by upvotes|User, Author
+|5 |View number of answers to a question|User, Author
+|6 |View cached questions and answers|User, Author
+|7 |View favorites|User, Author
+|8 |Upvote question|User, Author
+|9 |Upvote answers|User, Author
+|10 |Sort questions by date|User, Author
+|11 |Sort questions by picture|User, Author
+|12 |Sort questions by score|User, Author
+|13 |Search|User, Author
+|14 |Cache read questions and answers|User, Author
+|15 |Mark questions as favorite and save to local drive|User, Author
+|16 |View newest comment by default|User, Author
+|17 |Write comments, questions and answers offline|Author
+|18 |Push comments, questions and answers when connected|Author
+|19 |Write comments, questions and answers|Author
+|20 |Set username|Author
+|21 |Attach picture to comments, questions and answers|Author
+|22 |Device saves questions asked|Author
+|23 |Ensure pictures are < 64KB|Sysadmin
+
+Josh added this:
 |Author should be able to set a profile picture|Author
   
 As described by the project specs as of: *October 3, 2014*
