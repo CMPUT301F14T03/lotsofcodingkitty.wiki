@@ -13,7 +13,6 @@ Textual Use Case Model
 |Sort questions by picture|User, Author
 |Sort questions by score|User, Author
 |Search|User, Author
-|Save read questions and answers to local memory|User, Author
 |Cache read questions and answers|User, Author
 |Mark questions as favorite and save to local drive|User, Author
 |View newest comment by default|User, Author
