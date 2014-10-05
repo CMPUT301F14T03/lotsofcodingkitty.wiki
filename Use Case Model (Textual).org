@@ -24,5 +24,6 @@ Textual Use Case Model
 |Attach picture to comments, questions and answers|Author
 |Device saves questions asked|Author
 |Ensure pictures are < 64KB|Sysadmin
+|Author should be able to set a profile picture|Author
   
 As described by the project specs as of: *October 3, 2014*
