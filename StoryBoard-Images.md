@@ -6,6 +6,8 @@
 
 [Storyboard: Upvote question : by Joshua Nguyen](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeWndGWW05U3M3cFk/view?usp=sharing)
 
+[Storyboard: Upvote answer : by Joshua Nguyen](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeYjE0dmJabXhqeEE/view?usp=sharing)
+
 
 
 **DIAGRAMS**
