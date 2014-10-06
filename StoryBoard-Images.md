@@ -1,9 +1,11 @@
-**Story Board**
+**STORY BOARDS**
 
 [Storyboard: Answering question](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeWTgwek0wbjh1Xzg/view?usp=sharing)
 
 
 
+
+**DIAGRAMS**
 
 Main Activity:
 
