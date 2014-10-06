@@ -8,7 +8,7 @@
 
 [Storyboard: Upvote answer : by Joshua Nguyen](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeYjE0dmJabXhqeEE/view?usp=sharing)
 
-
+[Storyboard: Sort questions : by Joshua Nguyen](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeVGIyU0dkVXh4Znc/view?usp=sharing)
 
 **DIAGRAMS**
 
