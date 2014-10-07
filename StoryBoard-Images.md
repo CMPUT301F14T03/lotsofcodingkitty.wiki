@@ -10,6 +10,11 @@
 
 [Storyboard: Sort questions](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeVGIyU0dkVXh4Znc/view?usp=sharing)
 
+Todo
+* Search
+*
+
+
 ** --- UI DIAGRAMS ---**
 
 Main Activity:
