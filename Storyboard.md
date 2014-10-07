@@ -10,8 +10,9 @@
 
 [Storyboard: Sort questions](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeVGIyU0dkVXh4Znc/view?usp=sharing)
 
+[Storyboard: Search](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeTVRkV3dhNUg3NFE/view?usp=sharing)
+
 Todo
-* Search
 * Mark as "Favorite"
 * Write comment -- "I'm thinking long click for Favorites and Comments." - Josh
 * Set username
