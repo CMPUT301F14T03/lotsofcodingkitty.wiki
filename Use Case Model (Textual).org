@@ -21,7 +21,7 @@ Textual Use Case Model
 |19|Write comments, questions and answers|Author --> Josh
 |20|Set username|Author --> eric
 |21|Attach picture to comments, questions and answers|Author --> dominique
-|22|Device saves questions asked|Author --> meee
+|22|Device saves questions asked|Author --> Ruby (meeee)
 |23|Ensure pictures are < 64KB|Sysadmin ---> josh
 
 Josh added this:
