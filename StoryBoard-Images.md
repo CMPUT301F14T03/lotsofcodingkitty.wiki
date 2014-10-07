@@ -12,7 +12,10 @@
 
 Todo
 * Search
-*
+* Mark as "Favorite"
+* Write comment -- "I'm thinking long click for Favorites and Comments." - Josh
+* Set username
+* Attach picture to comments, questions and answers 
 
 
 ** --- UI DIAGRAMS ---**
