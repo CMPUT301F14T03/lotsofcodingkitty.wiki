@@ -4,7 +4,7 @@ Main Activity:
 
 [Diagram: Main Activity (View questions)](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeUUdfRThMMTU1Y00/view?usp=sharing)
 
-[Diagram: Main Activity (View questions)](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeckR1aFM3S0RXWDA/view?usp=sharing)
+[Diagram: Main Activity (View questions) - has pic](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeckR1aFM3S0RXWDA/view?usp=sharing)
 
 Question Activity:
 
