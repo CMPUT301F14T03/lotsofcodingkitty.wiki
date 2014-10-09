@@ -1,17 +1,17 @@
 Textual Use Case Model
 ||**Use Case** |**External Actor**           
-|1|Browse questions|User, Author
-|2|View questions	|User, Author
-|3|View answers|User, Author
-|4|View by upvotes|User, Author
-|5|View number of answers to a question|User, Author
-|6|View cached questions and answers|User, Author
-|7|View favorites|User, Author
-|8|Upvote question|User, Author
-|9|Upvote answers|User, Author
-|10|Sort questions by date|User, Author
-|11|Sort questions by picture|User, Author
-|12|Sort questions by score|User, Author
+|1|Browse questions|User, Author --> Ruby
+|2|View questions	|User, Author --> Ruby
+|3|View answers|User, Author --> Ruby
+|4|View by upvotes|User, Author --> Dominik
+|5|View number of answers to a question|User, Author -->  Dominik
+|6|View cached questions and answers|User, Author --> Dominik
+|7|View favorites|User, Author --> Theo
+|8|Upvote question|User, Author --> Theo
+|9|Upvote answers|User, Author --> Theo
+|10|Sort questions by date|User, Author --> Eric
+|11|Sort questions by picture|User, Author --> Eric 
+|12|Sort questions by score|User, Author --> Eric
 |13|Search|User, Author
 |14|Cache read questions and answers|User, Author
 |15|Mark questions as favorite and save to local drive|User, Author --> carly
