@@ -14,3 +14,16 @@ A **_comment_** is a response to a question or answer to help with clarification
 An **_answer_** is a response to a question. Answers are written by authors and can contain both text and pictures, and answers can be upvoted.
 
 A **_question_** is a post that can contain both text and pictures, and can be upvoted.
+
+A **_Score_** is a count of the up votes a question or answer receives.
+
+A **_Upvote_** is a method of incrementing the score.
+
+A **_"Picture"_** is a type of input a user can attach to a question or answer.
+
+A **_Cache_** is temporary storage on the device, used when a user is offline.
+
+A **_Server (Online)_** is a centralized location where all questions, answers, and comments are stored.
+
+* Offline (writing questions, answers, comments, pictures)
+* A Favorite (question or answer)
