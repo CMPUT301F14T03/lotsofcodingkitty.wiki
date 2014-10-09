@@ -25,5 +25,8 @@ A **_Cache_** is temporary storage on the device, used when a user is offline.
 
 A **_Server (Online)_** is a centralized location where all questions, answers, and comments are stored.
 
-* Offline (writing questions, answers, comments, pictures)
-* A Favorite (question or answer)
+**_Offline_** is when a user is not able to connect to the server. Activity, when offline, will be either stored on Internal Storage or cached.
+
+**_Internal Storage_** is where Favorites and Inputs (Questions or answers) are stored.
+
+**_A Favorite_** (question or answer) is a user selected question,or answer that the user really likes.
