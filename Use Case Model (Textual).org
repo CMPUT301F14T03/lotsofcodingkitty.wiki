@@ -12,8 +12,8 @@ Textual Use Case Model
 |10|Sort questions by date|User, Author --> Eric
 |11|Sort questions by picture|User, Author --> Eric 
 |12|Sort questions by score|User, Author --> Eric
-|13|Search|User, Author
-|14|Cache read questions and answers|User, Author
+|13|Search|User, Author --> Carly
+|14|Cache read questions and answers|User, Author --> Carly
 |15|Mark questions as favorite and save to local drive|User, Author --> carly
 |16|View newest comment by default|User, Author --> Josh
 |17|Write comments, questions and answers offline|Author --> Josh
