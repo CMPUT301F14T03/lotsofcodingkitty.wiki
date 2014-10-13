@@ -98,250 +98,165 @@ Normal Execution Path|1. Actor invokes UC1
 Exception Path :|EP1
 ||EP2
 
-UC6
+UC6||
+|----|----|
+Use case name:|View number of answers to a question.
+Scenario:|Actor chooses a question and wants to know how many answers it has.
+Triggering event:|Actor wants number of answers to a question
+Brief description:|Allows user to view the amount of answers to a question.
+Actors:|User,System
+Input:|Actor selects a question from the question list
+Output:|Displays details of selected question and answers to that question.
+Normal Execution Path|1.1 Actor invokes UC1
+||1.2 System loads questions and number of answers associated with each question
+||1.3 System displays answer count along with question topic
+||2.1 Actor invokes “View question details” use case
+||2.2 The number of answers associated with question selected will be displayed along with details
+Exception Path :|EP1
+||EP2
 
-Use case name:
-View number of answers to a question.
-Scenario:
-Actor chooses a question and wants to know how many answers it has.
-Triggering event:
-Actor wants number of answers to a question
-Brief description:
-Allows user to view the amount of answers to a question.
-Actors:
-User,System
-Input:
-Actor selects a question from the question list
-Output:
-Displays details of selected question and answers to that question.
-Normal Execution Path
- 1.1 Actor invokes UC1
- 1.2 System loads questions and number of answers associated with each question
-1.3 System displays answer count along with question topic
-2.1 Actor invokes “View question details” use case
-2.2 The number of answers associated with question selected will be displayed along with details
-Exception Path :
-EP1
-EP2
+UC7||
+|---|---|
+Use case name:|Upvote question 
+Scenario:|User thinks question shoud be upvoted.
+Triggering event:|User upvotes a question.
+Brief description:|When a user believes that a question should be more popular, they can upvote the question
+Actors:|User
+Input:|User wants to upvote a question
+Output:|Question becomes upvoted and the counter is updated
+Normal Execution Path|1. User invokes UC1
+||2. User upvotes question
+||3. System reloads the score taking new upvote into account
+||4. System displays new score
+Exception Path :|EP1
+||EP2
 
-UC7
+UC8||
+|---|---|
+Use case name:|Upvote answers 
+Scenario:|User finds an answer they want to upvote.
+Triggering event:|User finds an answer they want to upvote.
+Brief description:|When users browse answers to questions and they find an answer that they like, the user can upvote it.
+Actors:|User
+Input:|User wants to upvote a answer.
+Output:|Increments the score on an answer
+Normal Execution Path|1. Actor invokes UC2
+||2. Actor upvotes an answer
+||3. System reloads the score taking new upvote into account
+||4. System displays new score
+Exception Path :|EP1
+||EP2
 
-Use case name:
-Upvote question 
-Scenario:
-User thinks question shoud be upvoted.
-Triggering event:
-User upvotes a question.
-Brief description:
-When a user believes that a question should be more popular, they can upvote the question
-Actors:
-User
-Input:
-User wants to upvote a question
-Output:
-Question becomes upvoted and the counter is updated
-Normal Execution Path
-1. User invokes UC1
-3. User upvotes question
-4. System reloads the score taking new upvote into account
-5. System displays new score
-Exception Path :
-EP1
-EP2
+UC9||
+|---|---|
+Use case name:|View cached questions and answers
+Scenario:|User 
+Triggering event:|User wants to view cached questions.
+Brief description:|If there is a question or answer the user is interested but can't read it at the moment, they can indicate to the system that they want to view it later.
+Actors:|User
+Input:|User has cached questions and they want to view them.
+Output:|Displays the list of cached questions and answers.
+Normal Execution Path|1. Actor tells system to show cached questions and answers
+||2. System loads and displays the questions that were indicated to be cached
+||3. Actor scrolls through list
+Exception Path :|2.1 No questions or answers have been cached.
+||2.2 System displays,” No saved questions or answers”
+||EP1
 
-UC8
+UC10||
+|---|---|
+Use case name:|Search
+Scenario:|User wants to search for an item
+Triggering event:|There is an item the user wants to search for.
+Brief description:|The user can search for questions and answers using the search feature
+Actors:|User
+Input:|The user has a search keyword they want the system to look for.
+Output:|Displays list of all related items to the keyword
+Normal Execution Path|1. Actor invokes UC1
+||2. Actor tells system to search a keyword
+||3. System returns and displays a corresponding list of items that match the search terms
+Exception Path :|3. There are no questions/answers with that keyword
+||3.1 System displays “That keyword has retrieved 0 results”
+||3.2 System prompts actor to enter a new keyword
+||EP2
 
-Use case name:
-Upvote answers 
-Scenario:
-User finds an answer they want to upvote.
-Triggering event:
-User finds an answer they want to upvote.
-Brief description:
-When users browse answers to questions and they find an answer that they like, the user can upvote it.
-Actors:
-User
-Input:
-User wants to upvote a answer.
-Output:
-Increments the score on an answer
-Normal Execution Path
-1. Actor invokes UC2
-3. Actor upvotes an answer
-4. System reloads the score taking new upvote into account
-5. System displays new score
-Exception Path :
-EP1
-EP2
+UC11||
+|---|---|
+Use case name:|Cache read questions and answers
+Scenario:|User sees a question or answer they will want to read later.
+Triggering event:|User doesn't want to read an answer or question now but they will later
+Brief description:|If a user see a question or answer they want to read but they can't at the moment, they can cache it to read it later.
+Actors:|User
+Input:|User has a question or answer they want to save for later.
+Output:|System saves the question or answer on the user's system to be viewed later.
+Normal Execution Path|1. Actor invokes UC2
+||2. System saves the selected question to local cache file
+||3. System notifies the user that it has been saved.
+Exception Path :|2. Devices attempts to save selected question object to local cache file
+||2.1 Device memory is full. Display error “Memory is full”
+||EP1
+||EP2
 
-UC9
+UC12||
+|---|---|
+Use case name:|Write questions
+Scenario:|The Author wants to ask a question
+Triggering event:|The Author has a question to post
+Brief description:|The system allows Authors to post questions.
+Actors:|Author
+Input:|Author has a question to post
+Output:|The system displays the new question for all users to see.
+Normal Execution Path|1. Author invokes UC1
+||2. Author tells the system they want to post a question.
+||3. The system prompts the author to provide a username,subject title and body of question.
+||4. The Author provides the details.
+||5. The system creates the question and refreshes the question lists for all other users
+Exception Path :|4 The author doesnt provide a username or subject title or body of question.
+||4.1 The system prompts the author for the missing information.
+||5. The user is not currently connected to the internet
+||5.1 The system creates the question but stores it on the users device.
+||5.2 When the device becomes connected to the internet, the system uploads the question
+||EP2
 
-Use case name:
-View cached questions and answers
-Scenario:
-User 
-Triggering event:
-User wants to view cached questions.
-Brief description:
-If there is a question or answer the user is interested but can't read it at the moment, they can indicate to the system that they want to view it later.
-Actors:
-User
-Input:
-User has cached questions and they want to view them.
-Output:
-Displays the list of cached questions and answers.
-Normal Execution Path
-1. Actor tells system to show cached questions and answers
-2. System loads and displays the questions that were indicated to be cached
-3. Actor scrolls through list
-Exception Path :
-2.1 No questions or answers have been cached.
-2.2 System displays,” No saved questions or answers”
-EP1
+UC13||
+|---|---|
+Use case name:|Post answer
+Scenario:|Author sees a question that they can answer
+Triggering event:|Author wants to post an answer to a question
+Brief description:|When authors post questions, other authors can post answers to these questions.
+Actors:|Author
+Input:|Author has selected a question and has an answer to it.
+Output:|The system displays the answer to the question
+Normal Execution Path|1. Author invokes UC1
+||2. Author invokes UC2
+||3. Author tells the system that they want to create an answer.
+||4. The system asks the author for username and answer.
+||5. The author provides the system the details.
+||6. The system updates the question with the answer.
+Exception Path :|5. The author doesn't provide a username or answer.
+||5.1 The system prompts the author for the missing detail.
+||6. If the user device is not connected to the internet then the system stores the answer on the users device.
+||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
 
-UC10
-
-Use case name:
-Search
-Scenario:
-User wants to search for an item
-Triggering event:
-There is an item the user wants to search for.
-Brief description:
-The user can search for questions and answers using the search feature
-Actors:
-User
-Input:
-The user has a search keyword they want the system to look for.
-Output:
-Displays list of all related items to the keyword
-Normal Execution Path
-1. Actor invokes UC1
-2. Actor tells system to search a keyword
-3. System returns and displays a corresponding list of items that match the search terms
-
-Exception Path :
-3. There are no questions/answers with that keyword
-3.1 System displays “That keyword has retrieved 0 results”
-3.2 System prompts actor to enter a new keyword
-EP2
-
-UC11
-
-Use case name:
-Cache read questions and answers
-Scenario:
-User sees a question or answer they will want to read later.
-Triggering event:
-User doesn't want to read an answer or question now but they will later
-Brief description:
-If a user see a question or answer they want to read but they can't at the moment, they can cache it to read it later.
-Actors:
-User
-Input:
-User has a question or answer they want to save for later.
-Output:
-System saves the question or answer on the user's system to be viewed later.
-Normal Execution Path
-1. Actor invokes UC2
-2. System saves the selected question to local cache file
-3. System notifies the user that it has been saved.2. Devices attempts to save selected question object to local cache file
-2.1 Device memory is full.  Display error “Memory is full”
-
-Exception Path :
-2. Devices attempts to save selected question object to local cache file
-2.1 Device memory is full. Display error “Memory is full”
-EP1
-EP2
-
-UC12
-
-Use case name:
-Write questions
-Scenario:
-The Author wants to ask a question
-Triggering event:
-The Author has a question to post
-Brief description:
-The system allows Authors to post questions.
-Actors:
-Author
-Input:
-Author has a question to post
-Output:
-The system displays the new question for all users to see.
-Normal Execution Path
-1. Author invokes UC1
-2. Author tells the system they want to post a question.
-3. The system prompts the author to provide a username,subject title and body of question.
-4. The Author provides the details.
-5. The system creates the question and refreshes the question lists for all other users
-Exception Path :
-4 The author doesnt provide a username or subject title or body of question.
-4.1 The system prompts the author for the missing information.
-5. The user is not currently connected to the internet
-5.1 The system creates the question but stores it on the users device.
-5.2 When the device becomes connected to the internet, the system uploads the question
-
-EP2
-
-UC13
-
-Use case name:
-Post answer
-Scenario:
-Author sees a question that they can answer
-Triggering event:
-Author wants to post an answer to a question
-Brief description:
-When authors post questions, other authors can post answers to these questions.
-Actors:
-Author
-Input:
-Author has selected a question and has an answer to it.
-Output:
-The system displays the answer to the question
-Normal Execution Path
-1. Author invokes UC1
-2. Author invokes UC2
-3. Author tells the system that they want to create an answer.
-4. The system asks the author for username and answer.
-5. The author provides the system the details.
-6. The system updates the question with the answer.
-Exception Path :
-5. The author doesn't provide a username or answer.
-5.1 The system prompts the author for the missing detail.
-6. If the user device is not connected to the internet then the system stores the answer on the users device.
-6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
-
-UC14
-
-Use case name:
-User wants to comment on a question
-Scenario:
-User wants to comment on a question
-Triggering event:
-The user wants to comment on a question
-Brief description:
-Sometimes questions might need some clairfication, so the system allows users to comment on questions to help clairfy them.
-Actors:
-User
-Input:
-The user has a question to comment and a comment
-Output:
-The system updates the selected question with a comment.
-Normal Execution Path
-1. User invokes UC1
-2. User invokes UC2
-3. The user tells the system they want to comment on a question.
-4. The system prompts the user for a comment.
-5. The user provides the comment
-6. The system creates a comment for the selected question 
-Exception Path :
-5. The author doesn't provide a comment
-5.1 The system prompts the author for the missing comment.
-6. If the user device is not connected to the internet then the system stores the comment on the users device.
-6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
+UC14||
+|---|---|
+Use case name:|User wants to comment on a question
+Scenario:|User wants to comment on a question
+Triggering event:|The user wants to comment on a question
+Brief description:|Sometimes questions might need some clairfication, so the system allows users to comment on questions to help clairfy them.
+Actors:|User
+Input:|The user has a question to comment and a comment
+Output:|The system updates the selected question with a comment.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC2
+||3. The user tells the system they want to comment on a question.
+||4. The system prompts the user for a comment.
+||5. The user provides the comment
+||6. The system creates a comment for the selected question 
+Exception Path :|5. The author doesn't provide a comment
+||5.1 The system prompts the author for the missing comment.
+||6. If the user device is not connected to the internet then the system stores the comment on the users device.
+||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
 
 
 
