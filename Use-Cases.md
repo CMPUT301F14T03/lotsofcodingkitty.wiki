@@ -258,10 +258,55 @@ Exception Path :|5. The author doesn't provide a comment
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
 
+UC15||
+|---|---|
+Use case name:|Mark questions as favorite.
+Scenario:|User adds a question to their favorites list.
+Triggering event:|The user wants to add a question to their favorites list.
+Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list.
+Actors:|User
+Input:|User selects a question to favorite.
+Output:|The selected question is added to the user's favorite list.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC2
+||3. The user clicks on Favorite icon (a star) next to the question subject
+||4. The system adds question to favorites list.
+||5. The user is notified that a question had been added to their favorites list.
+Exception Path :|3. The question exists in favorite list.
+||3.1 Error message "This question is already favorited" is printed.
 
+UC16||
+|---|---|
+Use case name:|Save favorited questions to local drive.
+Scenario:|Favorite list is saved to internal storage.
+Triggering event:|The user wants to add a question to their favorites list.
+Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list. Upon favoriting a question, the favorite list is automatically saved to internal storage.
+Actors:|System
+Input:|The selected question to favorite.
+Output:|The selected question is added to the user's favorite list and saved to internal storage.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC2
+||3. User invokes UC15
+||4. Favorite list is saved to internal storage.
+Exception Path :|4.Memory in internal storage is full.
+||4.1 Error message "Internal memory is full" is printed.
 
-
-
+UC17||
+|---|---|
+Use case name:|Set username.
+Scenario:|Username for an author is set.
+Triggering event:|An author must have a username in order to post.
+Brief description:|Upon wanting to post a question/answer/comment, the author is prompt to set a username that will be displayed in the post.
+Actors:|Author
+Input:|Author provides username.
+Output:|Username will be displayed in the post once the author creates it.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC2
+||3. User invokes either UC12, UC13, or UC14.
+||4. System prompts author to enter a username.
+||5. User sets username.
+Exception Path :|4.User tries to post without entering a username.
+||4.1 Error message "Username is required to post. Please enter a username."
 
 
 
