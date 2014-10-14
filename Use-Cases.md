@@ -392,3 +392,19 @@ Normal Execution Path|1. User wants to attach a picture.
 ||2. System checks if picture is less than or equal to 64KB.
 Exception Path :|2. Picture is greater than 64KB.
 ||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
+
+
+UC23||
+|---|---|
+Use case name:|Push/Pull comments, questions and answers when connected
+Scenario:|System pushes/pulls comments, questions and answers when connected
+Triggering event:| System gets connection to the server
+Brief description:|When the system detects connection to the server, the System pushes/pulls comments, questions and answers when connected
+Actors:| System
+Input:| Server connection
+Output:| Updated set of questions, answers, and comments
+Normal Execution Path|1. User adds questions, answers, and/or comments that is stored locally until connection to server occurs.
+||2. System continually checks connection to server.
+||3. If System is connected, questions, answers, and comments are pushed to the server
+||4. If System is connected, questions, answers, and comments are pulled from the server (updates all info)
+Exception Path :| None. If no connection to Server, data is stored locally, by default.
