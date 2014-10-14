@@ -199,7 +199,7 @@ Exception Path :|2. Devices attempts to save selected question object to local c
 
 UC12||
 |---|---|
-Use case name:|Write questions
+Use case name:|Post question
 Scenario:|The Author wants to ask a question
 Triggering event:|The Author has a question to post
 Brief description:|The system allows Authors to post questions.
@@ -211,7 +211,7 @@ Normal Execution Path|1. Author invokes UC1
 ||3. The system prompts the author to provide a username,subject title and body of question.
 ||4. The Author provides the details.
 ||5. The system creates the question and refreshes the question lists for all other users
-Exception Path :|4 The author doesnt provide a username or subject title or body of question.
+Exception Path :|4 The author doesn't provide a username or subject title or body of question.
 ||4.1 The system prompts the author for the missing information.
 ||5. The user is not currently connected to the internet
 ||5.1 The system creates the question but stores it on the users device.
@@ -240,12 +240,12 @@ Exception Path :|5. The author doesn't provide a username or answer.
 
 UC14||
 |---|---|
-Use case name:|User wants to comment on a question
+Use case name:|Comment on a question
 Scenario:|User wants to comment on a question
 Triggering event:|The user wants to comment on a question
 Brief description:|Sometimes questions might need some clairfication, so the system allows users to comment on questions to help clairfy them.
-Actors:|User
-Input:|The user has a question to comment and a comment
+Actors:|Author
+Input:|The user selects a question to comment on.
 Output:|The system updates the selected question with a comment.
 Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC2
@@ -259,6 +259,26 @@ Exception Path :|5. The author doesn't provide a comment
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
 
 UC15||
+|---|---|
+Use case name:|Comment on a answer.
+Scenario:|User wants to comment on a answer.
+Triggering event:|The user wants to comment on a answer.
+Brief description:|Sometimes answers might need some clarification, so the system allows users to comment on answers to help clarify them.
+Actors:|Author
+Input:|The user selects an answer to comment on.
+Output:|The system updates the selected answer with a comment.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC2
+||3. The user tells the system they want to comment on an answer.
+||4. The system prompts the user for a comment.
+||5. The user provides the comment
+||6. The system creates a comment for the selected answer.
+Exception Path :|5. The author doesn't provide a comment
+||5.1 The system prompts the author for the missing comment.
+||6. If the user device is not connected to the internet then the system stores the comment on the users device.
+||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
+
+UC16||
 |---|---|
 Use case name:|Mark questions as favorite.
 Scenario:|User adds a question to their favorites list.
@@ -275,7 +295,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|3. The question exists in favorite list.
 ||3.1 Error message "This question is already favorited" is printed.
 
-UC16||
+UC17||
 |---|---|
 Use case name:|Save favorited questions to local drive.
 Scenario:|Favorite list is saved to internal storage.
@@ -291,7 +311,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
 
-UC17||
+UC18||
 |---|---|
 Use case name:|Set username.
 Scenario:|Username for an author is set.
@@ -302,12 +322,44 @@ Input:|Author provides username.
 Output:|Username will be displayed in the post once the author creates it.
 Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC2
-||3. User invokes either UC12, UC13, or UC14.
+||3. User invokes either UC12, UC13, UC14, or UC15.
 ||4. System prompts author to enter a username.
 ||5. User sets username.
 Exception Path :|4.User tries to post without entering a username.
 ||4.1 Error message "Username is required to post. Please enter a username."
 
+UC19||
+|---|---|
+Use case name:|Attach pictures to a question.
+Scenario:|An image is attached to a question.
+Triggering event:The author wants to include an image to his/her question.
+Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to a question.
+Actors:|Author
+Input:|Author chooses attach a picture.
+Output:|A picture will be displayed in the question following the body of the question.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC12.
+||3. User chooses option to attach an image.
+||4. User takes a photo or chooses existing file to attach.
+||5. System invokes UC22.
+||6. Image is attached to question post.
+Exception Path :|4.The image is not of a supported type.
+||4.1 Error message "This image type not is supported."
 
-
-
+UC20||
+|---|---|
+Use case name:|Attach pictures to an answer.
+Scenario:|An image is attached to an answer.
+Triggering event:The author wants to include an image to his/her answer.
+Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to an answer.
+Actors:|Author
+Input:|Author chooses attach a picture.
+Output:|A picture will be displayed in the answer following the body of the question.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC13.
+||3. User chooses option to attach an image.
+||4. User takes a photo or chooses existing file to attach.
+||5. System invokes UC22.
+||6. Image is attached to question post.
+Exception Path :|4.The image is not of a supported type.
+||4.1 Error message "This image type not is supported."
