@@ -10,17 +10,17 @@
 |UC1|   |
 |---|---|
 |Use case name:|Browse questions
-|Scenario:|Actor opens up application to see questions
+|Scenario:|Actor opens up application to see questions, latest/newest by default
 |Triggering event:|Actor wants to view question list
 |Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
 |Actors:|User
 |Preconditions:|Server must be available
 |Postconditions:|System must display question list
 |Input:|User wants to see questions
-Output:|System displays question list on screen
+Output:|System displays question list on screen, latest/newest by default
 Normal Execution Path|1. Actor opens application
-||2. System loads list of questions
-||3. System displays questions
+||2. System loads list of questions, latest/newest by default
+||3. System displays questions, latest/newest by default
 ||4. Actor scrolls through questions
 Exception Path :|EP1
 ||EP2
