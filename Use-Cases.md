@@ -332,7 +332,7 @@ UC19||
 |---|---|
 Use case name:|Attach pictures to a question.
 Scenario:|An image is attached to a question.
-Triggering event:The author wants to include an image to his/her question.
+Triggering event:|The author wants to include an image to his/her question.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to a question.
 Actors:|Author
 Input:|Author chooses attach a picture.
@@ -350,7 +350,7 @@ UC20||
 |---|---|
 Use case name:|Attach pictures to an answer.
 Scenario:|An image is attached to an answer.
-Triggering event:The author wants to include an image to his/her answer.
+Triggering event:|The author wants to include an image to his/her answer.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to an answer.
 Actors:|Author
 Input:|Author chooses attach a picture.
@@ -363,3 +363,4 @@ Normal Execution Path|1. User invokes UC1
 ||6. Image is attached to question post.
 Exception Path :|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
+
