@@ -306,7 +306,7 @@ Input:|The selected question to favorite.
 Output:|The selected question is added to the user's favorite list and saved to internal storage.
 Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC2
-||3. User invokes UC15
+||3. User invokes UC16
 ||4. Favorite list is saved to internal storage.
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
