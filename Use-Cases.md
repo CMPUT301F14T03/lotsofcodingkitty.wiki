@@ -364,3 +364,45 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
 
+UC21||
+|---|---|
+Use case name:|Device saves questions asked.
+Scenario:|Question is saved to internal storage when it is created.
+Triggering event:|Author posts a question.
+Brief description:|When the author posts a question, the question is automatically saved to internal storage.
+Actors:|Author
+Input:|Author posts a question.
+Output:|Question is saved to internal storage.
+Normal Execution Path|1. User invokes UC1
+||2. User invokes UC12.
+||3. Question is saved to internal storage.
+Exception Path :|3.Memory in internal storage is full.
+||3.1 Error message "Internal memory is full" is printed.
+
+UC22||
+|---|---|
+Use case name:|Ensure picture is less than 64KB.
+Scenario:|System receives request to attach a picture to a post.
+Triggering event:|Author wants to attach a picture.
+Brief description:|When the author wants to attach a picture, the system needs to ensure the size is less than 64kb.
+Actors:|Author
+Input:|Author wants to attach a picture.
+Output:|No output.
+Normal Execution Path|1. User wants to attach a picture.
+||2. System checks if picture is less than or equal to 64KB.
+Exception Path :|2. Picture is greater than 64KB.
+||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
+
+UC23||
+|---|---|
+Use case name:|Ensure picture is less than 64KB.
+Scenario:|System receives request to attach a picture to a post.
+Triggering event:|Author wants to attach a picture.
+Brief description:|When the author wants to attach a picture, the system needs to ensure the size is less than 64kb.
+Actors:|Author
+Input:|Author wants to attach a picture.
+Output:|No output.
+Normal Execution Path|1. User wants to attach a picture.
+||2. System checks if picture is less than or equal to 64KB.
+Exception Path :|2. Picture is greater than 64KB.
+||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
