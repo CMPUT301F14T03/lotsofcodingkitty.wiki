@@ -17,7 +17,7 @@ Use Cases
 11. 
 
 ## Exception Paths
-|Name|Excpetion Path|
+|Name|Exception Path|
 |----|--------------|
 |EP1|1.There are no questions found 
 |   |1.1 System displays to user “No questions to display”|
