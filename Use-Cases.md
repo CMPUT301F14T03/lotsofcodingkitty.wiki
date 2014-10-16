@@ -1,7 +1,4 @@
 ## Use Cases Table of Contents
-Exceptions 
- 1. 
-
 Use Cases
 1. Browse questions
 2. View question details
@@ -18,9 +15,9 @@ Use Cases
 ## Exception Paths
 |Name|Excpetion Path|
 |----|--------------|
-|EP1|1.There are no questions found 
+##|EP1|1.There are no questions found 
 |   |1.1 System displays to user “No questions to display”|
-|EP2| 1.Server is down
+##|EP2| 1.Server is down
 |   | 1.1 System displays to user "Cant connect to server"*|
 
 ## Use Cases
