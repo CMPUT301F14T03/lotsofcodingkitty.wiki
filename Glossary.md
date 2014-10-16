@@ -1,4 +1,4 @@
-##Glossary
+#Glossary
 A **_user_** is defined as a person who can use and operate the application. The user is able to view questions, answers and replies posted and can upvote them. The user, however, cannot post questions, answers, or replies.
 
 An **_author_** is defined as a person who can use and operate the application. The author is able to view questions, answers and replies posted and can upvote them. The author must have a unique username and password, and he is able to post questions, answers, and replies.  **_An author is also a user; has access to all the  functions and permissions that a user has._**
