@@ -5,6 +5,7 @@ lotsofcodingkitty is a project repository for CMPUT301.  The objective is to int
 
 ## Project Contents
 [Project Part 2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Project-Part-2)
+Storyboard, Use case description, UML, release plan, J-unit tests, skeleton of source code, and glossary
 
 Project Part 3
 
