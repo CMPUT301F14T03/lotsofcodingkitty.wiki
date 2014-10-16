@@ -1,3 +1,21 @@
+## Use Cases Table of Contents
+Exceptions
+1. There are no questions found
+2. Server is down
+
+Use Cases
+1. Browse questions
+2. View question details
+3. View answers
+4. View by upvotes
+5. View by filter
+6. View number of answers to a question
+7. Upvote a question
+8. Upvote answers
+9. View cached questions and answeres
+10. Search
+11. 
+
 ## Exception Paths
 |Name|Excpetion Path|
 |----|--------------|
