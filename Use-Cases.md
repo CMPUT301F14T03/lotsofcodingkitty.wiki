@@ -1,5 +1,5 @@
 ## Use Cases Table of Contents
-Exceptions
+Exceptions 
 1. 
 
 Use Cases
