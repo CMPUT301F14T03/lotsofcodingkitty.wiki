@@ -1,8 +1,10 @@
 ##Project Part 2
 
-Use Case Description
+[Storyboard](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Storyboard)
 
-UML
+[Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Cases)
+
+[UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML)
 
 Release Plan (Gaant Chart)
 
