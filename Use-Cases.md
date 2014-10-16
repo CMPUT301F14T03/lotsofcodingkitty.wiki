@@ -1,7 +1,5 @@
 ## Use Cases Table of Contents
 Exceptions
-There are no questions found
-2. Server is down
 
 Use Cases
 1. Browse questions
