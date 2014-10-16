@@ -1,4 +1,4 @@
-## Use Case Descriptions
+# Use Case Descriptions
 
 ## Exception Paths
 |Name|Excpetion Path|
