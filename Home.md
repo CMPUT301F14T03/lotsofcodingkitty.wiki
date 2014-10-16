@@ -1,4 +1,4 @@
-Welcome to the lotsofcodingkitty wiki!
+#Welcome to the lotsofcodingkitty wiki!
 
 ## Project Summary
 lotsofcodingkitty is a project repository for CMPUT301.  The objective is to introduce concepts regarding agile design and concepts, analysis, test-driven development, Java, and Android API.  The end result will be a mobile application that possesses some of the functions of Stack Overflow.
