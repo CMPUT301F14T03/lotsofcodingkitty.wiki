@@ -46,12 +46,12 @@ Exception Path :|EP1
 UC2||
 |-----|----|
 Use case name:|View question details
-Scenario:|Actor opens up a question thread to see its answers and replies
+Scenario:|Actor opens up a question thread to see its details, eg. body text of the question
 Triggering event:|Actor wants to view details of a question
-Brief description:|Allows User to view the details of a question, eg. a list of answers.
+Brief description:|Allows User to view the details of a question, eg. body text of the question
 Actors:|User
 Input:|Actor selects a question from the question list
-Output:|Displays details of selected question and answers to that question.
+Output:|Displays details of selected question
 Normal Execution Path|1. Actor invokes UC1
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
