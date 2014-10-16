@@ -63,7 +63,7 @@ Exception Path :|EP1
 UC3||
 |----|----|
 Use case name:|View answers
-Scenario:|Actor opens up a question thread to see its answers and replies
+Scenario:|Actor opens up a question thread to see its answers and comments
 Triggering event:|User wants to view answers to the selected question
 Brief description:|Allows Actor to view the list of answers to the selected question.
 Actors:|User, Actor
