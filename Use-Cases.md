@@ -17,7 +17,7 @@ Use Cases
 11. 
 
 ## Exception Paths
-|Name|Exception Path|
+|Name|Excpetion Path|
 |----|--------------|
 |EP1|1.There are no questions found 
 |   |1.1 System displays to user “No questions to display”|
@@ -77,24 +77,6 @@ Exception Path :|EP1
 
 UC4||
 |----|----|
-Use case name:|View by upvotes
-Scenario:|Actor selects option to filter questions by score
-Triggering event:|Actor wants to view list of questions filtered by score
-Brief description:|Allows Actor to view the list of questions by descending scores
-Actors:|User
-Input:|User selects the option to filter questions by score
-Output:|List of questions filtered by descending scores.
-Normal Execution Path|1. Actor invokes UC1
-||2. System presents a menu of ways to sort the questions
-||3. Actor selects to sort by upvotes
-||4. System sorts the question list according to score
-||5. System displays the sorted list on the screen from highest to lowest.
-||6. Actor scrolls through sorted list
-Exception Path :|EP1
-||EP2
-
-|UC5||
-|----|----|
 Use case name:|View by filter 
 Scenario:|Actor selects option to filter questions by upvotes, popularity, favorites, date, or has picture
 Triggering event:|Actor wants to view list of filtered questions
@@ -114,7 +96,7 @@ Normal Execution Path|1. Actor invokes UC1
 Exception Path :|EP1
 ||EP2
 
-UC6||
+UC5||
 |----|----|
 Use case name:|View number of answers to a question.
 Scenario:|Actor chooses a question and wants to know how many answers it has.
@@ -131,7 +113,7 @@ Normal Execution Path|1.1 Actor invokes UC1
 Exception Path :|EP1
 ||EP2
 
-UC7||
+UC6||
 |---|---|
 Use case name:|Upvote question 
 Scenario:|User thinks question shoud be upvoted.
@@ -147,7 +129,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|EP1
 ||EP2
 
-UC8||
+UC7||
 |---|---|
 Use case name:|Upvote answers 
 Scenario:|User finds an answer they want to upvote.
@@ -163,7 +145,7 @@ Normal Execution Path|1. Actor invokes UC2
 Exception Path :|EP1
 ||EP2
 
-UC9||
+UC8||
 |---|---|
 Use case name:|View cached questions and answers
 Scenario:|User 
@@ -179,7 +161,7 @@ Exception Path :|2.1 No questions or answers have been cached.
 ||2.2 System displays,” No saved questions or answers”
 ||EP1
 
-UC10||
+UC9||
 |---|---|
 Use case name:|Search
 Scenario:|User wants to search for an item
@@ -196,7 +178,7 @@ Exception Path :|3. There are no questions/answers with that keyword
 ||3.2 System prompts actor to enter a new keyword
 ||EP2
 
-UC11||
+UC10||
 |---|---|
 Use case name:|Cache read questions and answers
 Scenario:|User sees a question or answer they will want to read later.
@@ -213,7 +195,7 @@ Exception Path :|2. Devices attempts to save selected question object to local c
 ||EP1
 ||EP2
 
-UC12||
+UC11||
 |---|---|
 Use case name:|Post question
 Scenario:|The Author wants to ask a question
@@ -234,7 +216,7 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 ||5.2 When the device becomes connected to the internet, the system uploads the question
 ||EP2
 
-UC13||
+UC12||
 |---|---|
 Use case name:|Post answer
 Scenario:|Author sees a question that they can answer
@@ -254,7 +236,7 @@ Exception Path :|5. The author doesn't provide a username or answer.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
 
-UC14||
+UC13||
 |---|---|
 Use case name:|Comment on a question
 Scenario:|User wants to comment on a question
@@ -274,7 +256,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
 
-UC15||
+UC14||
 |---|---|
 Use case name:|Comment on a answer.
 Scenario:|User wants to comment on a answer.
@@ -294,7 +276,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
 
-UC16||
+UC15||
 |---|---|
 Use case name:|Mark questions as favorite.
 Scenario:|User adds a question to their favorites list.
@@ -311,7 +293,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|3. The question exists in favorite list.
 ||3.1 Error message "This question is already favorited" is printed.
 
-UC17||
+UC16||
 |---|---|
 Use case name:|Save favorited questions to local drive.
 Scenario:|Favorite list is saved to internal storage.
@@ -327,7 +309,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
 
-UC18||
+UC17||
 |---|---|
 Use case name:|Set username.
 Scenario:|Username for an author is set.
@@ -344,7 +326,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|4.User tries to post without entering a username.
 ||4.1 Error message "Username is required to post. Please enter a username."
 
-UC19||
+UC18||
 |---|---|
 Use case name:|Attach pictures to a question.
 Scenario:|An image is attached to a question.
@@ -362,7 +344,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
 
-UC20||
+UC19||
 |---|---|
 Use case name:|Attach pictures to an answer.
 Scenario:|An image is attached to an answer.
@@ -380,7 +362,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
 
-UC21||
+UC20||
 |---|---|
 Use case name:|Device saves questions asked.
 Scenario:|Question is saved to internal storage when it is created.
@@ -395,7 +377,7 @@ Normal Execution Path|1. User invokes UC1
 Exception Path :|3.Memory in internal storage is full.
 ||3.1 Error message "Internal memory is full" is printed.
 
-UC22||
+UC21||
 |---|---|
 Use case name:|Ensure picture is less than 64KB.
 Scenario:|System receives request to attach a picture to a post.
@@ -410,7 +392,7 @@ Exception Path :|2. Picture is greater than 64KB.
 ||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
 
 
-UC23||
+UC22||
 |---|---|
 Use case name:|Push/Pull comments, questions and answers when connected
 Scenario:|System pushes/pulls comments, questions and answers when connected
