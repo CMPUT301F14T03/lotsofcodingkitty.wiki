@@ -25,4 +25,4 @@ A **_Server (Online)_** is a centralized location where all questions, answers, 
 
 **_Internal Storage_** is where Favorites and Inputs (Questions or answers) are stored.
 
-**_A Favorite_** (question or answer) is a user selected question,or answer that the user really likes.
+A **_Favorite_** (question or answer) is a user selected question,or answer that the user really likes.
