@@ -1,4 +1,4 @@
-##Project Part 2
+#Project Part 2
 
 [Storyboard](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Storyboard)
 
