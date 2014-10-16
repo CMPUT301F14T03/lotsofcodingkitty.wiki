@@ -1,4 +1,4 @@
-** --- STORY BOARDS ---**
+# Storyboard
 
 [Storyboard: Ask question](https://drive.google.com/a/ualberta.ca/file/d/0B9W9jCR-uNkeVHh1WjZtMl82bWM/view?usp=sharing)
 
