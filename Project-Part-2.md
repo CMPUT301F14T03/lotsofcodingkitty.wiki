@@ -11,3 +11,5 @@ Release Plan (Gaant Chart)
 J-Unit Tests (Skeletons)
 
 Application Source Code (Skeletons)
+
+[Glossary](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Glossary)
