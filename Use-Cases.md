@@ -90,11 +90,9 @@ Normal Execution Path|1. Actor invokes UC1
 ||4. System filters the question list according upvotes, popularity, favorites, date, or has picture
 ||5. System displays the filtered list on the screen:
 ||5.1. Up votes score: from highest to lowest.
-||5.2. Popularity : from highest view count to lowest
-||5.3. Favorites : Actor selected favorites, by time favorited
-||5.4. Date : by most recent to oldest
-||5.5. Has pic : by most recent to oldest
-||5.6. Actor scrolls through filtered list
+||5.2. Favorites : Actor selected favorites, by time favorited
+||5.3. Date : by most recent to oldest
+||5.4. Has pic : by most recent to oldest
 Exception Path :|EP1
 ||EP2
 
