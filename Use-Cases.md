@@ -13,7 +13,7 @@
 |Scenario:|Actor opens up application to see questions, latest/newest by default
 |Triggering event:|Actor wants to view question list
 |Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
-|Actors:|User
+|Actors:|User, Author
 |Preconditions:|Server must be available
 |Postconditions:|System must display question list
 |Input:|User wants to see questions
@@ -31,7 +31,7 @@ Use case name:|View question details
 Scenario:|Actor opens up a question thread to see its details, eg. body text of the question
 Triggering event:|Actor wants to view details of a question
 Brief description:|Allows User to view the details of a question, eg. body text of the question
-Actors:|User
+Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question
 Normal Execution Path|1. Actor invokes UC1
@@ -48,7 +48,7 @@ Use case name:|View answers
 Scenario:|Actor opens up a question thread to see its answers and comments
 Triggering event:|User wants to view answers to the selected question
 Brief description:|Allows Actor to view the list of answers to the selected question.
-Actors:|User, Actor
+Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and answers to that question.
 Normal Execution Path|1. Actor invokes UC2
@@ -63,7 +63,7 @@ Use case name:|View by filter
 Scenario:|Actor selects option to filter questions by upvotes, popularity, favorites, date, or has picture
 Triggering event:|Actor wants to view list of filtered questions
 Brief description:|Allows Actor to view the list of filtered questions by descending criteria
-Actors:|User
+Actors:|User, Author
 Input:|Actor selects the option to filter questions by
 Output:|List of filtered questions
 Normal Execution Path|1. Actor invokes UC1
@@ -101,7 +101,7 @@ Use case name:|Upvote question
 Scenario:|User thinks question shoud be upvoted.
 Triggering event:|User upvotes a question.
 Brief description:|When a user believes that a question should be more popular, they can upvote the question
-Actors:|User
+Actors:|User, Author
 Input:|User wants to upvote a question
 Output:|Question becomes upvoted and the counter is updated
 Normal Execution Path|1. User invokes UC1
@@ -117,7 +117,7 @@ Use case name:|Upvote answers
 Scenario:|User finds an answer they want to upvote.
 Triggering event:|User finds an answer they want to upvote.
 Brief description:|When users browse answers to questions and they find an answer that they like, the user can upvote it.
-Actors:|User
+Actors:|User, Author
 Input:|User wants to upvote a answer.
 Output:|Increments the score on an answer
 Normal Execution Path|1. Actor invokes UC2
@@ -130,10 +130,10 @@ Exception Path :|EP1
 UC8||
 |---|---|
 Use case name:|View cached questions and answers
-Scenario:|User 
+Scenario:|User
 Triggering event:|User wants to view cached questions.
 Brief description:|If there is a question or answer the user is interested but can't read it at the moment, they can indicate to the system that they want to view it later.
-Actors:|User
+Actors:|User, Author
 Input:|User has cached questions and they want to view them.
 Output:|Displays the list of cached questions and answers.
 Normal Execution Path|1. Actor tells system to show cached questions and answers
@@ -149,7 +149,7 @@ Use case name:|Search
 Scenario:|User wants to search for an item
 Triggering event:|There is an item the user wants to search for.
 Brief description:|The user can search for questions and answers using the search feature
-Actors:|User
+Actors:|User, Author
 Input:|The user has a search keyword they want the system to look for.
 Output:|Displays list of all related items to the keyword
 Normal Execution Path|1. Actor invokes UC1
@@ -166,7 +166,7 @@ Use case name:|Cache read questions and answers
 Scenario:|User sees a question or answer they will want to read later.
 Triggering event:|User doesn't want to read an answer or question now but they will later
 Brief description:|If a user see a question or answer they want to read but they can't at the moment, they can cache it to read it later.
-Actors:|User
+Actors:|User, Author
 Input:|User has a question or answer they want to save for later.
 Output:|System saves the question or answer on the user's system to be viewed later.
 Normal Execution Path|1. Actor invokes UC2
@@ -264,7 +264,7 @@ Use case name:|Mark questions as favorite.
 Scenario:|User adds a question to their favorites list.
 Triggering event:|The user wants to add a question to their favorites list.
 Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list.
-Actors:|User
+Actors:|User, Author
 Input:|User selects a question to favorite.
 Output:|The selected question is added to the user's favorite list.
 Normal Execution Path|1. User invokes UC1
