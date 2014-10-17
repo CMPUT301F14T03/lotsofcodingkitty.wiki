@@ -425,6 +425,7 @@ Normal Execution Path|1. Actor tells system they would like to see their favorit
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No favorites found"|
 
+
 UC24||
 |--|---|
 Use case name:|View posted Questions
