@@ -363,14 +363,15 @@ Exception Path :|3.Memory in internal storage is full.
 UC21||
 |---|---|
 Use case name:|Ensure picture is less than 64KB.
-Scenario:|System receives request to attach a picture to a post.
+Scenario:|System attaches a picture to a post and checks the size.
 Triggering event:|Author wants to attach a picture.
 Brief description:|When the author wants to attach a picture, the system needs to ensure the size is less than 64kb.
-Actors:|Author
+Actors:|System administrator
 Input:|Author wants to attach a picture.
 Output:|No output.
 Normal Execution Path|1. User wants to attach a picture.
 ||2. System checks if picture is less than or equal to 64KB.
+||3. System adds picture to post
 Exception Path :|2. Picture is greater than 64KB.
 ||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
 
