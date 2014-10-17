@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/Gaant%20Chart-2-page-0%282%29.jpg)
+![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/Gaant%20Chart1-page-0.jpg)
