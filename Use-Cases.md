@@ -299,7 +299,7 @@ Input:|The selected question to favorite.
 Output:|The selected question is added to the user's favorite list and saved to internal storage.
 Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC2
-||3. User invokes UC16
+||3. User selects a question and tells system to save it as a favorite
 ||4. Favorite list is saved to internal storage.
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
@@ -364,7 +364,7 @@ Test|
 
 UC20||
 |---|---|
-Use case name:|Device saves questions asked.
+Use case name:|Save questions asked.
 Scenario:|Question is saved to internal storage when it is created.
 Triggering event:|Author posts a question.
 Brief description:|When the author posts a question, the question is automatically saved to internal storage.
@@ -409,3 +409,34 @@ Normal Execution Path|1. User adds questions, answers, and/or comments that is s
 ||4. If System is connected, questions, answers, and comments are pulled from the server (updates all info)
 Exception Path :| None. If no connection to Server, data is stored locally, by default.
 Test|
+
+UC23||
+|---|---|
+Use case name:|View favorites
+Scenario:| Actor views previously favorited questions 
+Triggering event:| Actor wants to view the questions they have favorited
+Brief description:| Allows Actor to view their favorited questions separate from other questions
+Actors:| User, Author
+Input:| Actor tells system to view favorited questions 
+Output:| Favorited questions from device memory is loaded on to the screen
+Normal Execution Path|1. Actor tells system they would like to see their favorited questions
+||2. System loads favorited questions from device memory 
+||3. System displays favorited questions on the screen
+Exception Path :| 2. There are no favorited questions
+2.1 System displays error message "No favorites found"
+
+UC24||
+|--|---|
+Use case name:|View posted Questions
+Scenario:| Actor views previously posted questions 
+Triggering event:| Actor wants to view the questions they have posted
+Brief description:| Allows Actor to view their posted questions separate from other questions
+Actors:| User, Author
+Input:| Actor tells system to view posted questions 
+Output:| Favorited questions from device memory is loaded on to the screen
+Normal Execution Path|1. Actor tells system they would like to see their favorited questions
+||2. System loads favorited questions from device memory 
+||3. System displays favorited questions on the screen
+Exception Path :| 2. There are no posted questions
+2.1 System displays error message "No questions found"
+
