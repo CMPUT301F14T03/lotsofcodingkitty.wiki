@@ -455,3 +455,18 @@ Normal Execution Path|1. User adds questions, answers, and/or comments that is s
 Exception Path :| None. If no connection to Server, data is stored locally, by default.
 Test|
 
+UC26||
+|---|---|
+Use case name:|View saved questions
+Scenario:| Author views previously saved questions that were marked to be read later
+Triggering event:| Author wants to view the questions they have marked to read later
+Brief description:| Allows Author to view their previously posted questions separate from other questions
+Actors:| Author
+Input:| Actor tells system to view saved questions 
+Output:| Saved questions from device memory is loaded on to the screen
+Normal Execution Path|1. Author tells system they would like to see their saved questions
+||2. System loads saved questions from device memory 
+||3. System displays saved questions on the screen
+Exception Path :| 2. There are no saved questions
+||2.1 System displays error message "No questions found"||
+
