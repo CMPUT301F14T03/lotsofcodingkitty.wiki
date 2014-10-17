@@ -1,6 +1,6 @@
 * [Home](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki)
 * [Project Part 2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Project-Part-2)
-    * [Storyboard And UI Overview](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Storyboard)
+    * [Storyboard And UI Overview](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Storyboard-And-UI-Overview)
     * [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Cases)
     * [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML)
     * [Release Plan (Gaant Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan)
