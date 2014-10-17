@@ -16,7 +16,7 @@
 |Actors:|User, Author
 |Preconditions:|Server must be available
 |Postconditions:|System must display question list
-|Input:|User wants to see questions
+|Input:| User tells system to load questions
 Output:|System displays question list on screen, latest/newest by default
 Normal Execution Path|1. Actor opens application
 ||2. System loads list of questions, latest/newest by default
@@ -64,7 +64,7 @@ Scenario:|Actor selects option to filter questions by upvotes, popularity, favor
 Triggering event:|Actor wants to view list of filtered questions
 Brief description:|Allows Actor to view the list of filtered questions by descending criteria
 Actors:|User, Author
-Input:|Actor selects the option to filter questions by
+Input:|Actor selects an option to filter questions
 Output:|List of filtered questions
 Normal Execution Path|1. Actor invokes UC1
 ||2. System presents a menu of ways to sort the questions
@@ -75,32 +75,32 @@ Normal Execution Path|1. Actor invokes UC1
 ||5.2. Favorites : Actor selected favorites, by time favorited
 ||5.3. Date : by most recent to oldest
 ||5.4. Has pic : by most recent to oldest
-Exception Path :|EP1
-||EP2
+Exception Path :|4. EP1
+||4. EP2
 
 UC5||
 |----|----|
 Use case name:|View number of answers to a question.
-Scenario:|Actor chooses a question and wants to know how many answers it has.
-Triggering event:|Actor wants number of answers to a question
+Scenario:|Actor sees
+Triggering event:|Actor wants to view the number of answers to a question
 Brief description:|Allows user to view the amount of answers to a question.
 Actors:|User,System
 Input:|Actor selects a question from the question list
-Output:|Displays details of selected question and answers to that question.
+Output:|Displays details of selected question and the number of answers to that question.
 Normal Execution Path|1.1 Actor invokes UC1
 ||1.2 System loads questions and number of answers associated with each question
 ||1.3 System displays answer count along with question topic
 ||2.1 Actor invokes UC2
 ||2.2 The number of answers associated with question selected will be displayed along with details
-Exception Path :|EP1
-||EP2
+Exception Path :|1.2 & 2.2 EP1
+||1.2 & 2.2 EP2
 
 UC6||
 |---|---|
 Use case name:|Upvote question 
-Scenario:|User thinks question shoud be upvoted.
+Scenario:|User wants to upvote a question to show their appreciation.
 Triggering event:|User upvotes a question.
-Brief description:|When a user believes that a question should be more popular, they can upvote the question
+Brief description:|When a user believes that a question should be more popular, they can upvote the question to increase that question's score
 Actors:|User, Author
 Input:|User wants to upvote a question
 Output:|Question becomes upvoted and the counter is updated
@@ -118,7 +118,7 @@ Scenario:|User finds an answer they want to upvote.
 Triggering event:|User finds an answer they want to upvote.
 Brief description:|When users browse answers to questions and they find an answer that they like, the user can upvote it.
 Actors:|User, Author
-Input:|User wants to upvote a answer.
+Input:|User upvotes an answer.
 Output:|Increments the score on an answer
 Normal Execution Path|1. Actor invokes UC2
 ||2. Actor upvotes an answer
@@ -134,7 +134,7 @@ Scenario:|User views cached questions
 Triggering event:|User wants to view cached questions.
 Brief description:|If there is a question or answer the user is interested but can't read it at the moment, they can indicate to the system that they want to view it later.
 Actors:|User, Author
-Input:|User has cached questions and they want to view them.
+Input:|User has cached questions and they choose to view them.
 Output:|Displays the list of cached questions and answers.
 Normal Execution Path|1. Actor tells system to show cached questions and answers
 ||2. System loads and displays the questions that were indicated to be cached
@@ -150,7 +150,7 @@ Scenario:|User wants to search for an item
 Triggering event:|There is an item the user wants to search for.
 Brief description:|The user can search for questions and answers using the search feature
 Actors:|User, Author
-Input:|The search keyword the user wants the system to look for.
+Input:| Actor enters a word in the search box.
 Output:|Displays list of all related items to the keyword
 Normal Execution Path|1. Actor invokes UC1
 ||2. Actor tells system to search a keyword
@@ -167,7 +167,7 @@ Scenario:|User sees a question or answer they will want to read later.
 Triggering event:|User doesn't want to read an answer or question now but they will later
 Brief description:|If a user see a question or answer they want to read but they can't at the moment, they can cache it to read it later.
 Actors:|User, Author
-Input:|User chooses a question or answer to be save for later use.
+Input:|User selects a question or answer to be save for later use.
 Output:|System saves the question or answer on the user's system to be viewed later.
 Normal Execution Path|1. Actor invokes UC2
 ||2. System saves the selected question to local cache file
@@ -180,9 +180,9 @@ UC11||
 Use case name:|Post question
 Scenario:|The Author asks a question
 Triggering event:|The Author wants to post question
-Brief description:|Authors posts questions for other viewers to see.
+Brief description:|Allows Authors to post questions for other viewers to see.
 Actors:|Author
-Input:|Author's question to be posted
+Input:|Author selects to write a question 
 Output:|The system displays the new question for all users to see.
 Normal Execution Path|1. Author invokes UC1
 ||2. Author tells the system they want to post a question.
@@ -199,11 +199,11 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 UC12||
 |---|---|
 Use case name:|Post answer
-Scenario:|Author sees a question that they can answer
+Scenario:|Author wants to answer a question 
 Triggering event:|Author wants to post an answer to a question
 Brief description:|When authors post questions, other authors can post answers to these questions.
 Actors:|Author
-Input:|Author's answer for a question.
+Input:|The Author selects a question to answer.
 Output:|The system displays the answer to the question
 Normal Execution Path|1. Author invokes UC1
 ||2. Author invokes UC2
@@ -323,8 +323,7 @@ Normal Execution Path|1. User invokes UC1
 ||6. Image is attached to question post.
 Exception Path :|4.1 The image is not of a supported type.
 ||4.1.1 Error message shown on display "This image type not is supported."
-|4.2 The image is greater than 64KB.
-|4.2.1 Error message shown on display "The image is too large."
+
 
 
 UC19||
