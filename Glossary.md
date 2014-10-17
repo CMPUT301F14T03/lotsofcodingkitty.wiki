@@ -30,3 +30,5 @@ A **_Favorite_** (question or answer) is a user selected question,or answer that
 A **_Pull_** is the process in which a user gets information from the server or gets updated information from the server
 
 A **_Push_** is the process in which an author sends questions, answers, and comments, written while offline, to the server once the author's device is able to connect to a network.
+
+**_User Home_** is where the user can access their local saved data such as favorites, cached questions and questions an author has written from the local device.
