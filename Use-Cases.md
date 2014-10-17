@@ -392,7 +392,7 @@ Normal Execution Path|1. User wants to attach a picture.
 ||3. System adds picture to post
 Exception Path :|2. Picture is greater than 64KB.
 ||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
-Test|
+Tests|
 
 UC22||
 |---|---|
@@ -407,7 +407,7 @@ Normal Execution Path|1. User invokes UC11 and goes through exception path
 ||2. System continually checks connection to server.
 ||3. If System is connected, questions, answers, and comments are pulled from the server 
 Exception Path :| None. If no connection to Server, data is stored locally, by default.
-Test|
+Tests|
 
 UC23||
 |---|---|
@@ -439,6 +439,7 @@ Normal Execution Path|1. Author tells system they would like to see their favori
 ||3. System displays posted questions on the screen
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No questions found"||
+Tests|
 
 UC25||
 |---|---|
@@ -469,4 +470,5 @@ Normal Execution Path|1. Author tells system they would like to see their saved 
 ||3. System displays saved questions on the screen
 Exception Path :| 2. There are no saved questions
 ||2.1 System displays error message "No questions found"||
+Test|
 
