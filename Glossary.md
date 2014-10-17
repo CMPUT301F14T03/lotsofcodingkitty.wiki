@@ -15,7 +15,7 @@ A **_Score_** is a count of the up votes a question or answer receives.
 
 A **_Upvote_** is a method of incrementing the score.
 
-A **_"Picture"_** is a type of input a user can attach to a question or answer.
+A **_Pictur"_** is a graphical file an author can attach to a question or answer.
 
 A **_Cache_** is temporary storage on the device, used when a user is offline.
 
