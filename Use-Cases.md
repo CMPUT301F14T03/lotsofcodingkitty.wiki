@@ -423,7 +423,7 @@ Normal Execution Path|1. Actor tells system they would like to see their favorit
 ||2. System loads favorited questions from device memory 
 ||3. System displays favorited questions on the screen
 Exception Path :| 2. There are no favorited questions
-|2.1 System displays error message "No favorites found"
+|2.1 System displays error message "No favorites found"|
 
 UC24||
 |--|---|
@@ -438,5 +438,5 @@ Normal Execution Path|1. Actor tells system they would like to see their favorit
 ||2. System loads favorited questions from device memory 
 ||3. System displays favorited questions on the screen
 Exception Path :| 2. There are no posted questions
-|2.1 System displays error message "No questions found"
+|2.1 System displays error message "No questions found"|
 
