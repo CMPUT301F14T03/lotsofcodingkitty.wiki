@@ -26,3 +26,7 @@ A **_Server (Online)_** is a centralized location where all questions, answers, 
 **_Internal Storage_** is where Favorites and Inputs (Questions or answers) are stored.
 
 A **_Favorite_** (question or answer) is a user selected question,or answer that the user really likes.
+
+A **_Pull_** is the process in which a user gets information from the server or gets updated information from the server
+
+A **_Push_** is the process in which an author sends questions, answers, and comments, written while offline, to the server once the author's device is able to connect to a network.
