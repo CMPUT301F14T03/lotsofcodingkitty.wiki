@@ -426,17 +426,17 @@ Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No favorites found"||
 
 
-UC23||
+UC25||
 |---|---|
-Use case name:|View favorites
-Scenario:| Actor views previously favorited questions 
-Triggering event:| Actor wants to view the questions they have favorited
-Brief description:| Allows Actor to view their favorited questions separate from other questions
-Actors:| User, Author
-Input:| Actor tells system to view favorited questions 
-Output:| Favorited questions from device memory is loaded on to the screen
-Normal Execution Path|1. Actor tells system they would like to see their favorited questions
-||2. System loads favorited questions from device memory 
-||3. System displays favorited questions on the screen
+Use case name:|View posted questions
+Scenario:| Author views previously posted questions 
+Triggering event:| Author wants to view the questions they have favorited
+Brief description:| Allows Author to view their previously posted questions separate from other questions
+Actors:| Author
+Input:| Actor tells system to view posted questions 
+Output:| Posted questions from device memory is loaded on to the screen
+Normal Execution Path|1. Author tells system they would like to see their favorited questions
+||2. System loads posted questions from device memory 
+||3. System displays posted questions on the screen
 Exception Path :| 2. There are no favorited questions
-||2.1 System displays error message "No favorites found"||
+||2.1 System displays error message "No questions found"||
