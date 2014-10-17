@@ -1,5 +1,5 @@
 ## Exception Paths
-|Name|Excpetion Path|
+|Name|Exception Path|
 |----|--------------|
 |EP1|1.There are no questions found 
 |   |1.1 System displays to user “No questions to display”|
@@ -240,8 +240,8 @@ Exception Path :|5. The author doesn't provide a comment
 
 UC14||
 |---|---|
-Use case name:|Comment on a answer.
-Scenario:|User wants to comment on a answer.
+Use case name:|Comment on an answer.
+Scenario:|User wants to comment on an answer.
 Triggering event:|The user wants to comment on a answer.
 Brief description:|Sometimes answers might need some clarification, so the system allows users to comment on answers to help clarify them.
 Actors:|Author
@@ -278,7 +278,7 @@ Exception Path :|3. The question exists in favorite list.
 UC16||
 |---|---|
 Use case name:|Save favorited questions to local drive.
-Scenario:|Favorite list is saved to internal storage.
+Scenario:| User reads a question that they really like and would like to save for future use.
 Triggering event:|The user wants to add a question to their favorites list.
 Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list. Upon favoriting a question, the favorite list is automatically saved to internal storage.
 Actors:|System
@@ -294,7 +294,7 @@ Exception Path :|4.Memory in internal storage is full.
 UC17||
 |---|---|
 Use case name:|Set username.
-Scenario:|Username for an author is set.
+Scenario:|User wants to set username for when writing a post.
 Triggering event:|An author must have a username in order to post.
 Brief description:|Upon wanting to post a question/answer/comment, the author is prompt to set a username that will be displayed in the post.
 Actors:|Author
@@ -305,8 +305,8 @@ Normal Execution Path|1. User invokes UC1
 ||3. User invokes either UC12, UC13, UC14, or UC15.
 ||4. System prompts author to enter a username.
 ||5. User sets username.
-Exception Path :|4.User tries to post without entering a username.
-||4.1 Error message "Username is required to post. Please enter a username."
+Exception Path :|4.User tries to create username that is too long (>156 characters).
+||4.1 Error message "Username too long. Please enter a username that is less than 156 characters."
 
 UC18||
 |---|---|
@@ -323,17 +323,20 @@ Normal Execution Path|1. User invokes UC1
 ||4. User takes a photo or chooses existing file to attach.
 ||5. System invokes UC22.
 ||6. Image is attached to question post.
-Exception Path :|4.The image is not of a supported type.
-||4.1 Error message "This image type not is supported."
+Exception Path :|4.1 The image is not of a supported type.
+||4.1.1 Error message shown on display "This image type not is supported."
+|4.2 The image is greater than 64KB.
+|4.2.1 Error message shown on display "The image is too large."
+
 
 UC19||
 |---|---|
 Use case name:|Attach pictures to an answer.
-Scenario:|An image is attached to an answer.
+Scenario:|User attaches an image to an answer.
 Triggering event:|The author wants to include an image to his/her answer.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to an answer.
 Actors:|Author
-Input:|Author chooses attach a picture.
+Input:|Author chooses to attach a picture.
 Output:|A picture will be displayed in the answer following the body of the question.
 Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC13.
