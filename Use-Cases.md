@@ -24,6 +24,7 @@ Normal Execution Path|1. Actor opens application
 ||4. Actor scrolls through questions
 Exception Path :|2. EP1
 ||2. EP2
+Tests|
 
 UC2||
 |-----|----|
@@ -41,6 +42,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||5. Actor reads through question details
 Exception Path :|3. EP1
 ||3. EP2
+Test|
 
 UC3||
 |----|----|
@@ -56,6 +58,7 @@ Normal Execution Path|1. Actor invokes UC2
 ||3. Actor reads answers to that question
 Exception Path :|2. EP1
 ||2. EP2
+Test|
 
 UC4||
 |----|----|
@@ -77,6 +80,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||5.4. Has pic : by most recent to oldest
 Exception Path :|4. EP1
 ||4. EP2
+Test|
 
 UC5||
 |----|----|
@@ -94,6 +98,7 @@ Normal Execution Path|1.1 Actor invokes UC1
 ||2.2 The number of answers associated with question selected will be displayed along with details
 Exception Path :|1.2 & 2.2 EP1
 ||1.2 & 2.2 EP2
+Test|
 
 UC6||
 |---|---|
@@ -110,6 +115,7 @@ Normal Execution Path|1. User invokes UC1
 ||4. System displays new score
 Exception Path :|2. EP1
 ||2. EP2
+Test|
 
 UC7||
 |---|---|
@@ -126,6 +132,7 @@ Normal Execution Path|1. Actor invokes UC2
 ||4. System displays new score
 Exception Path :|3. EP1
 ||3. EP2
+Test|
 
 UC8||
 |---|---|
@@ -142,6 +149,7 @@ Normal Execution Path|1. Actor tells system to show cached questions and answers
 Exception Path :|2. No questions or answers have been cached.
 ||2.1 System displays,” No saved questions or answers”
 ||2. EP1
+Test|
 
 UC9||
 |---|---|
@@ -159,6 +167,7 @@ Exception Path :|3. There are no questions/answers with that keyword
 ||3.1 System displays “That keyword has retrieved 0 results”
 ||3.2 System prompts actor to enter a new keyword
 ||3. EP2
+Test|
 
 UC10||
 |---|---|
@@ -174,6 +183,7 @@ Normal Execution Path|1. Actor invokes UC2
 ||3. System notifies the user that it has been saved.
 Exception Path :|2. Devices attempts to save selected question object to local cache file
 ||2.1 Device memory is full. Display error “Memory is full”
+Test|
 
 UC11||
 |---|---|
@@ -195,6 +205,7 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 ||5.1 The system notifies that the user is not connected to the online server and will save the question to be posted later
 ||5.2 The system creates the question and stores it on the users device.
 ||5.3 When the device becomes connected to the internet, the user can upload the saved question
+Test|
 
 UC12||
 |---|---|
@@ -215,6 +226,7 @@ Exception Path :|5. The author doesn't provide a username or answer.
 ||5.1 The system prompts the author for the missing detail.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
+Test|
 
 UC13||
 |---|---|
@@ -235,6 +247,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||5.1 The system prompts the author for the missing comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
+Test|
 
 UC14||
 |---|---|
@@ -255,6 +268,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||5.1 The system prompts the author for the missing comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
+Test|
 
 UC15||
 |---|---|
@@ -272,6 +286,7 @@ Normal Execution Path|1. User invokes UC1
 ||5. The user is notified that a question had been added to their favorites list.
 Exception Path :|3. The question exists in favorite list.
 ||3.1 Error message "This question is already favorited" is printed.
+Test|
 
 UC16||
 |---|---|
@@ -288,6 +303,7 @@ Normal Execution Path|1. User invokes UC1
 ||4. Favorite list is saved to internal storage.
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
+Test|
 
 UC17||
 |---|---|
@@ -305,6 +321,7 @@ Normal Execution Path|1. User invokes UC1
 ||5. User sets username.
 Exception Path :|4.User tries to create username that is too long (>156 characters).
 ||4.1 Error message "Username too long. Please enter a username that is less than 156 characters."
+Test|
 
 UC18||
 |---|---|
@@ -323,7 +340,7 @@ Normal Execution Path|1. User invokes UC1
 ||6. Image is attached to question post.
 Exception Path :|4.1 The image is not of a supported type.
 ||4.1.1 Error message shown on display "This image type not is supported."
-
+Test|
 
 
 UC19||
@@ -343,6 +360,7 @@ Normal Execution Path|1. User invokes UC1
 ||6. Image is attached to question post.
 Exception Path :|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
+Test|
 
 UC20||
 |---|---|
@@ -358,6 +376,7 @@ Normal Execution Path|1. User invokes UC1
 ||3. Question is saved to internal storage.
 Exception Path :|3.Memory in internal storage is full.
 ||3.1 Error message "Internal memory is full" is printed.
+Test|
 
 UC21||
 |---|---|
@@ -373,7 +392,7 @@ Normal Execution Path|1. User wants to attach a picture.
 ||3. System adds picture to post
 Exception Path :|2. Picture is greater than 64KB.
 ||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
-
+Test|
 
 UC22||
 |---|---|
@@ -389,3 +408,4 @@ Normal Execution Path|1. User adds questions, answers, and/or comments that is s
 ||3. If System is connected, questions, answers, and comments are pushed to the server
 ||4. If System is connected, questions, answers, and comments are pulled from the server (updates all info)
 Exception Path :| None. If no connection to Server, data is stored locally, by default.
+Test|
