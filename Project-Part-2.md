@@ -6,7 +6,7 @@
 
 [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML)
 
-[Release Plan (Gaant Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan)
+[Release Plan (Gantt Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan)
 
 [J-Unit Tests (Skeletons)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)
 
