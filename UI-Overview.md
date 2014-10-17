@@ -1,1 +1,2 @@
-Josh: replace this line of text with the link to the UI design overview.
+![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/UI_main.png)
+![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/UI_question.png)
