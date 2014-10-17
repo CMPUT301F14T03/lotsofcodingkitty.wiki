@@ -396,17 +396,16 @@ Test|
 
 UC22||
 |---|---|
-Use case name:|Push/Pull comments, questions and answers when connected
-Scenario:|System pushes/pulls comments, questions and answers when connected
+Use case name:|Pull comments, questions and answers when connected
+Scenario:|System pulls comments, questions and answers when connected
 Triggering event:| System gets connection to the server
-Brief description:|When the system detects connection to the server, the System pushes/pulls comments, questions and answers when connected
-Actors:| System
-Input:| Server connection
+Brief description:|When the system detects connection to the server, the System pulls comments, questions and answers when connected
+Actors:| User, Author
+Input:| Application is connected to Server
 Output:| Updated set of questions, answers, and comments
-Normal Execution Path|1. User adds questions, answers, and/or comments that is stored locally until connection to server occurs.
+Normal Execution Path|1. User invokes UC11 and goes through exception path
 ||2. System continually checks connection to server.
-||3. If System is connected, questions, answers, and comments are pushed to the server
-||4. If System is connected, questions, answers, and comments are pulled from the server (updates all info)
+||3. If System is connected, questions, answers, and comments are pulled from the server 
 Exception Path :| None. If no connection to Server, data is stored locally, by default.
 Test|
 
@@ -440,3 +439,19 @@ Normal Execution Path|1. Author tells system they would like to see their favori
 ||3. System displays posted questions on the screen
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No questions found"||
+
+UC22||
+|---|---|
+Use case name:|Push comments, questions and answers when connected
+Scenario:|System pushes comments, questions and answers when connected
+Triggering event:| System gets connection to the server
+Brief description:|When the system detects connection to the server, the System pushes comments, questions and answers when connected
+Actors:| System
+Input:| Server connection
+Output:| Updated set of questions, answers, and comments
+Normal Execution Path|1. User adds questions, answers, and/or comments that is stored locally until connection to server occurs.
+||2. System continually checks connection to server.
+||3. If System is connected, questions, answers, and comments are pushed to the server
+Exception Path :| None. If no connection to Server, data is stored locally, by default.
+Test|
+
