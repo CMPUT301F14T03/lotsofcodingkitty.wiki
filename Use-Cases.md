@@ -440,7 +440,7 @@ Normal Execution Path|1. Author tells system they would like to see their favori
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No questions found"||
 
-UC22||
+UC26||
 |---|---|
 Use case name:|Push comments, questions and answers when connected
 Scenario:|System pushes comments, questions and answers when connected
