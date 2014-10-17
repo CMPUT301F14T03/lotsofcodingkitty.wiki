@@ -1,1 +1,1 @@
-![](doc/Gaant Chart-2-page-0(2).jpg)
+![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/Gaant%20Chart-2-page-0%282%29.jpg)
