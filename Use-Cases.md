@@ -20,7 +20,6 @@ Output:|System displays question list on screen, latest/newest by default
 Normal Execution Path|1. Actor opens application
 ||2. System loads list of questions, latest/newest by default
 ||3. System displays questions, latest/newest by default
-||4. Actor scrolls through questions
 Exception Path :|2. EP1
 ||2. EP2
 Test| N/A
@@ -37,7 +36,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
 ||4. System displays all details of selected question
-||5. Actor reads through question details
+||5. System saves read questions to cache
 Exception Path :|3. EP1
 ||3. EP2
 Test| N/A
@@ -51,7 +50,7 @@ Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and answers to that question.
 Normal Execution Path|1. Actor invokes UC2
-||2. System displays answers to question.
+||2. System displays answers to question
 ||3. Actor reads answers to that question
 Exception Path :|2. EP1
 ||2. EP2
