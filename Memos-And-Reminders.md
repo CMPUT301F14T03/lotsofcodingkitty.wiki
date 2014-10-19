@@ -1,6 +1,6 @@
 Please check here often, as I (Eric) will be posting up any reminder for scheduled meetings or important dates we've discussed here.  These reminders are for the group in general; if you have anything you need to discuss with someone else, please find another forum to do it on.  If you happen to meet with Victor or Dr. Hindle to discuss any parts of our project, you can put any general memos regarding our project here so that everyone can be kept up-to-date.  Format it as the follow:
 
-Topic
+Topic\n
 Person you met with and the date of the meeting
 Group members that were present
 Keynotes from the meeting
