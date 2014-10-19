@@ -6,6 +6,6 @@ lotsofcodingkitty is a project repository for CMPUT301.  The objective is to int
 ## Project Contents
 [Project Part 2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Project-Part-2)
 
-Project Part 3 -- Coming soon.
+[Project Part 3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Project-Part-3)
 
 Project Part 4 -- Coming soon.
