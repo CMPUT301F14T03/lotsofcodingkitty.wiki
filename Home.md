@@ -11,7 +11,7 @@ lotsofcodingkitty is a project repository for CMPUT301.  The objective is to int
 Project Part 4 -- Coming soon.
 
 ## Group Logistics
-[Meetings](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Meetings-Home-Page)
+[Meeting Notes](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Meetings-Home-Page)
 
 [Memos/Reminders](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Memos-And-Reminders)
 
