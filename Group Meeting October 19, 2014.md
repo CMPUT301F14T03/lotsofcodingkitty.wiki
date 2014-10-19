@@ -16,6 +16,7 @@
     * The interface is called by the controller.
 * Move the sorting functionality so that it is no longer associated with the post controller.  The views that require sorting will now call the class used for sorting the view's lists.
 * Updated and uploaded a revised version of the UML based on Victor's feedback.  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
 
 ## J-Unit Tests
