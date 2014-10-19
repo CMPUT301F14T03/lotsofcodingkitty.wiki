@@ -1,6 +1,4 @@
-Please check here often, as I will be posting up any reminder for scheduled meetings or important dates we've discussed here.  These reminders are for the group in general; if you have anything you need to discuss with someone else, please find another forum to do it on.  If you happen to meet with Victor or Dr. Hindle to discuss any parts of our project, you can put any general memos regarding our project here so that everyone can be kept up-to-date.
-
-Example:
+Please check here often, as I will be posting up any reminder for scheduled meetings or important dates we've discussed here.  These reminders are for the group in general; if you have anything you need to discuss with someone else, please find another forum to do it on.  If you happen to meet with Victor or Dr. Hindle to discuss any parts of our project, you can put any general memos regarding our project here so that everyone can be kept up-to-date. Example:
 |Topic| J-Unit test clarifications|
 |Consult| Victor on Jan 1|
 |Members Present| Eric|
