@@ -7,7 +7,7 @@
 [Requires Research](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#requires-research)|
 [Group Organization](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#group-organization)|
 [To-do](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#to-do-for-october-22-2014)|
-[Requires Clarification](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#requires-clarifications-ask-victor-or-dr-hindle)|
+[Requires Clarification](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#requires-clarifications-ask-victor-or-dr-hindle)||
 
 ## UML And OOA
 * Separate the data manager into two.  One that handles local device data management and one that handles server side data management.
