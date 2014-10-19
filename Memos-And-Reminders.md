@@ -3,9 +3,10 @@ Please check here often, as I will be posting up any reminder for scheduled meet
 Example:
 Topic: J-Unit test clarifications  
 Consult: Victor on Jan 1  
+Members Present: Eric  
+Keynotes: We need to make sure that all our assert() statements have a message body eg. assertEquals("1 is 1", 1, 1)  
 
-|Members Present| Eric|
-|Keynotes| We need to make sure that all our assert() statements have a message body eg. assertEquals("1 is 1", 1, 1)|
+Note: To get the single line break, end each line with at 2 blank spaces and then hit enter.
 
 ## Reminders
 **Please thoroughly comment your code!**  It is a waste of time for someone to sit there for hours trying to decipher what you have written.  Even if you need to write some long-winded explanation or comment the code line by line, **please do so.**
