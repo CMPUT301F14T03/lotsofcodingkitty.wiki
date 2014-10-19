@@ -24,6 +24,7 @@
 * Need to add messages to the assert() statements so that we know which test fails.
 * Need to add test functionality for exception paths.
 * Need to add test functionality for views.  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
 
 ## Use Cases (Requirements)
@@ -34,6 +35,7 @@
 
 ## Requires Research
 * Elastic search.  How does the server actually function?  What is it capable of?  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
 
 ## Group Organization
@@ -45,15 +47,18 @@
 **eg.** Josh is in charge of UI but he will not necessarily be the only one working on it. Others will work on UI but Josh will answer for the UI and be responsible for whatever happens to the UI. Josh will work on other aspects of the project but will head UI.
 * A member **will not** prevent other members from contributing to their current work.  Please understand that you're not the only one working on this project; if someone wants/feels like they can contribute to what you are currently working on, do not bogart your work.
 * Everyone should make an attempt to contribute to project once a day (even if it's a small commit).  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
 
 ## To-do (for October 22, 2014)
 * Select an issue(s) to work on.
 * Research elastic search.  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
 
 ## Requires Clarifications (Ask Victor or Dr. Hindle)
 * How does the server work?
 * Is there a way to test views without running an emulation or running from an Android device?
 * Clarify how our test suites are not actually J-Units.  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
