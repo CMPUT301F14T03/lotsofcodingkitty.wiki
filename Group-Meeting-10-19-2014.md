@@ -1,4 +1,4 @@
-Table Of Content  |
+##Table Of Content  |
 ---------------- |
 [UML And OOA](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#uml-and-ooa)|
 [J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#j-unit-tests)|
