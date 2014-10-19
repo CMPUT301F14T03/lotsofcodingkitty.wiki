@@ -1,4 +1,4 @@
-Please check here often, as I will be posting up any reminders for scheduled meetings or important dates we've discussed here.  These reminders are for the group in general; if you have anything you need to discuss with someone else, please find another forum to do it on.  If you happen to meet with Victor or Dr. Hindle to discuss any parts of our project, you can put any general memos regarding our project here so that everyone can be kept up-to-date. 
+Please check here often, as I will be posting up any reminders for scheduled meetings or important dates we've discussed here.  These reminders are for the group in general; if you have anything you need to discuss with someone else, please find another forum to do it on.  If you happen to meet with Victor or Dr. Hindle to discuss any parts of our project, you can put any general memos regarding our project here so that everyone can be kept up-to-date (under the memos section)
 
 Example:  
 **Topic:** J-Unit test clarifications  
@@ -16,3 +16,6 @@ Next scrums is for October 20, 2014 after class in the hallway for 5 minutes.  W
 
 ## Group Meetings
 Next group meeting is for October 22, 2014 after our meeting with Victor.
+
+## Memos
+None (for now...)
