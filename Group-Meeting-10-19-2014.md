@@ -1,5 +1,5 @@
-|Table of Content|
-
+Table Of Content  |
+----------------: |
 ## UML And OOA
 * Separate the data manager into two.  One that handles local device data management and one that handles server side data management.
 * Interface
