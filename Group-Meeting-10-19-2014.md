@@ -1,5 +1,5 @@
 Table Of Content  |
-----------------: |
+---------------- |
 [UML And OOA](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#uml-and-ooa)|
 ## UML And OOA
 * Separate the data manager into two.  One that handles local device data management and one that handles server side data management.
