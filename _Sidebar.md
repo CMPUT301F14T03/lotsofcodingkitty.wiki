@@ -8,5 +8,6 @@
     * [Application Source Code (Skeletons)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03app/src/ca/ualberta/cs/cmput301t03app)
     * [Glossary](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Glossary)
 * [Project Part 3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Project-Part-3)
-    * [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))
     * [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3))
+    * [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))
+    
