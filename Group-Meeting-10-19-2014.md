@@ -4,3 +4,31 @@
     * New data managers now implement an interface for saving and loading.
     * The interface is called by the controller.
 * Move the sorting functionality so that it is no longer associated with the post controller.  The views that require sorting will now call the class used for sorting the view's lists.
+* Updated and uploaded a revised version of the UML based on Victor's feedback.
+
+## J-Unit Tests
+* Test cases need textual descriptions at the beginning of the J-Unit that will communicate what the test suite is testing.
+* Need to add messages to the assert() statements so that we know which test fails.
+* Need to add test functionality for exception paths.
+* Need to add test functionality for views.
+
+## Use Cases (Requirements)
+* Need to remove redundancy from our use case list.  Ruby and Carly will do the preliminary revision.
+* Need to remove incorrectly identified use cases eg. Ones that are system controls.
+* Need to indicate how views will be tested eg. View-able on an emulator or an Android device.
+
+## Requires Research
+* Elastic search.  How does the server actually function?  What is it capable of?
+
+## Group Organization
+* Communication.  Everyone should be pro-active in updating and ensuring he/she knows what is going on.
+* Group meetings should have more focus and time should be used more efficiently to discuss important topics.  Meeting agenda should be followed closely and issues not immediately fixed should be saved for the next meeting or resolved outside of official meetings.
+* Shortened group meetings after the meeting with Victor on Wednesday's.  We will decide if a longer meeting is warranted during this time.
+* Issues will be self-assigned but everyone **must** be familiar with all aspects of the project.  In other words, if Dr. Hindle asks you about another part of the project that you are not currently working on, you should be able to explain it.
+* Scrum style issue tracking.  While everyone is responsible for having a hand and understanding every part, one person will be in charge of a specific part of the project.  
+eg. Josh is in charge of UI but he will not necessarily be the only one working on it. Others will work on UI but Josh will answer for the UI and be responsible for whatever happens to the UI. Josh will work on other aspects of the project but will head UI. 
+
+## Requires Clarifications (Ask Victor or Dr. Hindle)
+* How does the server work?
+* Is there a way to test views without running an emulation or running from an Android device?
+* Clarify how our test suites are not actually J-Units.
