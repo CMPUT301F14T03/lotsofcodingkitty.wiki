@@ -10,7 +10,6 @@
 |UC1|   |
 |---|---|
 |Use case name:|Browse questions
-|Scenario:|Actor opens up application to see questions, latest/newest by default
 |Triggering event:|Actor wants to view question list
 |Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
 |Actors:|User, Author
@@ -29,7 +28,6 @@ Test| N/A
 UC2||
 |-----|----|
 Use case name:|View question details
-Scenario:|Actor opens up a question thread to see its details, eg. body text of the question
 Triggering event:|Actor wants to view details of a question
 Brief description:|Allows User to view the details of a question, eg. body text of the question
 Actors:|User, Author
@@ -47,7 +45,6 @@ Test| N/A
 UC3||
 |----|----|
 Use case name:|View answers
-Scenario:|Actor opens up a question thread to see its answers and comments
 Triggering event:|User wants to view answers to the selected question
 Brief description:|Allows Actor to view the list of answers to the selected question.
 Actors:|User, Author
@@ -63,7 +60,6 @@ Test| N/A
 UC4||
 |----|----|
 Use case name:|View by filter 
-Scenario:|Actor selects option to filter questions by upvotes, popularity, favorites, date, or has picture
 Triggering event:|Actor wants to view list of filtered questions
 Brief description:|Allows Actor to view the list of filtered questions by descending criteria
 Actors:|User, Author
@@ -86,7 +82,6 @@ Test Source|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/
 UC5||
 |----|----|
 Use case name:|View number of answers to a question.
-Scenario:|Actor sees
 Triggering event:|Actor wants to view the number of answers to a question
 Brief description:|Allows user to view the amount of answers to a question.
 Actors:|User,System
@@ -104,7 +99,6 @@ Test|N/A
 UC6||
 |---|---|
 Use case name:|Upvote question 
-Scenario:|User wants to upvote a question to show their appreciation.
 Triggering event:|User upvotes a question.
 Brief description:|When a user believes that a question should be more popular, they can upvote the question to increase that question's score
 Actors:|User, Author
@@ -122,7 +116,6 @@ Test Source|[testUpvoteQuestion](https://github.com/CMPUT301F14T03/lotsofcodingk
 UC7||
 |---|---|
 Use case name:|Upvote answers 
-Scenario:|User finds an answer they want to upvote.
 Triggering event:|User finds an answer they want to upvote.
 Brief description:|When users browse answers to questions and they find an answer that they like, the user can upvote it.
 Actors:|User, Author
@@ -141,7 +134,6 @@ Test Source|[testUpvoteAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkit
 UC8||
 |---|---|
 Use case name:|View cached questions and answers
-Scenario:|User views cached questions
 Triggering event:|User wants to view cached questions.
 Brief description:|If there is a question or answer the user is interested but can't read it at the moment, they can indicate to the system that they want to view it later.
 Actors:|User, Author
@@ -158,7 +150,6 @@ Test|N/A
 UC9||
 |---|---|
 Use case name:|Search
-Scenario:|User wants to search for an item
 Triggering event:|There is an item the user wants to search for.
 Brief description:|The user can search for questions and answers using the search feature
 Actors:|User, Author
@@ -194,7 +185,6 @@ Test Source|[testSeaveLoadQuestionList](https://github.com/CMPUT301F14T03/lotsof
 UC11||
 |---|---|
 Use case name:|Post question
-Scenario:|The Author asks a question
 Triggering event:|The Author wants to post question
 Brief description:|Allows Authors to post questions for other viewers to see.
 Actors:|Author
@@ -217,7 +207,6 @@ Test Source |[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingki
 UC12||
 |---|---|
 Use case name:|Post answer
-Scenario:|Author wants to answer a question 
 Triggering event:|Author wants to post an answer to a question
 Brief description:|When authors post questions, other authors can post answers to these questions.
 Actors:|Author
@@ -239,7 +228,6 @@ Test Source |[testPostAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkitt
 UC13||
 |---|---|
 Use case name:|Comment on a question
-Scenario:|User wants to comment on a question
 Triggering event:|The user wants to comment on a question
 Brief description:|Sometimes questions might need some clairfication, so the system allows users to comment on questions to help clairfy them.
 Actors:|Author
@@ -261,7 +249,6 @@ Test Source |[testPostCommentToQuestion](https://github.com/CMPUT301F14T03/lotso
 UC14||
 |---|---|
 Use case name:|Comment on an answer.
-Scenario:|User wants to comment on an answer.
 Triggering event:|The user wants to comment on a answer.
 Brief description:|Sometimes answers might need some clarification, so the system allows users to comment on answers to help clarify them.
 Actors:|Author
@@ -283,7 +270,6 @@ Test Source |[testPostCommentToAnswer](https://github.com/CMPUT301F14T03/lotsofc
 UC15||
 |---|---|
 Use case name:|Mark questions as favorite.
-Scenario:|User adds a question to their favorites list.
 Triggering event:|The user wants to add a question to their favorites list.
 Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list.
 Actors:|User, Author
@@ -302,7 +288,6 @@ Test Source | [testMakeFavorite](https://github.com/CMPUT301F14T03/lotsofcodingk
 UC16||
 |---|---|
 Use case name:|Save favorited questions to local drive.
-Scenario:| User reads a question that they really like and would like to save for future use.
 Triggering event:|The user wants to add a question to their favorites list.
 Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list. Upon favoriting a question, the favorite list is automatically saved to internal storage.
 Actors:|System
@@ -320,7 +305,6 @@ Test Source| [testSaveFavorites](https://github.com/CMPUT301F14T03/lotsofcodingk
 UC17||
 |---|---|
 Use case name:|Set username.
-Scenario:|User wants to set username for when writing a post.
 Triggering event:|An author must have a username in order to post.
 Brief description:|Upon wanting to post a question/answer/comment, the author is prompt to set a username that will be displayed in the post.
 Actors:|Author
@@ -339,7 +323,6 @@ Test Source | [testSetName](https://github.com/CMPUT301F14T03/lotsofcodingkitty/
 UC18||
 |---|---|
 Use case name:|Attach pictures to a question.
-Scenario:|An image is attached to a question.
 Triggering event:|The author wants to include an image to his/her question.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to a question.
 Actors:|Author
@@ -360,7 +343,6 @@ Test Source|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lots
 UC19||
 |---|---|
 Use case name:|Attach pictures to an answer.
-Scenario:|User attaches an image to an answer.
 Triggering event:|The author wants to include an image to his/her answer.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to an answer.
 Actors:|Author
@@ -380,7 +362,6 @@ Test Source|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lots
 UC20||
 |---|---|
 Use case name:|Save questions asked.
-Scenario:|Question is saved to internal storage when it is created.
 Triggering event:|Author posts a question.
 Brief description:|When the author posts a question, the question is automatically saved to internal storage.
 Actors:|Author
@@ -397,7 +378,6 @@ Test Source|[testSaveLoadQuestionList](https://github.com/CMPUT301F14T03/lotsofc
 UC21||
 |---|---|
 Use case name:|Ensure picture is less than 64KB.
-Scenario:|System attaches a picture to a post and checks the size.
 Triggering event:|Author wants to attach a picture.
 Brief description:|When the author wants to attach a picture, the system needs to ensure the size is less than 64kb.
 Actors:|System administrator
@@ -414,7 +394,6 @@ Test Source|[ensurePicLessThan64k](https://github.com/CMPUT301F14T03/lotsofcodin
 UC22||
 |---|---|
 Use case name:|Pull comments, questions and answers when connected
-Scenario:|System pulls comments, questions and answers when connected
 Triggering event:| System gets connection to the server
 Brief description:|When the system detects connection to the server, the System pulls comments, questions and answers when connected
 Actors:| User, Author
@@ -430,7 +409,6 @@ Test Source|[testPullFromServer](https://github.com/CMPUT301F14T03/lotsofcodingk
 UC23||
 |---|---|
 Use case name:|View favorites
-Scenario:| Actor views previously favorited questions 
 Triggering event:| Actor wants to view the questions they have favorited
 Brief description:| Allows Actor to view their favorited questions separate from other questions
 Actors:| User, Author
@@ -446,7 +424,6 @@ Exception Path :| 2. There are no favorited questions
 UC24||
 |---|---|
 Use case name:|View posted questions
-Scenario:| Author views previously posted questions 
 Triggering event:| Author wants to view the questions they have favorited
 Brief description:| Allows Author to view their previously posted questions separate from other questions
 Actors:| Author
@@ -463,7 +440,6 @@ Test Source|[testPushToServer](https://github.com/CMPUT301F14T03/lotsofcodingkit
 UC25||
 |---|---|
 Use case name:|Push comments, questions and answers when connected
-Scenario:|System pushes comments, questions and answers when connected
 Triggering event:| System gets connection to the server
 Brief description:|When the system detects connection to the server, the System pushes comments, questions and answers when connected
 Actors:| System
@@ -478,7 +454,6 @@ Test|N/A
 UC26||
 |---|---|
 Use case name:|View saved questions
-Scenario:| Author views previously saved questions that were marked to be read later
 Triggering event:| Author wants to view the questions they have marked to read later
 Brief description:| Allows Author to view their previously posted questions separate from other questions
 Actors:| Author
