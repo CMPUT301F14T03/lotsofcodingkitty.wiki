@@ -10,4 +10,7 @@
 * [Project Part 3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Project-Part-3)
     * [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3))
     * [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))
+*[Meeting Notes](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Meetings-Home-Page)
+*[Memos/Reminders](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Memos-And-Reminders)
+*[Research](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Research)
     
