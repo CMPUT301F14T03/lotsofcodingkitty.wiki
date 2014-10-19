@@ -31,6 +31,7 @@
 * Need to remove redundancy from our use case list.  Ruby and Carly will do the preliminary revision.
 * Need to remove incorrectly identified use cases eg. Ones that are system controls.
 * Need to indicate how views will be tested eg. View-able on an emulator or an Android device.  
+
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
 
 ## Requires Research
