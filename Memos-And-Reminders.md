@@ -9,7 +9,7 @@ Example:
 Note: To get the single line break, end each line with at 2 blank spaces and then hit enter.
 
 ## Reminders
-**Please thoroughly comment your code!**  It is a waste of time for someone to sit there for hours trying to decipher what you have written.  Even if you need to write some long-winded explanation or comment the code line by line, **please do so.**
+1. **Please thoroughly comment your code!**  It is a waste of time for someone to sit there for hours trying to decipher what you have written.  Even if you need to write some long-winded explanation or comment the code line by line, **please do so.**
 
 ## Scrums
 Next scrums is for October 20, 2014 after class in the hallway for 5 minutes.  We'll be addressing how to refine group communication.
