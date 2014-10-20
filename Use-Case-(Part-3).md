@@ -36,7 +36,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
 ||4. System displays all details of selected question
-||5. System saves read questions to cache
+||5. System saves read questions to cache 
 Exception Path :|3. EP1
 ||3. EP2
 Test| N/A
@@ -52,9 +52,10 @@ Output:|Displays details of selected question and answers to that question.
 Normal Execution Path|1. Actor invokes UC2
 ||2. System displays answers to question
 ||3. Actor reads answers to that question
+||4. System caches just read question
 Exception Path :|2. EP1
 ||2. EP2
-Test| N/A
+Test| N/Amount
 
 UC4||
 |----|----|
@@ -71,10 +72,10 @@ Normal Execution Path|1. Actor invokes UC1
 ||5. System displays the filtered list on the screen:
 ||5.1. Up votes score: from highest to lowest.
 ||5.2. Favorites : Actor selected favorites, by time favorited
-||5.3. Date : by most recent to oldest
-||5.4. Has pic : by most recent to oldest
+||5.3. Date : by most recent to oldest depending on timestamp of question
+||5.4. Has pic : by those that most recently have been added and have a picture
 Exception Path :|4. EP1
-||4. EP2
+||4. EP2mount
 Test Description| Tests if methods filter properly
 Test Source|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 
@@ -82,7 +83,7 @@ UC5||
 |----|----|
 Use case name:|View number of answers to a question.
 Triggering event:|Actor wants to view the number of answers to a question
-Brief description:|Allows user to view the amount of answers to a question.
+Brief description:|Allows user to view the numbermount of answers to a question.
 Actors:|User,System
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and the number of answers to that question.
@@ -164,23 +165,6 @@ Exception Path :|3. There are no questions/answers with that keyword
 Test Description| Tries to search for some topics and asserts they're found
 Test Source| [testSearch](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
 
-UC10||
-|---|---|
-Use case name:|Cache read questions and answers
-Scenario:|User sees a question or answer they will want to read later.
-Triggering event:|User doesn't want to read an answer or question now but they will later
-Brief description:|If a user see a question or answer they want to read but they can't at the moment, they can cache it to read it later.
-Actors:|User, Author
-Input:|User selects a question or answer to be save for later use.
-Output:|System saves the question or answer on the user's system to be viewed later.
-Normal Execution Path|1. Actor invokes UC2
-||2. System saves the selected question to local cache file
-||3. System notifies the user that it has been saved.
-Exception Path :|2. Devices attempts to save selected question object to local cache file
-||2.1 Device memory is full. Display error “Memory is full”
-Test Description| Saves the read questions and answers and asserts the load returns the lists.
-Test Source|[testSeaveLoadQuestionList](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
-
 UC11||
 |---|---|
 Use case name:|Post question
@@ -194,6 +178,7 @@ Normal Execution Path|1. Author invokes UC1
 ||3. The system prompts the author to provide a username,subject title, and body of question.
 ||4. The Author provides the details.
 ||5. The system creates the question and refreshes the question lists for all other users
+||6. The system saves the question asked to local drive to be seen for future use.
 Exception Path :|4 The author doesn't provide a username or subject title or body of question.
 ||4.1 The system prompts the author for the missing information.
 ||5. The user is not currently connected to the internet
@@ -331,10 +316,13 @@ Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC12.
 ||3. User chooses option to attach an image.
 ||4. User takes a photo or chooses existing file to attach.
-||5. System invokes UC22.
+||5. System checks if picture is less than 64KB
 ||6. Image is attached to question post.
-Exception Path :|4.1 The image is not of a supported type.
-||4.1.1 Error message shown on display "This image type not is supported."
+Exception Path :|4 The image is not of a supported type.
+||4.1 Error message shown on display "This image type not is supported."
+||5. Picture is larger than 64KB
+||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
+||5.2 System prompts to attach another picture
 Test Description| Adds picture to question and asserts picture is attached.
 Test Source|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 
@@ -351,44 +339,15 @@ Normal Execution Path|1. User invokes UC1
 ||2. User invokes UC13.
 ||3. User chooses option to attach an image.
 ||4. User takes a photo or chooses existing file to attach.
-||5. System invokes UC22.
+||5. System checks if image is less than 64KB
 ||6. Image is attached to question post.
 Exception Path :|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
+||5. Picture is larger than 64KB
+||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
+||5.2 System prompts to attach another picture
 Test Description| Adds picture to answer and asserts picture is attached.
 Test Source|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
-
-UC20||
-|---|---|
-Use case name:|Save questions asked.
-Triggering event:|Author posts a question.
-Brief description:|When the author posts a question, the question is automatically saved to internal storage.
-Actors:|Author
-Input:|Author posts a question.
-Output:|Question is saved to internal storage.
-Normal Execution Path|1. User invokes UC1
-||2. User invokes UC12.
-||3. Question is saved to internal storage.
-Exception Path :|3.Memory in internal storage is full.
-||3.1 Error message "Internal memory is full" is printed.
-Test Description| Authors a question, saves it,loads it and asserts the loaded question is the same.
-Test Source|[testSaveLoadQuestionList](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
-
-UC21||
-|---|---|
-Use case name:|Ensure picture is less than 64KB.
-Triggering event:|Author wants to attach a picture.
-Brief description:|When the author wants to attach a picture, the system needs to ensure the size is less than 64kb.
-Actors:|System administrator
-Input:|Author wants to attach a picture.
-Output:|No output.
-Normal Execution Path|1. User wants to attach a picture.
-||2. System checks if picture is less than or equal to 64KB.
-||3. System adds picture to post
-Exception Path :|2. Picture is greater than 64KB.
-||2.1 Error message: "Size of image is too large; must not be greater than 64KB." is printed.
-Test Description| Uploads picture and asserts size is less than 64KB.
-Test Source|[ensurePicLessThan64k](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 
 UC22||
 |---|---|
