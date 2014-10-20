@@ -4,5 +4,4 @@ eg. www.youtube.com -- Site for videos.
 Thanks,
 Eric
 
-This links to the elastic search documentation for generating the JSON document. Basically, this is how we'll be able to save each question as a separate JSON object.
-[Generating JSON Document (Elasticsearch Documentation)](http://www.elasticsearch.org/guide/en/elasticsearch/client/java-api/current/index_.html)
+[Generating JSON Document (Elasticsearch Documentation)](http://www.elasticsearch.org/guide/en/elasticsearch/client/java-api/current/index_.html) - This links to the elastic search documentation for generating the JSON document. Basically, this is how we'll be able to save each question as a separate JSON object.
