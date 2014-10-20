@@ -11,7 +11,7 @@ Note: To get the single line break, end each line with at 2 blank spaces and the
 ## Reminders
 1. **Please thoroughly comment your code!**  It is a waste of time for someone to sit there for hours trying to decipher what you have written.  Even if you need to write some long-winded explanation or comment the code line by line, **please do so.**
 
-2. If you've added new pages to the Wiki or need a picture to be linked to in the Wiki, please let me know.   I will add link everything up.  
+2. If you've added new pages to the Wiki or need a picture to be linked to in the Wiki, please let me know.   I will link everything up.  
 -- Eric
 
 ## Scrums
