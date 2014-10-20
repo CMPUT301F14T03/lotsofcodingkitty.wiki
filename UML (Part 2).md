@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/UMLV2.png)
+![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/UMLproj2.png)
