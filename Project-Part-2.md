@@ -4,7 +4,7 @@
 
 [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Cases-(Part-2))
 
-[UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/UMLproj2.png)
+[UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-2))
 
 [Release Plan (Gantt Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan)
 
