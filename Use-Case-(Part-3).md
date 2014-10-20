@@ -28,7 +28,7 @@ UC2||
 |-----|----|
 Use case name:|View question details
 Triggering event:|Actor wants to view details of a question
-Brief description:|Allows User to view the details of a question, eg. body text of the question
+Brief description:|System allows user to choose a question to view the details, eg. body text of the question
 Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question
@@ -45,7 +45,7 @@ UC3||
 |----|----|
 Use case name:|View answers
 Triggering event:|User wants to view answers to the selected question
-Brief description:|Allows Actor to view the list of answers to the selected question.
+Brief description:|System allows Actor to view the list of answers to the selected question.
 Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and answers to that question.
@@ -61,7 +61,7 @@ UC4||
 |----|----|
 Use case name:|View by filter 
 Triggering event:|Actor wants to view list of filtered questions
-Brief description:|Allows Actor to view the list of filtered questions by descending criteria
+Brief description:|System allows Actor to view the list of filtered questions by descending criteria
 Actors:|User, Author
 Input:|Actor selects an option to filter questions
 Output:|List of filtered questions
@@ -83,7 +83,7 @@ UC5||
 |----|----|
 Use case name:|View number of answers to a question.
 Triggering event:|Actor wants to view the number of answers to a question
-Brief description:|Allows user to view the numbermount of answers to a question.
+Brief description:|System allows user to view the number of answers to a question.
 Actors:|User,System
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and the number of answers to that question.
@@ -100,7 +100,7 @@ UC6||
 |---|---|
 Use case name:|Upvote question 
 Triggering event:|User upvotes a question.
-Brief description:|When a user believes that a question should be more popular, they can upvote the question to increase that question's score
+Brief description:|When a user thinks a question is a good question, user can upvote so that others will be able to see that others have voted that the particular question is a good question to read
 Actors:|User, Author
 Input:|User wants to upvote a question
 Output:|Question becomes upvoted and the counter is updated
@@ -117,7 +117,7 @@ UC7||
 |---|---|
 Use case name:|Upvote answers 
 Triggering event:|User finds an answer they want to upvote.
-Brief description:|When users browse answers to questions and they find an answer that they like, the user can upvote it.
+Brief description:|When a user thinks an answer answered a question particularily good, user can upvote so that others will be able to see that others have voted that the particular answer is a good question to read
 Actors:|User, Author
 Input:|User upvotes an answer.
 Output:|Increments the score on an answer
@@ -135,7 +135,7 @@ UC8||
 |---|---|
 Use case name:|View cached questions and answers
 Triggering event:|User wants to view cached questions.
-Brief description:|If there is a question or answer the user is interested but can't read it at the moment, they can indicate to the system that they want to view it later.
+Brief description:|If there is a question or answer the user is interested but can't read at the moment, they can indicate to the system that they want to view it later regardless if they are offline or online.
 Actors:|User, Author
 Input:|User has cached questions and they choose to view them.
 Output:|Displays the list of cached questions and answers.
@@ -151,7 +151,7 @@ UC9||
 |---|---|
 Use case name:|Search
 Triggering event:|There is an item the user wants to search for.
-Brief description:|The user can search for questions and answers using the search feature
+Brief description:|The user can search for questions and answers inside the server or on their local device
 Actors:|User, Author
 Input:| Actor enters a word in the search box.
 Output:|Displays list of all related items to the keyword
@@ -169,7 +169,7 @@ UC11||
 |---|---|
 Use case name:|Post question
 Triggering event:|The Author wants to post question
-Brief description:|Allows Authors to post questions for other viewers to see.
+Brief description:|If an author would like to ask a question to other users, the system allows them to post a question on the forum
 Actors:|Author
 Input:|Author selects to write a question 
 Output:|The system displays the new question for all users to see.
