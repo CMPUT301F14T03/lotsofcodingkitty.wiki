@@ -1,6 +1,7 @@
 ##Table Of Content
 |Topics|
 |----------------|
+[Attendance]()
 [UML And OOA](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#uml-and-ooa)|
 [J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#j-unit-tests)|
 [Use Cases (Requirements)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#use-cases-requirements)|
@@ -8,6 +9,9 @@
 [Group Organization](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#group-organization)|
 [To-do](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#to-do-for-october-22-2014)|
 [Requires Clarification](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-10-19-2014#requires-clarifications-ask-victor-or-dr-hindle)|
+
+## Attendance
+* Members that attended were: Carly, Dominik, Eric, Josh, Ruby and Theo
 
 ## UML And OOA
 * Separate the data manager into two.  One that handles local device data management and one that handles server side data management.
