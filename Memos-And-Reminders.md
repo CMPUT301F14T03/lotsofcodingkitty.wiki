@@ -18,10 +18,9 @@ Note: To get the single line break, end each line with at 2 blank spaces and the
 -- Eric
 
 ## Scrums
-Next scrums is for October 20, 2014 after class in the hallway for 5 minutes.  We'll be addressing how to refine group communication.
+None scheduled
 
 ## Group Meetings
-* Skype meeting: October 20, 2014
 * Next group meeting is for October 22, 2014 after our meeting with Victor.
 
 ## Memos
