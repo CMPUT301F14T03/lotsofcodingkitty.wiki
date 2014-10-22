@@ -14,6 +14,9 @@ Note: To get the single line break, end each line with at 2 blank spaces and the
 2. If you've added new pages to the Wiki or need a picture to be linked to in the Wiki, please let me know.   I will link everything up.  
 -- Eric
 
+3. When you're  making a pull request, please make the description... descriptive.  I don't want to see "NOOOOOOOOOOOICE" as the pull request description.  
+-- Eric
+
 ## Scrums
 Next scrums is for October 20, 2014 after class in the hallway for 5 minutes.  We'll be addressing how to refine group communication.
 
