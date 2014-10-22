@@ -13,6 +13,8 @@
 ## Attendance
 * Members that attended were: Carly, Dominik, Eric, Josh, Ruby and Theo
 
+[Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-19,-2014#table-of-content)
+
 ## UML And OOA
 * Separate the data manager into two.  One that handles local device data management and one that handles server side data management.
 * Interface
