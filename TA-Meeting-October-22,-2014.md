@@ -13,9 +13,13 @@
 * The scenarios for the test cases must be a realistic representation of what a user would experience.
 * Test conditional guards if they are used.
 
+[Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#table-of-content)
+
 ## Use Case Description
 * Create a field in the use case descriptions that describe what the test suite for the particular use case is testing.  The description must describe every test suite (method) in the J-unit that is linked.  
 * Use cases are only scenarios that a user would experience and the corresponding descriptions should only about what a user would need to do to complete the use case.
+
+[Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#table-of-content)
 
 ## UML
 * UML is too thin.
@@ -24,5 +28,9 @@
     * Needs to be split into local data manager and network manager, both of which utilizes an interface.
 * Once the UML has been revised, e-mail the revised version to Victor for review.
 
+[Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#table-of-content)
+
 ## Group Organization
 * Try to do some pair programming.
+
+[Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#table-of-content)
