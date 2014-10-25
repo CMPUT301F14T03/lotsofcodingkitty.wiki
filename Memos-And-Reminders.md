@@ -17,11 +17,13 @@ Note: To get the single line break, end each line with at 2 blank spaces and the
 3. When you're  making a pull request, please make the description... descriptive.  I don't want to see "NOOOOOOOOOOOICE" as the pull request description.  
 -- Eric
 
+4. Do not push the bin, gen or config folders to the repo.  Use .gitignore and add these directories to the ignore list.
+
 ## Scrums
 None scheduled
 
 ## Group Meetings
-* Next group meeting is for October 22, 2014 after our meeting with Victor.
+* Next group meeting is for October 29, 2014 after our meeting with Victor.
 
 ## Memos
-None (for now...)
+* Eric is away for the weekend of October 24 - October 26.  I will be able to update the Wiki, but do not have access to a computer with Dia or any IDE's.
