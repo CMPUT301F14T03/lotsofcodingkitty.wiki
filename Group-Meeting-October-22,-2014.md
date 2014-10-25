@@ -25,7 +25,7 @@
         * UML: Dominik, Theo
         * Issue Tracker And Gantt Chart: Ruby
 
-* Pull masters for this week: Dominik, Josh  
+* Pull masters for this week: Dominik, Josh
 * Tentative pull masters for next week: Carly, Theo  
 * Do not push bin, gen or config files (added to the reminders).
 
