@@ -1,7 +1,7 @@
 ## Table Of Content
 |-------------------|
 [J-Unit Test](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#j-unit-test) |
-[Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#use-case-description |
+[Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#use-case-description) |
 [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#uml) |
 [Group Organization](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#group-organization) |
 
