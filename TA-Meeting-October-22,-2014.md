@@ -1,3 +1,10 @@
+## Table Of Content
+|-------------------|
+[J-Unit Test](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#j-unit-test) |
+[Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#use-case-description |
+[UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#uml) |
+[Group Organization](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/TA-Meeting-October-22,-2014#group-organization) |
+
 ## J-Unit Test
 * Creating test suites for the getX() methods (where X is some attribute or object) to ensure that the expected object or attribute is returned correctly.  
 * Test object creation using incorrect inputs; in this case, the object should not be created.  
