@@ -1,3 +1,10 @@
+## Table Of Content
+|Topics|
+|------|
+[Attendance]()|
+[Group Organization]()|
+[To-Do]()|
+
 ## Attendance
 * Members that attended were: Carly, Dominik, Eric, Josh, Ruby and Theo
 
@@ -15,3 +22,14 @@
         * Readme: Josh
         * UML: Dominik, Theo
         * Issue Tracker And Gantt Chart: Ruby
+
+* Pull masters for this week: Dominik, Josh  
+* Tentative pull masters for next week: Carly, Theo  
+* Do not push bin, gen or config files (added to the reminders).
+
+## To-Do
+* Complete views/user interfaces.  
+* Complete the functionality for add questions, add answers, and add comments.  
+* Complete functionality for local save and load.  
+* Revise and flesh out the UML.
+* Start working on network functionality.
