@@ -23,9 +23,9 @@
         * Wiki: Eric
         * Readme: Josh
         * UML: Dominik, Theo
-        * Issue Tracker And Gantt Chart: Ruby
-
-* Pull masters for this week: Dominik, Josh * Tentative pull masters for next week: Carly, Theo  
+        * Issue Tracker And Gantt Chart: Ruby  
+* Pull masters for this week: Dominik, Josh  
+* Tentative pull masters for next week: Carly, Theo  
 * Do not push bin, gen or config files (added to the reminders).
 
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Group-Meeting-October-22,-2014#table-of-content)
