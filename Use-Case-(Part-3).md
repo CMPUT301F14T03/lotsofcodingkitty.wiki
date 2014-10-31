@@ -24,7 +24,7 @@ Exception Path :|2. EP1
 ||2. EP2
 Test| N/A
 
-UC2||
+UC2|DONE (except for step 5)|
 |-----|----|
 Use case name:|View question details
 Triggering event:|Actor wants to view details of a question
@@ -79,7 +79,7 @@ Exception Path :|4. EP1
 Test Description| Tests if methods filter properly
 Test Source|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 
-UC5||
+UC5|DONE|
 |----|----|
 Use case name:|View number of answers to a question.
 Triggering event:|Actor wants to view the number of answers to a question
@@ -96,7 +96,7 @@ Exception Path :|1.2 & 2.2 EP1
 ||1.2 & 2.2 EP2
 Test|N/A
 
-UC6||
+UC6|DONE|
 |---|---|
 Use case name:|Upvote question 
 Triggering event:|User upvotes a question.
@@ -113,7 +113,7 @@ Exception Path :|2. EP1
 Test Description| Upvotes a question and asserts the count is one.
 Test Source|[testUpvoteQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
 
-UC7||
+UC7|DONE|
 |---|---|
 Use case name:|Upvote answers 
 Triggering event:|User finds an answer they want to upvote.
@@ -286,7 +286,7 @@ Exception Path :|4.Memory in internal storage is full.
 Test Description| Save favorite list to local drive, loads and asserts if they're the same.
 Test Source| [testSaveFavorites](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/FavoritesTest.java)
 
-UC17||
+UC17|DONE|
 |---|---|
 Use case name:|Set username.
 Triggering event:|An author must have a username in order to post.
