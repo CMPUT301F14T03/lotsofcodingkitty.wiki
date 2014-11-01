@@ -20,20 +20,37 @@ If no questions populate, there may not be any questions asked yet. You may also
 
 If you like a particular question and would like to increase its rank, you may "up-vote" the question. 
 
-Select the desired question from the main question list. This will take you to a detailed view of the selected question, showing you the question title, question body, and other details about it. Select the up arrow to the left of the question information. The up-vote score is incremented.
+1. Select the desired question from the main question list. This will take you to a detailed view of the selected question, showing you the question title, question body, and other details about it. 
+2. Select the up arrow to the left of the question information. The up-vote score is incremented.
 
 ###"Favoriting" a question:
 
-If you really like a question, you can "favorite" it. Select the question from the main question list. This brings you to a detailed view of the question. Select the star icon to add the question to your "favorites".
+If you really like a question, you can "favorite" it. 
+
+1. Select the question from the main question list. This brings you to a detailed view of the question. 
+2. Select the star icon to add the question to your "favorites".
 
 ###Answering a question:
 
-If you have an answer for a question, you can add an answer to the question. Select the question from the main question list. This brings you to a detailed view of the question. Click the large black button at the top, that reads "A N S W E R". Fill in the fields and click "Answer".
+If you have an answer for a question, you can add an answer to the question. 
+
+1. Select the question from the main question list. This brings you to a detailed view of the question. 
+2. Click the large black button at the top, that reads "A N S W E R". Fill in the fields and click "Answer".
 
 ###Up-voting an answer:
 
+If you like an answer of a question, you can "up-vote" the answer. 
+
+1. Locate the answer from the question's answer list. 
+2. Select the up arrow to increment the answer's up-vote score.
+
 ###Commenting on a question and answer: 
 
+If you wish to clarify or add information to a question or answer, you can add a comment.
+
+1. From the question's detailed view, select the question or answer's comment icon. You can also select any of the question or answer's text to go to their respective comments section.
+2. Click the large black button at the top of the comments section that reads "C O M M E N T". A dialog box will appear.
+3. Fill in the fields and select "Comment".
 
 ##USER HOME STUFF:
 
