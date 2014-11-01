@@ -1,17 +1,17 @@
 User Manual
 -----------
 
-**ON APP START-UP:
+#ON APP START-UP:
 
-*Browsing questions:
+##Browsing questions:
 Upon opening the application, a list of ready-asked questions may appear for you to browse. 
 
 If no questions populate, there may not be any questions asked yet. You may also not be connected to the server. Check your connection. 
 
 
-QUESTION AND ANSWER STUFF:
+#QUESTION AND ANSWER STUFF:
 
-Asking a question:
+##Asking a question:
 
 At the top of the first screen, click the large black button with text "A S K" to bring up a dialog box. Here, fill in the fields of your question - the question title, question body  (for detailed explanation), and a required user name. Click "Ask".
 
