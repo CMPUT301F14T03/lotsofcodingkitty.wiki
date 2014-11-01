@@ -58,7 +58,7 @@ If you wish to clarify or add information to a question or answer, you can add a
 
 ###View my written questions:
 
-View my written answers:
+###View my written answers:
 
 
 Checking your connection: <-- may not need this depending on how we implement the sync
