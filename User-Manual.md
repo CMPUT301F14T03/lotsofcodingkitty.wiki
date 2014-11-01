@@ -13,7 +13,8 @@ If no questions populate, there may not be any questions asked yet. You may also
 
 ###Asking a question:
 
-At the top of the first screen, click the large black button with text "A S K" to bring up a dialog box. Here, fill in the fields of your question - the question title, question body  (for detailed explanation), and a required user name. Click "Ask".
+1. At the top of the first screen, click the large black button with text "A S K" to bring up a dialog box. 
+2. Here, fill in the fields of your question - the question title, question body  (for detailed explanation), and a required user name. Click "Ask".
 
 ###Up-voting question:
 
