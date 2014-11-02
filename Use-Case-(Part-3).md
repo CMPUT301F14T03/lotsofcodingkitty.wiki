@@ -410,7 +410,7 @@ Test|N/A
 
 UC26||
 |---|---|
-Use case name:|View saved questions
+Use case name:|View "to-read" questions
 Triggering event:| Author wants to view the questions they have marked to read later
 Brief description:| Allows Author to view their previously posted questions separate from other questions
 Actors:| Author
