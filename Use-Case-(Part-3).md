@@ -41,7 +41,7 @@ Exception Path :|3. EP1
 ||3. EP2
 Test| N/A
 
-UC3||
+UC3|DONE|
 |----|----|
 Use case name:|View answers
 Triggering event:|User wants to view answers to the selected question
@@ -52,7 +52,6 @@ Output:|Displays details of selected question and answers to that question.
 Normal Execution Path|1. Actor invokes UC2
 ||2. System displays answers to question
 ||3. Actor reads answers to that question
-||4. System caches just read question
 Exception Path :|2. EP1
 ||2. EP2
 Test| N/Amount
