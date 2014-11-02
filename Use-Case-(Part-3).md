@@ -164,7 +164,7 @@ Exception Path :|3. There are no questions/answers with that keyword
 Test Description| Tries to search for some topics and asserts they're found
 Test Source| [testSearch](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
 
-UC11||
+UC11|DONE (Except for saving) |
 |---|---|
 Use case name:|Post question
 Triggering event:|The Author wants to post question
@@ -187,7 +187,7 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 Test Description| Posts a question and asserts the size of the question list to one.
 Test Source |[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
 
-UC12||
+UC12|DONE(System doesn't save here?)|
 |---|---|
 Use case name:|Post answer
 Triggering event:|Author wants to post an answer to a question
