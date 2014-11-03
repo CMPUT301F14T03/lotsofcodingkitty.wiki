@@ -23,7 +23,7 @@ Normal Execution Path|1. Actor opens application
 Exception Path :|2. EP1
 ||2. EP2
 Test Description| Tests visibility of listview of questions
-|Tests adding question adds to listview in UI
+||Tests adding question adds to listview in UI
 Test Source |[MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java) 
 
 UC2||
