@@ -22,7 +22,9 @@ Normal Execution Path|1. Actor opens application
 ||3. System displays questions, latest/newest by default
 Exception Path :|2. EP1
 ||2. EP2
-Test| N/A
+Test Description| Tests visibility of listview of questions
+|Tests adding question adds to listview in UI
+Test Source |[MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java) 
 
 UC2||
 |-----|----|
@@ -464,4 +466,3 @@ Normal Execution Path|1. Author tells system they would like to see their saved 
 Exception Path :| 2. There are no saved questions
 ||2.1 System displays error message "No questions found"||
 Test|N/A
-
