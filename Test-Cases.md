@@ -20,6 +20,7 @@
 
 2.It must be verified that the questions loaded are the same ones from the server
 
+Tests Associated: [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java) [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [TestBrowseQuestions.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
 
 ***
 
@@ -47,6 +48,7 @@
 
 3.It must be verified that the question displayed is the same as the question pulled from the server.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
 
 ***
 
@@ -71,6 +73,7 @@
 
 2.It must be verified that the question selected is the same question loaded from file.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
 
 ***
 
@@ -99,7 +102,7 @@
 
 4.It must be verified that the list of answers displayed is the same as the list pulled from the server.
 
-
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java)
 ***
 
 ### **Test case ID: TC#5**
@@ -124,7 +127,7 @@
 
 3.It must be verified that the question selected is the same question loaded from file.
 
-
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java)
 ***
 ### **Test case ID: TC#6**
 
@@ -147,7 +150,7 @@
 
 3.It must be verified that the answer count displayed is equal to the size of the list of answers.
 
-
+Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java) [TestBrowseQuestions.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
 ***
 ### **Test case ID: TC#7**
 
@@ -167,6 +170,7 @@
 
 1.It must be verified that the list of questions displayed is the same list of questions loaded from file.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) 
 
 ***
 ### **Test case ID: TC#8**
@@ -192,6 +196,7 @@
 2.It must be verified that the question is saved to the server.
 3.It must be verified that the question is added to posted questions list and is saved to file.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
 
 ***
 ### **Test case ID: TC#9**
@@ -216,7 +221,7 @@
 1.It must be verified that the question has filled in all question details.
 2.It must be verified that the question is added to posted questions list and is saved to file.
 
-
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
 ***
 ### **Test case ID: TC#10**
 
@@ -241,7 +246,7 @@
 1.It must be verified that the answer has filled in all answer details.
 2.It must be verified that the question is updated in the server with the new answer.
 
-
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [AnswerModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) 
 ***
 ### **Test case ID: TC#11**
 
@@ -264,6 +269,7 @@
 
 1.It must be verified that the answer has filled in all answer details.
 
+Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [AnswerModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) 
 
 ***
 ### **Test case ID: TC#12**
@@ -289,6 +295,7 @@
 
 1.It must be verified that the answer has filled in all answer details.
 
+Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [AnswerModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) 
 
 ***
 ### **Test case ID: TC#13**
@@ -315,6 +322,7 @@
 1.It must be verified that the comment has filled in all comment details.
 2.It must be verified that the question is updated in the server with the new comment.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [ViewCommentUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUITest.java)
 
 ***
 ### **Test case ID: TC#14**
@@ -339,6 +347,7 @@
 
 1.It must be verified that the comment has filled in all comment details.
 
+Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [ViewCommentUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUITest.java)
 
 ***
 ### **Test case ID: TC#15**
@@ -363,7 +372,7 @@
 
 1.It must be verified that the comment has filled in all comment details.
 
-
+Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [ViewCommentUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUITest.java)
 ***
 ### **Test case ID: TC#16**
 
@@ -389,7 +398,7 @@
 1.It must be verified that the comment has filled in all comment details.
 2.It must be verified that the question and answer is updated in the server with the new comment.
 
-
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [AnswerModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) [ViewCommentUIAnswerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUIAnswerTest.java)
 ***
 ### **Test case ID: TC#17**
 
@@ -413,6 +422,7 @@
 
 1.It must be verified that the comment has filled in all comment details.
 
+Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [AnswerModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) [ViewCommentUIAnswerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUIAnswerTest.java)
 
 ***
 ### **Test case ID: TC#18**
@@ -437,6 +447,7 @@
 
 1.It must be verified that the comment has filled in all comment details.
 
+Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [AnswerModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) [ViewCommentUIAnswerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUIAnswerTest.java)
 
 ***
 ### **Test case ID: TC#15**
@@ -458,6 +469,7 @@
 1.It must be verified that the question is added to the user's favorite list.
 2.It must be verified that if the question already exists, an error message appears.
 
+Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
 
 ***
 ### **Test case ID: TC#19**
@@ -479,6 +491,7 @@
 1.It must be verified that the question favorited is the same as the question displayed in the user's favorite list.
 2.It must be verified that the question displayed is the same as the question saved in file.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
 ***
 
 ### **Test case ID: TC#20**
@@ -499,6 +512,7 @@
 
 1.It must be verified that the username set is the same username displayed on the question.
 
+Tests Associated: [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java) [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SetAuthorNameTest.java)
 
 ***
 
@@ -522,7 +536,7 @@
 
 1.It must be verified that the username set is the same username displayed on the answer.
 
-
+Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SetAuthorNameTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
 ***
 
 ### **Test case ID: TC#22**
@@ -546,7 +560,7 @@
 
 1.It must be verified that the username set is the same username displayed in the comment.
 
-
+Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SetAuthorNameTest.java) [ViewCommentUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUITest.java)
 ***
 ### **Test case ID: TC#23**
 
@@ -567,6 +581,7 @@
 1.It must be verified that the question created is the same as the question displayed in the user's posted question list.
 2.It must be verified that the question displayed is the same as the question saved in file.
 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) 
 ***
 ### **Test case ID: TC#24**
 
@@ -587,4 +602,4 @@
 1.It must be verified that the question the user selected to read is the same as the question displayed in the user's "to read" question list.
 2.It must be verified that the question displayed is the same as the question saved in file.
 
-***
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
