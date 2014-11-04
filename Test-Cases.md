@@ -317,3 +317,274 @@
 
 
 ***
+### **Test case ID: TC#14**
+
+**Test case name**: Post comment to question offline
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Choose to create Comment
+3|ViewComment Screen: Create comment
+5|Type in comment details:
+||*Text Body = "How can you not know?"
+||*Author = "Joel"
+6|View new comment in list of comments.
+**Postconditions**: 
+
+1.It must be verified that the comment has filled in all comment details.
+
+
+***
+### **Test case ID: TC#15**
+
+**Test case name**: Post comment to question in UserListActivity
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserListActivity Screen: Select Question
+2|ViewQuestion Screen: Choose to create Comment
+3|ViewComment Screen: Create comment
+5|Type in comment details:
+||*Text Body = "How can you not know?"
+||*Author = "Joel"
+6|View new comment in list of comments.
+**Postconditions**: 
+
+1.It must be verified that the comment has filled in all comment details.
+
+
+***
+### **Test case ID: TC#16**
+
+**Test case name**: Post comment to answer online
+
+**Preconditions**: 
+* Must be able to connect to server
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Select Answer
+3|ViewComment Screen: Create comment
+5|Type in comment details:
+||*Text Body = "How can you not know?"
+||*Author = "Joel"
+6|View new comment in list of comments.
+**Postconditions**: 
+
+1.It must be verified that the comment has filled in all comment details.
+2.It must be verified that the question and answer is updated in the server with the new comment.
+
+
+***
+### **Test case ID: TC#17**
+
+**Test case name**: Post comment to answer offline
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Select Answer
+3|ViewComment Screen: Create comment
+5|Type in comment details:
+||*Text Body = "How can you not know?"
+||*Author = "Joel"
+6|View new comment in list of comments.
+**Postconditions**: 
+
+1.It must be verified that the comment has filled in all comment details.
+
+
+***
+### **Test case ID: TC#18**
+
+**Test case name**: Post comment to answer in UserListActivity
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserListActivity Screen: Select Question
+2|ViewQuestion Screen: Answer
+3|ViewComment Screen: Create comment
+5|Type in comment details:
+||*Text Body = "How can you not know?"
+||*Author = "Joel"
+6|View new comment in list of comments.
+**Postconditions**: 
+
+1.It must be verified that the comment has filled in all comment details.
+
+
+***
+### **Test case ID: TC#15**
+
+**Test case name**: Mark as favorite
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2|MainActivity Screen: Select Question
+3|ViewQuestion Screen: Mark as favorite
+5|Confirmation
+**Postconditions**: 
+
+1.It must be verified that the question is added to the user's favorite list.
+2.It must be verified that if the question already exists, an error message appears.
+
+
+***
+### **Test case ID: TC#19**
+
+**Test case name**: View question in favorite list
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserHome Screen: Select "Favorites"
+3|UserListActivity Screen: View question
+
+**Postconditions**: 
+
+1.It must be verified that the question favorited is the same as the question displayed in the user's favorite list.
+2.It must be verified that the question displayed is the same as the question saved in file.
+
+***
+
+### **Test case ID: TC#20**
+
+**Test case name**: Set username in question
+
+**Preconditions**: 
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2|MainActivity Screen: Create Question
+5|Type in username:
+||Author:"Joanna"
+
+**Postconditions**: 
+
+1.It must be verified that the username set is the same username displayed on the question.
+
+
+***
+
+### **Test case ID: TC#21**
+
+**Test case name**: Set username in answer
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2|MainActivity Screen: Select Question
+||Create Answer
+5|Type in username:
+||Author:"Joanna"
+
+**Postconditions**: 
+
+1.It must be verified that the username set is the same username displayed on the answer.
+
+
+***
+
+### **Test case ID: TC#22**
+
+**Test case name**: Set username in comment
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2|MainActivity Screen: Select Question
+||Choose to create comment
+||Create Comment
+5|Type in username:
+||Author:"Joanna"
+
+**Postconditions**: 
+
+1.It must be verified that the username set is the same username displayed in the comment.
+
+
+***
+### **Test case ID: TC#23**
+
+**Test case name**: View question in post questions list
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserHome Screen: Select "Posted Questions"
+3|UserListActivity Screen: View question
+
+**Postconditions**: 
+
+1.It must be verified that the question created is the same as the question displayed in the user's posted question list.
+2.It must be verified that the question displayed is the same as the question saved in file.
+
+***
+### **Test case ID: TC#24**
+
+**Test case name**: View question in "to read" questions list
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserHome Screen: Select "To Read Questions"
+3|UserListActivity Screen: View question
+
+**Postconditions**: 
+
+1.It must be verified that the question the user selected to read is the same as the question displayed in the user's "to read" question list.
+2.It must be verified that the question displayed is the same as the question saved in file.
+
+***
