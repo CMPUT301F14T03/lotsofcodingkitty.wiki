@@ -450,7 +450,7 @@ Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingki
 Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [AnswerModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) [ViewCommentUIAnswerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUIAnswerTest.java)
 
 ***
-### **Test case ID: TC#15**
+### **Test case ID: TC#19**
 
 **Test case name**: Mark as favorite
 
@@ -472,7 +472,7 @@ Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingki
 Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
 
 ***
-### **Test case ID: TC#19**
+### **Test case ID: TC#20**
 
 **Test case name**: View question in favorite list
 
@@ -494,7 +494,7 @@ Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofc
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
 ***
 
-### **Test case ID: TC#20**
+### **Test case ID: TC#21**
 
 **Test case name**: Set username in question
 
@@ -516,7 +516,7 @@ Tests Associated: [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lo
 
 ***
 
-### **Test case ID: TC#21**
+### **Test case ID: TC#22**
 
 **Test case name**: Set username in answer
 
@@ -539,7 +539,7 @@ Tests Associated: [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lo
 Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SetAuthorNameTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
 ***
 
-### **Test case ID: TC#22**
+### **Test case ID: TC#23**
 
 **Test case name**: Set username in comment
 
@@ -562,7 +562,7 @@ Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lot
 
 Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SetAuthorNameTest.java) [ViewCommentUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUITest.java)
 ***
-### **Test case ID: TC#23**
+### **Test case ID: TC#24**
 
 **Test case name**: View question in post questions list
 
@@ -583,7 +583,7 @@ Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lot
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) 
 ***
-### **Test case ID: TC#24**
+### **Test case ID: TC#25**
 
 **Test case name**: View question in "to read" questions list
 
