@@ -20,12 +20,14 @@
 
 2.It must be verified that the questions loaded are the same ones from the server
 
+
 ### **Test case ID: TC#2**
 
 **Test case name**: View question from MainActivity
 
 **Preconditions**: 
 * Question must exist
+* Must be able to connect to server
 
 **Flow**:
 
@@ -40,4 +42,75 @@
 
 2.It must be verified that the question selected is saved in "Saved Questions"
 
+3.It must be verified that the question displayed is the same as the question pulled from the server.
+
+
+### **Test case ID: TC#3**
+
+**Test case name**: View question from UserListActivity
+
+**Preconditions**: 
+* Question must exist
+* Question must have been added to the user list
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserHome Screen: Select list to view
+2|UserListActivity Screen: Select Question
+4|ViewQuestion Screen: View can see details of question
+**Postconditions**: 
+
+1.It must be verified that the question selected is the same displayed in ViewQuestion Screen.
+
+2.It must be verified that the question selected is the same question loaded from file.
+
+### **Test case ID: TC#4**
+
+**Test case name**: View list of answer to question from MainActivity
+
+**Preconditions**: 
+* Question must exist
+* Answer must exist
+* Must be able to connect to server
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question 
+3|ViewQuestion Screen: View list of answers under question
+**Postconditions**: 
+
+1.It must be verified that the question selected is the same displayed in ViewQuestion Screen.
+
+2.It must be verified that the question selected is saved in "Saved Questions"
+
+3.It must be verified that the list of answers displayed is the same as the list in the question object.
+
+4.It must be verified that the list of answers displayed is the same as the list pulled from the server.
+
+
+### **Test case ID: TC#5**
+
+**Test case name**: View list of answer to question from UserListActivity
+
+**Preconditions**: 
+* Question must exist
+* Answer must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserListActivity Screen: Select Question 
+3|ViewQuestion Screen: View list of answers under question
+**Postconditions**: 
+
+1.It must be verified that the question selected is the same displayed in ViewQuestion Screen.
+
+2.It must be verified that the list of answers displayed is the same as the list in the question object.
+
+3.It must be verified that the question selected is the same question loaded from file.
 
