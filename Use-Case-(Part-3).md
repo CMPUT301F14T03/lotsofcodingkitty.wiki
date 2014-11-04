@@ -186,7 +186,7 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 ||5.3 When the device becomes connected to the internet, the user can upload the saved question
 Test Description| Posts a question and asserts the size of the question list to one.
 Test Source |[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
-Test Case ID's:| TC#8
+Test Case ID's:| TC#8, TC#9
 
 UC12|DONE(System doesn't save here?)|
 |---|---|
@@ -206,8 +206,7 @@ Exception Path :|5. The author doesn't provide a username or answer.
 ||5.1 The system prompts the author for the missing detail.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
-Test Description| Posts an answer and asserts the size of the question list to one.
-Test Source |[testPostAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
+Test Case ID's:| TC#10, TC#11, TC#12
 
 UC13||
 |---|---|
@@ -227,8 +226,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||5.1 The system prompts the author for the missing comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Description| Posts a comment to a question and asserts the comment is the same as posted.
-Test Source |[testPostCommentToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
+Test Case ID's:| TC#13, TC#14, TC#15
 
 UC14||
 |---|---|
@@ -248,8 +246,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||5.1 The system prompts the author for the missing comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Description| Posts a comment to an answer and asserts the comment is the same as posted.
-Test Source |[testPostCommentToAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
+Test Case ID's:| TC#16, TC#17, TC#18
 
 UC15||
 |---|---|
@@ -266,8 +263,7 @@ Normal Execution Path|1. User invokes UC1
 ||5. The user is notified that a question had been added to their favorites list.
 Exception Path :|3. The question exists in favorite list.
 ||3.1 Error message "This question is already favorited" is printed.
-Test Description| Marks question as a favorite and asserts the question is in Favorites List.
-Test Source | [testMakeFavorite](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/FavoritesTest.java)
+Test Case ID's:| TC#19
 
 UC16||
 |---|---|
@@ -283,8 +279,7 @@ Normal Execution Path|1. User invokes UC1
 ||4. Favorite list is saved to internal storage.
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
-Test Description| Save favorite list to local drive, loads and asserts if they're the same.
-Test Source| [testSaveFavorites](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/FavoritesTest.java)
+Test Case ID's:| TC#19
 
 UC17|DONE|
 |---|---|
@@ -301,8 +296,7 @@ Normal Execution Path|1. User invokes UC1
 ||5. User sets username.
 Exception Path :|4.User tries to create username that is too long (>156 characters).
 ||4.1 Error message "Username too long. Please enter a username that is less than 156 characters."
-Test Description| Sets username to a string and asserts the username is stored.
-Test Source | [testSetName](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SetAuthorNameTest.java)
+Test Case ID's:| TC#21, TC#22, TC#23
 
 UC18||
 |---|---|
@@ -377,7 +371,7 @@ Normal Execution Path|1. Actor tells system they would like to see their favorit
 ||3. System displays favorited questions on the screen
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No favorites found"||
-
+Test Case ID's:| TC#20
 
 UC24||
 |---|---|
@@ -392,8 +386,7 @@ Normal Execution Path|1. Author tells system they would like to see their favori
 ||3. System displays posted questions on the screen
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No questions found"||
-Test Description| Pushes to server and then loads the questions to server and asserts they're there.
-Test Source|[testPushToServer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentTest.java)
+Test Case ID's:| TC#24
 
 UC25||
 |---|---|
@@ -422,4 +415,4 @@ Normal Execution Path|1. Author tells system they would like to see their saved 
 ||3. System displays saved questions on the screen
 Exception Path :| 2. There are no saved questions
 ||2.1 System displays error message "No questions found"||
-Test|N/A
+Test Case ID's:| TC#25
