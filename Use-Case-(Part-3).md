@@ -93,7 +93,7 @@ Normal Execution Path|1.1 Actor invokes UC1
 ||2.2 The number of answers associated with question selected will be displayed along with details
 Exception Path :|1.2 & 2.2 EP1
 ||1.2 & 2.2 EP2
-Test|N/A
+Test Case ID's:| TC#6
 
 UC6|DONE|
 |---|---|
@@ -144,7 +144,7 @@ Normal Execution Path|1. Actor tells system to show cached questions and answers
 Exception Path :|2. No questions or answers have been cached.
 ||2.1 System displays,” No saved questions or answers”
 ||2. EP1
-Test|N/A
+Test Case ID's:| TC#7
 
 UC9||
 |---|---|
@@ -186,6 +186,7 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 ||5.3 When the device becomes connected to the internet, the user can upload the saved question
 Test Description| Posts a question and asserts the size of the question list to one.
 Test Source |[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
+Test Case ID's:| TC#8
 
 UC12|DONE(System doesn't save here?)|
 |---|---|
