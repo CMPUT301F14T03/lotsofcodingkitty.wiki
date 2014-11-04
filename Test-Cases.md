@@ -167,3 +167,30 @@
 
 1.It must be verified that the list of questions displayed is the same list of questions loaded from file.
 
+
+***
+### **Test case ID: TC#8**
+
+**Test case name**: Post question to server
+
+**Preconditions**: 
+* Must be able to connect to server
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2|MainActivity Screen: Create Question
+4|Question Dialog: Type in question details:
+||*Subject = "What is the answer to life?"
+||*Text Body = "The universe, and everything?"
+||*Author = "Joe"
+5|MainActivity Screen: View new question in list of questions
+**Postconditions**: 
+
+1.It must be verified that the question has completed all question details.
+2.It must be verified that the question is saved to the server.
+3.It must be verified that the question is added to posted questions list and is saved to file.
+
+
+***
