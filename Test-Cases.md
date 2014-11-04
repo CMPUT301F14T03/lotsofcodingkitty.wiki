@@ -21,6 +21,9 @@
 2.It must be verified that the questions loaded are the same ones from the server
 
 
+***
+
+
 ### **Test case ID: TC#2**
 
 **Test case name**: View question from MainActivity
@@ -45,6 +48,8 @@
 3.It must be verified that the question displayed is the same as the question pulled from the server.
 
 
+***
+
 ### **Test case ID: TC#3**
 
 **Test case name**: View question from UserListActivity
@@ -65,6 +70,9 @@
 1.It must be verified that the question selected is the same displayed in ViewQuestion Screen.
 
 2.It must be verified that the question selected is the same question loaded from file.
+
+
+***
 
 ### **Test case ID: TC#4**
 
@@ -92,6 +100,8 @@
 4.It must be verified that the list of answers displayed is the same as the list pulled from the server.
 
 
+***
+
 ### **Test case ID: TC#5**
 
 **Test case name**: View list of answer to question from UserListActivity
@@ -113,4 +123,47 @@
 2.It must be verified that the list of answers displayed is the same as the list in the question object.
 
 3.It must be verified that the question selected is the same question loaded from file.
+
+
+***
+### **Test case ID: TC#6**
+
+**Test case name**: View answer count to question
+
+**Preconditions**: 
+* Question must exist
+* Answer(s) must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2.1|ViewQuestion Screen: View answer count in question
+**Postconditions**: 
+
+1.It must be verified that the question selected is the same displayed in ViewQuestion Screen.
+
+2.It must be verified that the list of answers displayed is the same as the list in the question object.
+
+3.It must be verified that the answer count displayed is equal to the size of the list of answers.
+
+
+***
+### **Test case ID: TC#7**
+
+**Test case name**: View list of saved questions
+
+**Preconditions**: 
+* Question must exist
+* Question must have been viewed before
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserHome Screen: Select "Saved Questions"
+3|UserListActivity Screen: View list of questions 
+**Postconditions**: 
+
+1.It must be verified that the list of questions displayed is the same list of questions loaded from file.
 
