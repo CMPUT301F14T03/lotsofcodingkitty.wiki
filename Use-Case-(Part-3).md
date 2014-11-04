@@ -39,7 +39,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||5. System saves read questions to cache 
 Exception Path :|3. EP1
 ||3. EP2
-Test Case ID's:| TC#2
+Test Case ID's:| TC#2, TC#3
 
 UC3|DONE|
 |----|----|
@@ -54,7 +54,7 @@ Normal Execution Path|1. Actor invokes UC2
 ||3. Actor reads answers to that question
 Exception Path :|2. EP1
 ||2. EP2
-Test| N/Amount
+Test Case ID's:| TC#4, TC#5
 
 UC4||
 |----|----|
