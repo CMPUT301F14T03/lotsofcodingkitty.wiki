@@ -171,7 +171,7 @@
 ***
 ### **Test case ID: TC#8**
 
-**Test case name**: Post question to server
+**Test case name**: Post question online
 
 **Preconditions**: 
 * Must be able to connect to server
@@ -181,16 +181,85 @@
 |Step|User|
 |---|---|
 2|MainActivity Screen: Create Question
-4|Question Dialog: Type in question details:
+4|Type in question details:
 ||*Subject = "What is the answer to life?"
 ||*Text Body = "The universe, and everything?"
 ||*Author = "Joe"
 5|MainActivity Screen: View new question in list of questions
 **Postconditions**: 
 
-1.It must be verified that the question has completed all question details.
+1.It must be verified that the question has filled in all question details.
 2.It must be verified that the question is saved to the server.
 3.It must be verified that the question is added to posted questions list and is saved to file.
 
 
 ***
+### **Test case ID: TC#9**
+
+**Test case name**: Post question offline
+
+**Preconditions**: 
+
+
+**Flow**:
+
+|Step|User|
+|---|---|
+2|MainActivity Screen: Create Question
+4|Type in question details:
+||*Subject = "What is the answer to life?"
+||*Text Body = "The universe, and everything?"
+||*Author = "Joe"
+5|MainActivity Screen: View new question in list of questions
+**Postconditions**: 
+
+1.It must be verified that the question has filled in all question details.
+2.It must be verified that the question is added to posted questions list and is saved to file.
+
+
+***
+### **Test case ID: TC#10**
+
+**Test case name**: Post answer to question online
+
+**Preconditions**: 
+* Must be able to connect to server
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Create Answer
+4|Type in answer details:
+||*Text Body = "The answer is 42!"
+||*Author = "Jim"
+5|ViewQuestion Screen: View new answer in list of answers under selected question.
+**Postconditions**: 
+
+1.It must be verified that the answer has filled in all answer details.
+2.It must be verified that the question is updated in the server with the new answer.
+
+
+***
+### **Test case ID: TC#11**
+
+**Test case name**: Post answer to question offline
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Create Answer
+4|Type in answer details:
+||*Text Body = "The answer is 42!"
+||*Author = "Jim"
+5|ViewQuestion Screen: View new answer in list of answers under selected question.
+**Postconditions**: 
+
+1.It must be verified that the answer has filled in all answer details.
