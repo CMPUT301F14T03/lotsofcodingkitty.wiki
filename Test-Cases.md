@@ -1,0 +1,43 @@
+# **Test Cases**
+
+### **Test case ID: TC#1**
+
+**Test case name**: View list of questions in the Main Activity
+
+**Preconditions**: 
+* Server must be available
+* Must be connected to server
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|Open application
+3|MainActivity Screen: User can view a list of questions by scrolling
+**Postconditions**: 
+
+1.It must be verified that the user can see a list of questions
+
+2.It must be verified that the questions loaded are the same ones from the server
+
+### **Test case ID: TC#2**
+
+**Test case name**: View question from MainActivity
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Invoke UC1
+2|Select Question
+4|ViewQuestion Screen: View can see details of question
+**Postconditions**: 
+
+1.It must be verified that the question selected is the same displayed in ViewQuestion Screen.
+
+2.It must be verified that the question selected is saved in "Saved Questions"
+
+
