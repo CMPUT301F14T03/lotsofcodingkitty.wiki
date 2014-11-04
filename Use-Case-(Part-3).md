@@ -22,7 +22,7 @@ Normal Execution Path|1. Actor opens application
 ||3. System displays questions, latest/newest by default
 Exception Path :|2. EP1
 ||2. EP2
-Test| N/A
+Test Case ID's:| TC#1
 
 UC2|DONE (except for step 5)|
 |-----|----|
@@ -39,7 +39,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||5. System saves read questions to cache 
 Exception Path :|3. EP1
 ||3. EP2
-Test| N/A
+Test Case ID's:| TC#2
 
 UC3|DONE|
 |----|----|
