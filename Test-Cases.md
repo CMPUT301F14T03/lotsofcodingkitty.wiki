@@ -230,8 +230,8 @@
 
 |Step|User|
 |---|---|
-1|MainActivity Screen: Select Question
-2|ViewQuestion Screen: Create Answer
+2|MainActivity Screen: Select Question
+3|ViewQuestion Screen: Create Answer
 4|Type in answer details:
 ||*Text Body = "The answer is 42!"
 ||*Author = "Jim"
@@ -254,8 +254,8 @@
 
 |Step|User|
 |---|---|
-1|MainActivity Screen: Select Question
-2|ViewQuestion Screen: Create Answer
+2|MainActivity Screen: Select Question
+3|ViewQuestion Screen: Create Answer
 4|Type in answer details:
 ||*Text Body = "The answer is 42!"
 ||*Author = "Jim"
@@ -263,3 +263,57 @@
 **Postconditions**: 
 
 1.It must be verified that the answer has filled in all answer details.
+
+
+***
+### **Test case ID: TC#12**
+
+**Test case name**: Post answer to question in UserListActivity
+
+**Preconditions**: 
+* Question must exist
+* Question must be in the user list
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|UserHome Screen: Select user list
+2|UserListActivity Screen: Select Question
+3|ViewQuestion Screen: Create Answer
+4|Type in answer details:
+||*Text Body = "The answer is 42!"
+||*Author = "Jim"
+5|ViewQuestion Screen: View new answer in list of answers under selected question.
+**Postconditions**: 
+
+1.It must be verified that the answer has filled in all answer details.
+
+
+***
+### **Test case ID: TC#13**
+
+**Test case name**: Post comment to question online
+
+**Preconditions**: 
+* Must be able to connect to server
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Choose to create Comment
+3|ViewComment Screen: Create comment
+5|Type in comment details:
+||*Text Body = "How can you not know?"
+||*Author = "Joel"
+6|View new comment in list of comments.
+**Postconditions**: 
+
+1.It must be verified that the comment has filled in all comment details.
+2.It must be verified that the question is updated in the server with the new comment.
+
+
+***
