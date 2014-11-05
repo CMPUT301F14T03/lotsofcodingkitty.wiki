@@ -39,7 +39,7 @@ Normal Execution Path|1. Actor invokes UC1
 ||5. System saves read questions to cache 
 Exception Path :|3. EP1
 ||3. EP2
-Test Case ID's:| TC#2, TC#3
+Test Case ID's:| [TC#2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2), [TC#3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc3)
 
 UC3|DONE|
 |----|----|
@@ -54,7 +54,7 @@ Normal Execution Path|1. Actor invokes UC2
 ||3. Actor reads answers to that question
 Exception Path :|2. EP1
 ||2. EP2
-Test Case ID's:| TC#4, TC#5
+Test Case ID's:| [TC#4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc4), [TC#5](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2)
 
 UC4||
 |----|----|
@@ -93,7 +93,7 @@ Normal Execution Path|1.1 Actor invokes UC1
 ||2.2 The number of answers associated with question selected will be displayed along with details
 Exception Path :|1.2 & 2.2 EP1
 ||1.2 & 2.2 EP2
-Test Case ID's:| TC#6
+Test Case ID's:| [TC#6](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc6)
 
 UC6|DONE|
 |---|---|
@@ -144,7 +144,7 @@ Normal Execution Path|1. Actor tells system to show cached questions and answers
 Exception Path :|2. No questions or answers have been cached.
 ||2.1 System displays,” No saved questions or answers”
 ||2. EP1
-Test Case ID's:| TC#7
+Test Case ID's:| [TC#7](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc7)
 
 UC9||
 |---|---|
@@ -186,7 +186,7 @@ Exception Path :|4 The author doesn't provide a username or subject title or bod
 ||5.3 When the device becomes connected to the internet, the user can upload the saved question
 Test Description| Posts a question and asserts the size of the question list to one.
 Test Source |[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
-Test Case ID's:| TC#8, TC#9
+Test Case ID's:| [TC#8](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc8), [TC#9](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc9)
 
 UC12|DONE(System doesn't save here?)|
 |---|---|
@@ -206,7 +206,7 @@ Exception Path :|5. The author doesn't provide a username or answer.
 ||5.1 The system prompts the author for the missing detail.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
-Test Case ID's:| TC#10, TC#11, TC#12
+Test Case ID's:| [TC#10](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc10), [TC#11](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc11), [TC#12](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc12)
 
 UC13||
 |---|---|
@@ -226,7 +226,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||5.1 The system prompts the author for the missing comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Case ID's:| TC#13, TC#14, TC#15
+Test Case ID's:| [TC#13](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc13), [TC#14](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc14), [TC#15](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc15)
 
 UC14||
 |---|---|
@@ -246,7 +246,7 @@ Exception Path :|5. The author doesn't provide a comment
 ||5.1 The system prompts the author for the missing comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Case ID's:| TC#16, TC#17, TC#18
+Test Case ID's:| [TC#16](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc16), [TC#17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc17), [TC#18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc18)
 
 UC15||
 |---|---|
@@ -263,7 +263,7 @@ Normal Execution Path|1. User invokes UC1
 ||5. The user is notified that a question had been added to their favorites list.
 Exception Path :|3. The question exists in favorite list.
 ||3.1 Error message "This question is already favorited" is printed.
-Test Case ID's:| TC#19
+Test Case ID's:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
 UC16||
 |---|---|
@@ -279,7 +279,7 @@ Normal Execution Path|1. User invokes UC1
 ||4. Favorite list is saved to internal storage.
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
-Test Case ID's:| TC#19
+Test Case ID's:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
 UC17|DONE|
 |---|---|
@@ -296,7 +296,7 @@ Normal Execution Path|1. User invokes UC1
 ||5. User sets username.
 Exception Path :|4.User tries to create username that is too long (>156 characters).
 ||4.1 Error message "Username too long. Please enter a username that is less than 156 characters."
-Test Case ID's:| TC#21, TC#22, TC#23
+Test Case ID's:| [TC#21](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc21), [TC#22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc22), [TC#23](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc23)
 
 UC18||
 |---|---|
@@ -371,7 +371,7 @@ Normal Execution Path|1. Actor tells system they would like to see their favorit
 ||3. System displays favorited questions on the screen
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No favorites found"||
-Test Case ID's:| TC#20
+Test Case ID's:| [TC#20](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc20)
 
 UC24||
 |---|---|
@@ -386,7 +386,7 @@ Normal Execution Path|1. Author tells system they would like to see their favori
 ||3. System displays posted questions on the screen
 Exception Path :| 2. There are no favorited questions
 ||2.1 System displays error message "No questions found"||
-Test Case ID's:| TC#24
+Test Case ID's:| [TC#24](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc24)
 
 UC25||
 |---|---|
@@ -415,4 +415,4 @@ Normal Execution Path|1. Author tells system they would like to see their saved 
 ||3. System displays saved questions on the screen
 Exception Path :| 2. There are no saved questions
 ||2.1 System displays error message "No questions found"||
-Test Case ID's:| TC#25
+Test Case ID's:| [TC#25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
