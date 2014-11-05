@@ -54,7 +54,7 @@ Normal Execution Path|1. Actor invokes UC2
 ||3. Actor reads answers to that question
 Exception Path :|2. EP1
 ||2. EP2
-Test Case ID's:| [TC#4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc4), [TC#5](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2)
+Test Case ID's:| [TC#4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc4), [TC#5](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc5)
 
 UC4||
 |----|----|
