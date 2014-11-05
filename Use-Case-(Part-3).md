@@ -22,7 +22,7 @@ Normal Execution Path|1. Actor opens application
 ||3. System displays questions, latest/newest by default
 Exception Path :|2. EP1
 ||2. EP2
-Test Case ID's:| TC#1
+Test Case ID's:| [TC#1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)
 
 UC2|DONE (except for step 5)|
 |-----|----|
