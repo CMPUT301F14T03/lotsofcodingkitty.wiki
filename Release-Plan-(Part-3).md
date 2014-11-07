@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/doc/GanttProj3-page-0.jpg)
