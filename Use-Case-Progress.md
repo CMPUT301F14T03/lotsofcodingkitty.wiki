@@ -5,7 +5,7 @@ Use case progress is organized here for better visibility.  Please refer to the 
 |------------|
 [Completed](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#completed)|
 [Attempted/In Pipeline](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#attemptedin-pipeline)|
-[Not Attempted]()|
+[Not Attempted](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#incomplete)|
 
 ##Completed
 This use cases are completed and have corresponding test cases.  
@@ -33,6 +33,7 @@ This use cases are completed and have corresponding test cases.
 |[Use Case 24](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc24)| [Test Case]()
 |[Use Case 25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc25)| [Test Case]()
 
+[Return to top]()
 ##Attempted/In Pipeline
 Implementation of these use cases were attempted but are not complete.
 
