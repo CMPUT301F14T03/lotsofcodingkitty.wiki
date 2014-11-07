@@ -201,95 +201,92 @@ Normal Execution Path:|1. Author invokes UC1
 ||5. The user fills each field in the dialog prompt.
 ||6. The system updates the question with the answer.
 Exception Path:|5. The author doesn't provide a username or answer.
-||5.1 The system prompts the author for the missing detail.
+||5.1 The system does not allow the user to post an answer.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
 Test Case:| [TC#10](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc10), [TC#11](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc11), [TC#12](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc12)
 
-UC13||
+####UC12
+Name:|Comment on a question
 |---|---|
-Use case name:|Comment on a question
 Triggering event:|The user wants to comment on a question
 Brief description:|Sometimes questions might need some clairfication, so the system allows users to comment on questions to help clairfy them.
 Actors:|Author
 Input:|The user selects a question to comment on.
 Output:|The system updates the selected question with a comment.
-Normal Execution Path|1. User invokes UC1
+Normal Execution Path:|1. User invokes UC1
 ||2. User invokes UC2
-||3. The user tells the system they want to comment on a question.
-||4. The system prompts the user for a comment.
-||5. The user provides the comment
-||6. The system creates a comment for the selected question 
-Exception Path :|5. The author doesn't provide a comment
-||5.1 The system prompts the author for the missing comment.
+||3. User clicks on Comment icon or question text
+||4. System loads comment View
+||5. User clicks on the "+Comment" button
+||6. The user fills each field in the dialog prompt.
+||7. The system updates the question with the comment.
+Exception Path:|5. The author doesn't provide a comment
+||5.1 The system does not let the user post a comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Case ID's:| [TC#13](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc13), [TC#14](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc14), [TC#15](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc15)
+Test Case:| [TC#13](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc13), [TC#14](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc14), [TC#15](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc15)
 
-UC14||
+####UC13
+Name:|Comment on an answer.
 |---|---|
-Use case name:|Comment on an answer.
 Triggering event:|The user wants to comment on a answer.
 Brief description:|Sometimes answers might need some clarification, so the system allows users to comment on answers to help clarify them.
 Actors:|Author
 Input:|The user selects an answer to comment on.
 Output:|The system updates the selected answer with a comment.
-Normal Execution Path|1. User invokes UC1
+Normal Execution Path:|1. User invokes UC1
 ||2. User invokes UC2
-||3. The user tells the system they want to comment on an answer.
-||4. The system prompts the user for a comment.
-||5. The user provides the comment
-||6. The system creates a comment for the selected answer.
-Exception Path :|5. The author doesn't provide a comment
-||5.1 The system prompts the author for the missing comment.
+||3. User clicks on the Comment Answer Icon or Answer text.
+||4. System loads comment View
+||5. User clicks on the "+Comment" button
+||6. The user fills each field in the dialog prompt.
+||7. The system updates the answer with the comment.
+Exception Path:|5. The author doesn't provide a comment
+||5.1 The system does not let the user post a comment
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Case ID's:| [TC#16](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc16), [TC#17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc17), [TC#18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc18)
+Test Case:| [TC#16](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc16), [TC#17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc17), [TC#18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc18)
 
-UC15||
+####UC14
+Name:|Mark questions as favorite.
 |---|---|
-Use case name:|Mark questions as favorite.
 Triggering event:|The user wants to add a question to their favorites list.
 Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list.
 Actors:|User, Author
 Input:|User selects a question to favorite.
 Output:|The selected question is added to the user's favorite list.
-Normal Execution Path|1. User invokes UC1
+Normal Execution Path:|1. User invokes UC1
 ||2. User invokes UC2
-||3. The user clicks on Favorite icon (a star) next to the question subject
-||4. The system adds question to favorites list.
-||5. The user is notified that a question had been added to their favorites list.
-Exception Path :|3. The question exists in favorite list.
-||3.1 Error message "This question is already favorited" is printed.
-Test Case ID's:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
+||3. The user clicks on Favorite icon (a star).
+||4. Favorite icon gets filled in.
+Exception Path:|3. The question exists in favorite list.
+||3.1 Favorite icon fills in and is unclickable.
+Test Case:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
-UC16||
+####UC15
+Name:|Save favorite questions to local drive.
 |---|---|
-Use case name:|Save favorited questions to local drive.
 Triggering event:|The user wants to add a question to their favorites list.
 Brief description:|If a user likes a particular question, the user can add the selected question to their favorites list. Upon favoriting a question, the favorite list is automatically saved to internal storage.
 Actors:|System
 Input:|The selected question to favorite.
 Output:|The selected question is added to the user's favorite list and saved to internal storage.
-Normal Execution Path|1. User invokes UC1
-||2. User invokes UC2
-||3. User selects a question and tells system to save it as a favorite
-||4. Favorite list is saved to internal storage.
+Normal Execution Path:|1. User invokes UC14
+||2. Favorite list is saved to internal storage.
 Exception Path :|4.Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.
-Test Case ID's:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
+Test Case:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
-UC17|DONE|
+####UC16
+Name:|Set username.
 |---|---|
-Use case name:|Set username.
 Triggering event:|An author must have a username in order to post.
 Brief description:|Upon wanting to post a question/answer/comment, the author is prompt to set a username that will be displayed in the post.
 Actors:|Author
 Input:|Author provides username.
 Output:|Username will be displayed in the post once the author creates it.
-Normal Execution Path|1. User invokes UC1
-||2. User invokes UC2
-||3. User invokes either UC12, UC13, UC14, or UC15.
+Normal Execution Path:|1. User invokes either UC12, UC13, UC14, or UC15.
 ||4. System prompts author to enter a username.
 ||5. User sets username.
 Exception Path :|4.User tries to create username that is too long (>156 characters).
