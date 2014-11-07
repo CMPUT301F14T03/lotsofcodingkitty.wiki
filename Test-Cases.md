@@ -193,7 +193,9 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 **Postconditions**: 
 
 1.It must be verified that the question has filled in all question details.
+
 2.It must be verified that the question is saved to the server.
+
 3.It must be verified that the question is added to posted questions list and is saved to file.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
@@ -219,6 +221,7 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 **Postconditions**: 
 
 1.It must be verified that the question has filled in all question details.
+
 2.It must be verified that the question is added to posted questions list and is saved to file.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [MainActivityUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
@@ -244,6 +247,7 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 **Postconditions**: 
 
 1.It must be verified that the answer has filled in all answer details.
+
 2.It must be verified that the question is updated in the server with the new answer.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [AnswerModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) 
@@ -320,6 +324,7 @@ Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingki
 **Postconditions**: 
 
 1.It must be verified that the comment has filled in all comment details.
+
 2.It must be verified that the question is updated in the server with the new comment.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [QuestionModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [ViewCommentUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUITest.java)
@@ -396,6 +401,7 @@ Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingki
 **Postconditions**: 
 
 1.It must be verified that the comment has filled in all comment details.
+
 2.It must be verified that the question and answer is updated in the server with the new comment.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [CommentModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentModelTest.java) [AnswerModelTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java) [ViewCommentUIAnswerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewCommentUIAnswerTest.java)
@@ -467,6 +473,7 @@ Tests Associated: [PostingTest](https://github.com/CMPUT301F14T03/lotsofcodingki
 **Postconditions**: 
 
 1.It must be verified that the question is added to the user's favorite list.
+
 2.It must be verified that if the question already exists, an error message appears.
 
 Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java) [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
@@ -489,6 +496,7 @@ Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofc
 **Postconditions**: 
 
 1.It must be verified that the question favorited is the same as the question displayed in the user's favorite list.
+
 2.It must be verified that the question displayed is the same as the question saved in file.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
@@ -579,6 +587,7 @@ Tests Associated: [SetAuthorNameTest.java](https://github.com/CMPUT301F14T03/lot
 **Postconditions**: 
 
 1.It must be verified that the question created is the same as the question displayed in the user's posted question list.
+
 2.It must be verified that the question displayed is the same as the question saved in file.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
@@ -734,6 +743,7 @@ Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcoding
 **Postconditions**: 
 
 1.It must be verified that the list of questions displayed contains the search word in the question subject.
+
 2.It must be verified that if there are no questions with the search word, the MainAcivity should be blank.
 
 [SearchTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
@@ -756,7 +766,9 @@ Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcoding
 **Postconditions**: 
 
 1.It must be verified that the picture is properly displayed in the ViewQuestion screen and is the same picure selected by the user.
+
 2.It must be verified that if the picture is successfully posted, the size is less than or equal to 64KB.
+
 3.It must be verified that the question is updated in file and in the server.
 
 Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
@@ -779,7 +791,9 @@ Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodi
 **Postconditions**: 
 
 1.It must be verified that the picture is properly displayed in the ViewQuestion screen and is the same picure selected by the user.
+
 2.It must be verified that if the picture is successfully posted, the size is less than or equal to 64KB.
+
 3.It must be verified that the question an answer is updated in file and in the server.
 
 Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
@@ -801,6 +815,7 @@ Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodi
 **Postconditions**: 
 
 1.It must be verified that the questions in the server that were not displayed prior to syncing is now displayed in the MainActivity Screen.
+
 2.It must be verified that if questions saved locally were changed prior to syncing are now also updated locally.
 
 Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [MainActivity.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
@@ -842,6 +857,7 @@ Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsof
 **Postconditions**: 
 
 1.It must be verified that the question is added to the "read" list of questions.
+
 2.It must be verified that the question is saved locally.
 
 Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
@@ -864,6 +880,7 @@ Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsof
 **Postconditions**: 
 
 1.It must be verified that the question is added to the "to read" list of questions.
+
 2.It must be verified that the question is saved locally.
 
 Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
