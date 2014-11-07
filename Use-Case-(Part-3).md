@@ -33,7 +33,7 @@ Brief description:|System allows user to choose a question to view the details, 
 Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question
-Normal Execution Path|1. Actor invokes UC1
+Normal Execution Path|1. Actor invokes UC1, UC8, UC23, UC24, or UC26
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
 ||4. System displays all details of selected question
@@ -57,9 +57,9 @@ Exception Path :|2. EP1
 ||2. EP2
 Test Case ID's:| [TC#4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc4), [TC#5](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc5)
 
-UC4||
+####UC4
+Name:|View by filter 
 |----|----|
-Use case name:|View by filter 
 Triggering event:|Actor wants to view list of filtered questions
 Brief description:|System allows Actor to view the list of filtered questions by descending criteria
 Actors:|User, Author
@@ -79,21 +79,19 @@ Exception Path :|4. EP1
 Test Description| Tests if methods filter properly
 Test Source|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 
-UC5|DONE|
+####UC5
+Name:|View number of answers to a question.
 |----|----|
-Use case name:|View number of answers to a question.
 Triggering event:|Actor wants to view the number of answers to a question
 Brief description:|System allows user to view the number of answers to a question.
 Actors:|User,System
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and the number of answers to that question.
 Normal Execution Path|1.1 Actor invokes UC1
-||1.2 System loads questions and number of answers associated with each question
-||1.3 System displays answer count along with question topic
-||2.1 Actor invokes UC2
-||2.2 The number of answers associated with question selected will be displayed along with details
-Exception Path :|1.2 & 2.2 EP1
-||1.2 & 2.2 EP2
+||2 Actor invokes UC2
+||2.1 The number of answers associated with question selected will be displayed along with details
+Exception Path :|2.1 EP1
+||2.1 EP2
 Test Case ID's:| [TC#6](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc6)
 
 UC6|DONE|
