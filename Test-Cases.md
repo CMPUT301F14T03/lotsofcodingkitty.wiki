@@ -623,12 +623,38 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 **Postconditions**: 
 
 1.It must be verified that the score of the question has increased.
+
 2.It must be verified that the correct question is updated in local storage, and it must be updated in the server if the user is connected.
+
 3.It must be verified the score displayed is the same saved in file and server.
 
 
 ***
 ### **Test case ID: TC#27**
+
+**Test case name**: Upvote an Answer
+
+**Preconditions**: 
+* Question must exist
+* Answer must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select question
+2|ViewQuestion Screen: Upvote the answer
+
+**Postconditions**: 
+
+1.It must be verified that the score of the question has increased.
+
+2.It must be verified that the correct question and answer is updated in local storage, and it must be updated in the server if the user is connected.
+
+3.It must be verified the score displayed is the same saved in file and server.
+
+***
+### **Test case ID: TC#28**
 
 **Test case name**: View by order of score
 
@@ -648,7 +674,7 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 
 Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 ***
-### **Test case ID: TC#28**
+### **Test case ID: TC#29**
 
 **Test case name**: View by order of date
 
@@ -669,7 +695,7 @@ Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcoding
 Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 
 ***
-### **Test case ID: TC#29**
+### **Test case ID: TC#30**
 
 **Test case name**: View by pictures
 
@@ -690,7 +716,7 @@ Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcoding
 Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 
 ***
-### **Test case ID: TC#30**
+### **Test case ID: TC#31**
 
 **Test case name**: Search by keyword
 
@@ -713,7 +739,7 @@ Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcoding
 [SearchTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
 
 ***
-### **Test case ID: TC#31**
+### **Test case ID: TC#32**
 
 **Test case name**: Attach a picture to a question.
 
@@ -735,7 +761,7 @@ Tests Associated: [SortTest.java](https://github.com/CMPUT301F14T03/lotsofcoding
 
 Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 ***
-### **Test case ID: TC#32**
+### **Test case ID: TC#33**
 
 **Test case name**: Attach a picture to a answer.
 
@@ -759,7 +785,7 @@ Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodi
 Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 
 ***
-### **Test case ID: TC#33**
+### **Test case ID: TC#34**
 
 **Test case name**: Pull questions from server.
 
@@ -780,7 +806,7 @@ Test Associated: [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodi
 Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [MainActivity.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
 
 ***
-### **Test case ID: TC#34**
+### **Test case ID: TC#35**
 
 **Test case name**: Push questions from server.
 
@@ -800,7 +826,7 @@ Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsof
 Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [MainActivity.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
 
 ***
-### **Test case ID: TC#34**
+### **Test case ID: TC#36**
 
 **Test case name**: Save question to cache.
 
