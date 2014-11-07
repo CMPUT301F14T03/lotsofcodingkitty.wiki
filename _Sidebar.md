@@ -12,7 +12,7 @@
          * [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3))
          * [Test Cases](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases)
     * [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))
-    * [Release Plan (Gantt Chart)]()
+    * [Release Plan (Gantt Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan-(Part-3))
     * [User Manual](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/User-Manual)
 * [Meeting Notes](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Meetings-Home-Page)
 * [Memos/Reminders](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Memos-And-Reminders)
