@@ -286,61 +286,60 @@ Brief description:|Upon wanting to post a question/answer/comment, the author is
 Actors:|Author
 Input:|Author provides username.
 Output:|Username will be displayed in the post once the author creates it.
-Normal Execution Path:|1. User invokes either UC12, UC13, UC14, or UC15.
-||4. System prompts author to enter a username.
+Normal Execution Path:|1. User invokes either UC10, UC12, UC13, or UC14.
+||4. System prompts user to enter a username.
 ||5. User sets username.
-Exception Path :|4.User tries to create username that is too long (>156 characters).
+Exception Path:|4.User tries to create username that is too long (>156 characters).
 ||4.1 Error message "Username too long. Please enter a username that is less than 156 characters."
-Test Case ID's:| [TC#21](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc21), [TC#22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc22), [TC#23](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc23)
+Test Case:| [TC#21](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc21), [TC#22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc22), [TC#23](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc23)
 
-UC18||
+####UC17
+Name:|Attach pictures to a question.
 |---|---|
-Use case name:|Attach pictures to a question.
 Triggering event:|The author wants to include an image to his/her question.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to a question.
 Actors:|Author
 Input:|Author chooses attach a picture.
 Output:|A picture will be displayed in the question following the body of the question.
-Normal Execution Path|1. User invokes UC1
+Normal Execution Path:|1. User invokes UC1
 ||2. User invokes UC12.
 ||3. User chooses option to attach an image.
 ||4. User takes a photo or chooses existing file to attach.
 ||5. System checks if picture is less than 64KB
 ||6. Image is attached to question post.
-Exception Path :|4 The image is not of a supported type.
+Exception Path:|4 The image is not of a supported type.
 ||4.1 Error message shown on display "This image type not is supported."
 ||5. Picture is larger than 64KB
 ||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
 ||5.2 System prompts to attach another picture
-Test Description| Adds picture to question and asserts picture is attached.
-Test Source|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
+Test Description:| Adds picture to question and asserts picture is attached.
+Test Source:|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 
-
-UC19||
+####UC18
+Name:|Attach pictures to an answer.
 |---|---|
-Use case name:|Attach pictures to an answer.
 Triggering event:|The author wants to include an image to his/her answer.
 Brief description:|The author can attach either a photo taken with the default camera app or a file in memory to an answer.
 Actors:|Author
 Input:|Author chooses to attach a picture.
 Output:|A picture will be displayed in the answer following the body of the question.
-Normal Execution Path|1. User invokes UC1
+Normal Execution Path:|1. User invokes UC1
 ||2. User invokes UC13.
 ||3. User chooses option to attach an image.
 ||4. User takes a photo or chooses existing file to attach.
 ||5. System checks if image is less than 64KB
 ||6. Image is attached to question post.
-Exception Path :|4.The image is not of a supported type.
+Exception Path:|4.The image is not of a supported type.
 ||4.1 Error message "This image type not is supported."
 ||5. Picture is larger than 64KB
 ||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
 ||5.2 System prompts to attach another picture
-Test Description| Adds picture to answer and asserts picture is attached.
-Test Source|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
+Test Description:| Adds picture to answer and asserts picture is attached.
+Test Source:|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 
-UC22||
+####UC19
+Name:|Pull comments, questions and answers when connected
 |---|---|
-Use case name:|Pull comments, questions and answers when connected
 Triggering event:| System gets connection to the server
 Brief description:|When the system detects connection to the server, the System pulls comments, questions and answers when connected
 Actors:| User, Author
@@ -349,41 +348,43 @@ Output:| Updated set of questions, answers, and comments
 Normal Execution Path|1. User invokes UC11 and goes through exception path
 ||2. System continually checks connection to server.
 ||3. If System is connected, questions, answers, and comments are pulled from the server 
-Exception Path :| None. If no connection to Server, data is stored locally, by default.
-Test Description| Loads from server and asserts the load is not null.
-Test Source|[testPullFromServer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentTest.java)
+Exception Path:| None. If no connection to Server, data is stored locally, by default.
+Test Description:| Loads from server and asserts the load is not null.
+Test Source:|[testPullFromServer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentTest.java)
 
-UC23||
+####UC20
+Name:|View favorites
 |---|---|
-Use case name:|View favorites
 Triggering event:| Actor wants to view the questions they have favorited
 Brief description:| Allows Actor to view their favorited questions separate from other questions
 Actors:| User, Author
 Input:| Actor tells system to view favorited questions 
 Output:| Favorited questions from device memory is loaded on to the screen
-Normal Execution Path|1. Actor tells system they would like to see their favorited questions
-||2. System loads favorited questions from device memory 
-||3. System displays favorited questions on the screen
-Exception Path :| 2. There are no favorited questions
-||2.1 System displays error message "No favorites found"||
-Test Case ID's:| [TC#20](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc20)
+Normal Execution Path:|1. User clicks on User Home icon from Main Screen
+||2. System loads User Home Menu
+||3. User selects "Favorites" from the User Home Menu
+||4. System loads the list of favorited questions
+Exception Path:| 2. There are no favorited questions
+||2.1 Nothing is displayed in the ListView||
+Test Case:| [TC#20](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc20)
 
-UC24||
+####UC21
+Name:|View posted questions
 |---|---|
-Use case name:|View posted questions
 Triggering event:| Author wants to view the questions they have favorited
 Brief description:| Allows Author to view their previously posted questions separate from other questions
 Actors:| Author
 Input:| Actor tells system to view posted questions 
 Output:| Posted questions from device memory is loaded on to the screen
-Normal Execution Path|1. Author tells system they would like to see their favorited questions
-||2. System loads posted questions from device memory 
-||3. System displays posted questions on the screen
-Exception Path :| 2. There are no favorited questions
-||2.1 System displays error message "No questions found"||
-Test Case ID's:| [TC#24](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc24)
+Normal Execution Path:|1. User clicks on User Home icon from Main Screen
+||2. System loads User Home Menu
+||3. User selects "My Questions" from the User Home Menu
+||4. System loads the list of posted questions
+Exception Path:| 2. There are no posted questions
+||2.1 Nothing is displayed in the ListView||
+Test Case:| [TC#24](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc24)
 
-UC25||
+####UC22
 |---|---|
 Use case name:|Push comments, questions and answers when connected
 Triggering event:| System gets connection to the server
@@ -394,10 +395,10 @@ Output:| Updated set of questions, answers, and comments
 Normal Execution Path|1. User adds questions, answers, and/or comments that is stored locally until connection to server occurs.
 ||2. System continually checks connection to server.
 ||3. If System is connected, questions, answers, and comments are pushed to the server
-Exception Path :| None. If no connection to Server, data is stored locally, by default.
+Exception Path:| None. If no connection to Server, data is stored locally, by default.
 Test|N/A
 
-UC26||
+####UC23
 |---|---|
 Use case name:|View "to-read" questions
 Triggering event:| Author wants to view the questions they have marked to read later
@@ -405,9 +406,26 @@ Brief description:| Allows Author to view their previously posted questions sepa
 Actors:| Author
 Input:| Actor tells system to view saved questions 
 Output:| Saved questions from device memory is loaded on to the screen
-Normal Execution Path|1. Author tells system they would like to see their saved questions
-||2. System loads saved questions from device memory 
-||3. System displays saved questions on the screen
-Exception Path :| 2. There are no saved questions
-||2.1 System displays error message "No questions found"||
-Test Case ID's:| [TC#25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
+Normal Execution Path|1. User clicks on User Home icon from Main Screen
+||2. System loads User Home Menu
+||3. User selects "To Read" from the User Home Menu
+||4. System loads the list of "to-read" questions
+Exception Path:| 2. There are no "to-read" questions
+||2.1 Nothing displayed in the ListView||
+Test Case:| [TC#25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
+
+####UC23
+|---|---|
+Use case name:|View "to-read" questions
+Triggering event:| Author wants to view the questions they have marked to read later
+Brief description:| Allows Author to view their previously posted questions separate from other questions
+Actors:| Author
+Input:| Actor tells system to view saved questions 
+Output:| Saved questions from device memory is loaded on to the screen
+Normal Execution Path|1. User clicks on User Home icon from Main Screen
+||2. System loads User Home Menu
+||3. User selects "To Read" from the User Home Menu
+||4. System loads the list of "to-read" questions
+Exception Path:| 2. There are no "to-read" questions
+||2.1 Nothing displayed in the ListView||
+Test Case:|
