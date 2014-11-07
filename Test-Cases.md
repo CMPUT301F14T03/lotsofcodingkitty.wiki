@@ -847,3 +847,23 @@ Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsof
 Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
 
 ***
+### **Test case ID: TC#37**
+
+**Test case name**: Save question "to read" list.
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+3|Select question to read later.
+
+**Postconditions**: 
+
+1.It must be verified that the question is added to the "to read" list of questions.
+2.It must be verified that the question is saved locally.
+
+Test Associated: [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
