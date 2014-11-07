@@ -426,7 +426,7 @@ Normal Execution Path:|1. User long-clicks on a question from the Main Screen
 ||4. System saves the question to local "to-read" file
 Exception Path:| 4. Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.|
-Test Case:|
+Test Case ID: [TC#37](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc37) 
 
 ####UC25
 Name:|Save questions to cache/save read questions
