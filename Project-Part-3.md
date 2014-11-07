@@ -8,5 +8,6 @@ Part 3 of the project delivers a working prototype of the application.  Majority
 
 [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))  
 [Release Plan (Gantt Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan-(Part-3))  
-[User Manual](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/User-Manual)
-[Source Code](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03app/src/ca/ualberta/cs/cmput301t03app)
+[User Manual](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/User-Manual)  
+[Application Source Code](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03app/src/ca/ualberta/cs/cmput301t03app)  
+[Application Test Suites](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)
