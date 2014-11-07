@@ -806,7 +806,7 @@
 2. It must be verified that if the picture is successfully posted, the size is less than or equal to 64KB.  
 3. It must be verified that the question is updated in file and in the server.
 
-**Test Associated**: 
+**Test Associated**:  
 [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 ***
 ### **Test case ID: TC#33**
@@ -829,7 +829,7 @@
 2. It must be verified that if the picture is successfully posted, the size is less than or equal to 64KB.  
 3. It must be verified that the question an answer is updated in file and in the server.
 
-**Test Associated**: 
+**Test Associated**:  
 [PictureTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
 
 ***
@@ -850,7 +850,7 @@
 1. It must be verified that the questions in the server that were not displayed prior to syncing is now displayed in the MainActivity Screen.  
 2. It must be verified that if questions saved locally were changed prior to syncing are now also updated locally.
 
-**Test Associated**: 
+**Test Associated**:  
 [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)  
 [MainActivity.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
 
