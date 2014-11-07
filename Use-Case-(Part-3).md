@@ -7,7 +7,7 @@
 |   | 1.1 System displays to user "Cant connect to server"*|
 
 ## Use Cases
-#UC1
+####UC1
 |---|---|
 |Use case name:|Browse questions
 |Triggering event:|Actor wants to view question list
