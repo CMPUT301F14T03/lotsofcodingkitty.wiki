@@ -429,10 +429,10 @@ Exception Path:| 4. Memory in internal storage is full.
 Test Case ID:| [TC#37](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc37) 
 
 ####UC25
-Name:|Save questions to cache/save read questions
+Name:|Save questions that have already been read
 |---|---|
-Triggering event:| Author wants to view the questions they have marked to read later
-Brief description:| Allows Author to view their previously posted questions separate from other questions
+Triggering event:| Author wants to view the questions they have already read previously
+Brief description:| Allows Author to view their previously read questions
 Actors:| Author
 Input:| Actor tells system to view saved questions 
 Output:| Saved questions from device memory is loaded on to the screen
