@@ -603,3 +603,88 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 2.It must be verified that the question displayed is the same as the question saved in file.
 
 Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)
+
+
+***
+### **Test case ID: TC#26**
+
+**Test case name**: Upvote a question
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select question
+2|ViewQuestion Screen: Upvote the question
+
+**Postconditions**: 
+
+1.It must be verified that the score of the question has increased.
+2.It must be verified that the correct question is updated in local storage, and it must be updated in the server if the user is connected.
+3.It must be verified the score displayed is the same saved in file and server.
+
+
+***
+### **Test case ID: TC#27**
+
+**Test case name**: View by order of score
+
+**Preconditions**: 
+* Question(s) must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: View question list
+3|Select to sort by score.
+
+**Postconditions**: 
+
+1.It must be verified that the list of questions are sorted from highest number of votes to lowest number of votes.
+
+
+***
+### **Test case ID: TC#28**
+
+**Test case name**: View by order of date
+
+**Preconditions**: 
+* Question(s) must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: View question list
+3|Select to sort by date.
+
+**Postconditions**: 
+
+1.It must be verified that the list of questions are sorted from newest to oldest.
+
+
+***
+### **Test case ID: TC#29**
+
+**Test case name**: View by pictures
+
+**Preconditions**: 
+* Question(s) must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: View question list
+3|Select to sort by if questions have pictures attached.
+
+**Postconditions**: 
+
+1.It must be verified that the top most questions have picures and the questions that don't have pictures are at the end of the list.
+
+
+***
