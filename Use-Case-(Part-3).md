@@ -75,7 +75,7 @@ Normal Execution Path:|1. Actor invokes UC1
 Exception Path:|4. EP1
 ||4. EP2mount
 Test Description:| Tests if methods filter properly
-Test Case ID: [TC#28](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc28) [TC#29](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc29) [TC#30](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc30)
+Test Case ID:| [TC#28](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc28) [TC#29](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc29) [TC#30](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc30)
 
 ####UC5
 Name:|View number of answers to a question.
@@ -107,7 +107,7 @@ Normal Execution Path:|1. User invokes UC2
 Exception Path:|2. EP1
 ||2. EP2
 Test Description| Upvotes a question and asserts the count is one.
-Test Case ID: [TC#26](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc26)
+Test Case ID:| [TC#26](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc26)
 
 ####UC7
 Name:|Upvote answers
@@ -124,7 +124,7 @@ Normal Execution Path:|1. Actor invokes UC3
 Exception Path:|3. EP1
 ||3. EP2
 Test Description:| Upvotes an answer and asserts the count is one.
-Test Case ID: [TC#27](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc27)
+Test Case ID:| [TC#27](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc27)
 
 ####UC8
 Name:|View cached questions and answers
@@ -140,7 +140,7 @@ Normal Execution Path:|1. User clicks on "User Home" icon from Main Screen
 Exception Path:|2. No questions or answers have been cached.
 ||2.1 System displays,” No saved questions or answers”
 ||2. EP1
-Test Case:| [TC#7](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc7)
+Test Case ID:| [TC#7](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc7)
 
 ####UC9
 Name:|Search
@@ -158,7 +158,7 @@ Exception Path :|3. There are no questions/answers with that keyword
 ||3.2 System prompts actor to enter a new keyword
 ||3. EP2
 Test Description:| Tries to search for some topics and asserts they're found
-Test Case ID: [TC#31](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc31)
+Test Case ID:| [TC#31](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc31)
 
 ####UC10
 Name:|Post question
@@ -182,7 +182,7 @@ Exception Path:|4 The author doesn't provide a username or subject title or body
 ||5.3 When the device becomes connected to the internet, the user can upload the saved question
 Test Description:| Posts a question and asserts the size of the question list to one.
 Test Source:|[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
-Test Case ID's:| [TC#8](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc8), [TC#9](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc9)
+Test Case ID:| [TC#8](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc8), [TC#9](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc9)
 
 ####UC11
 Name:|Post answer
@@ -202,7 +202,7 @@ Exception Path:|5. The author doesn't provide a username or answer.
 ||5.1 The system does not allow the user to post an answer.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
-Test Case:| [TC#10](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc10), [TC#11](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc11), [TC#12](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc12)
+Test Case ID:| [TC#10](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc10), [TC#11](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc11), [TC#12](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc12)
 
 ####UC12
 Name:|Comment on a question
@@ -223,7 +223,7 @@ Exception Path:|5. The author doesn't provide a comment
 ||5.1 The system does not let the user post a comment.
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Case:| [TC#13](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc13), [TC#14](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc14), [TC#15](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc15)
+Test Case  ID:| [TC#13](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc13), [TC#14](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc14), [TC#15](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc15)
 
 ####UC13
 Name:|Comment on an answer.
@@ -244,7 +244,7 @@ Exception Path:|5. The author doesn't provide a comment
 ||5.1 The system does not let the user post a comment
 ||6. If the user device is not connected to the internet then the system stores the comment on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the comment to the internet
-Test Case:| [TC#16](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc16), [TC#17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc17), [TC#18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc18)
+Test Case ID:| [TC#16](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc16), [TC#17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc17), [TC#18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc18)
 
 ####UC14
 Name:|Mark questions as favorite.
@@ -260,7 +260,7 @@ Normal Execution Path:|1. User invokes UC1
 ||4. Favorite icon gets filled in.
 Exception Path:|3. The question exists in favorite list.
 ||3.1 Favorite icon fills in and is unclickable.
-Test Case:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
+Test Case ID:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
 ####UC15
 Name:|Save favorite questions to local drive.
@@ -274,7 +274,7 @@ Normal Execution Path:|1. User invokes UC14
 ||2. Favorite list is saved to internal storage.
 Exception Path :|2.Memory in internal storage is full.
 ||2.1 Error message "Internal memory is full" is printed.
-Test Case:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
+Test Case ID:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
 ####UC16
 Name:|Set username.
@@ -289,7 +289,7 @@ Normal Execution Path:|1. User invokes either UC10, UC12, UC13, or UC14.
 ||5. User sets username.
 Exception Path:|4.User tries to create username that is too long (>156 characters).
 ||4.1 Error message "Username too long. Please enter a username that is less than 156 characters."
-Test Case:| [TC#21](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc21), [TC#22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc22), [TC#23](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc23)
+Test Case ID:| [TC#21](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc21), [TC#22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc22), [TC#23](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc23)
 
 ####UC17
 Name:|Attach pictures to a question.
@@ -311,7 +311,7 @@ Exception Path:|4 The image is not of a supported type.
 ||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
 ||5.2 System prompts to attach another picture
 Test Description:| Adds picture to question and asserts picture is attached.
-Test Case ID: [TC#32](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc32)
+Test Case ID:| [TC#32](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc32)
 
 ####UC18
 Name:|Attach pictures to an answer.
@@ -333,7 +333,7 @@ Exception Path:|4.The image is not of a supported type.
 ||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
 ||5.2 System prompts to attach another picture
 Test Description:| Adds picture to answer and asserts picture is attached.
-Test Case ID: [TC#33](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc33)
+Test Case ID:| [TC#33](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc33)
 
 ####UC19
 Name:|Pull comments, questions and answers when connected
@@ -348,7 +348,7 @@ Normal Execution Path|1. User selects option to sync all posts.
 ||3. If System is connected, questions, answers, and comments are pulled from the server 
 Exception Path:| None. If no connection to Server, data is stored locally, by default.
 Test Description:| Loads from server and asserts the load is not null.
-Test Case ID: [TC#34](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc34)
+Test Case ID:| [TC#34](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc34)
 
 ####UC20
 Name:|View favorites
@@ -394,7 +394,7 @@ Normal Execution Path:|1. User adds questions, answers, and/or comments that is 
 ||2. System continually checks connection to server.
 ||3. If System is connected, questions, answers, and comments are pushed to the server
 Exception Path:| None. If no connection to Server, data is stored locally, by default.
-Test Case ID: [TC#35](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc35)
+Test Case ID:| [TC#35](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc35)
 
 ####UC23
 Name:|View "to-read" questions
@@ -410,7 +410,7 @@ Normal Execution Path:|1. User clicks on User Home icon from Main Screen
 ||4. System loads the list of "to-read" questions
 Exception Path:| 2. There are no "to-read" questions
 ||2.1 Nothing displayed in the ListView||
-Test Case:| [TC#25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
+Test Case ID:| [TC#25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
 
 ####UC24
 Name:|Save "to-read" questions
@@ -426,7 +426,7 @@ Normal Execution Path:|1. User long-clicks on a question from the Main Screen
 ||4. System saves the question to local "to-read" file
 Exception Path:| 4. Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.|
-Test Case ID: [TC#37](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc37) 
+Test Case ID:| [TC#37](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc37) 
 
 ####UC25
 Name:|Save questions to cache/save read questions
@@ -440,4 +440,4 @@ Normal Execution Path:|1. User invokes UC2
 ||4. System saves the question to local "read" file
 Exception Path:| 2. Memory in internal storage is full.
 ||2.1 Error message "Internal memory is full" is printed.|
-Test Case ID: [TC#36](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc36)
+Test Case ID:| [TC#36](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc36)
