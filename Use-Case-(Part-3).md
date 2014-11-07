@@ -67,12 +67,11 @@ Output:|List of filtered questions
 Normal Execution Path:|1. Actor invokes UC1
 ||2. System presents a menu of ways to sort the questions
 ||3. Actor selects a filter option
-||4. System filters the question list according upvotes, popularity, favorites, date, or has picture
+||4. System filters the question list according upvotes, date, or has picture
 ||5. System displays the filtered list on the screen:
 ||5.1. Up votes score: from highest to lowest.
-||5.2. Favorites : Actor selected favorites, by time favorited
-||5.3. Date : by most recent to oldest depending on timestamp of question
-||5.4. Has pic : by those that most recently have been added and have a picture
+||5.2. Date : by most recent to oldest depending on timestamp of question
+||5.3. Has pic : by those that most recently have been added and have a picture
 Exception Path:|4. EP1
 ||4. EP2mount
 Test Description:| Tests if methods filter properly
