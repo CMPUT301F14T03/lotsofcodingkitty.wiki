@@ -674,7 +674,7 @@
 
 **Tests Associated**:  
 [MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)  
-[ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
+[ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)  
 [QuestionModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java)
 ***
 ### **Test case ID: TC#27**
@@ -699,7 +699,7 @@
 
 **Tests Associated**:  
 [MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)  
-[ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
+[ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)  
 [AnswerModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java)
 ***
 ### **Test case ID: TC#28**
