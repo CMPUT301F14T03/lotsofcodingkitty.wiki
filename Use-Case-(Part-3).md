@@ -33,14 +33,14 @@ Brief description:|System allows user to choose a question to view the details, 
 Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question
-Normal Execution Path|1. Actor invokes UC1, UC8, UC23, UC24, or UC26
+Normal Execution Path:|1. Actor invokes UC1, UC8, UC23, UC24, or UC26
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
 ||4. System displays all details of selected question
 ||5. System saves read questions to cache 
-Exception Path :|3. EP1
+Exception Path:|3. EP1
 ||3. EP2
-Test Case ID's:| [TC#2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2), [TC#3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc3)
+Test Case:| [TC#2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2), [TC#3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc3)
 
 ####UC3
 Name:|View answers
@@ -50,12 +50,12 @@ Brief description:|System allows Actor to view the list of answers to the select
 Actors:|User, Author
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and answers to that question.
-Normal Execution Path|1. Actor invokes UC2
+Normal Execution Path:|1. Actor invokes UC2
 ||2. System displays answers to question
 ||3. Actor reads answers to that question
-Exception Path :|2. EP1
+Exception Path:|2. EP1
 ||2. EP2
-Test Case ID's:| [TC#4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc4), [TC#5](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc5)
+Test Case:| [TC#4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc4), [TC#5](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc5)
 
 ####UC4
 Name:|View by filter 
@@ -65,7 +65,7 @@ Brief description:|System allows Actor to view the list of filtered questions by
 Actors:|User, Author
 Input:|Actor selects an option to filter questions
 Output:|List of filtered questions
-Normal Execution Path|1. Actor invokes UC1
+Normal Execution Path:|1. Actor invokes UC1
 ||2. System presents a menu of ways to sort the questions
 ||3. Actor selects a filter option
 ||4. System filters the question list according upvotes, popularity, favorites, date, or has picture
@@ -74,10 +74,10 @@ Normal Execution Path|1. Actor invokes UC1
 ||5.2. Favorites : Actor selected favorites, by time favorited
 ||5.3. Date : by most recent to oldest depending on timestamp of question
 ||5.4. Has pic : by those that most recently have been added and have a picture
-Exception Path :|4. EP1
+Exception Path:|4. EP1
 ||4. EP2mount
-Test Description| Tests if methods filter properly
-Test Source|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
+Test Description:| Tests if methods filter properly
+Test Source:|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
 
 ####UC5
 Name:|View number of answers to a question.
@@ -87,125 +87,124 @@ Brief description:|System allows user to view the number of answers to a questio
 Actors:|User,System
 Input:|Actor selects a question from the question list
 Output:|Displays details of selected question and the number of answers to that question.
-Normal Execution Path|1.1 Actor invokes UC1
+Normal Execution Path:|1.1 Actor invokes UC1
 ||2 Actor invokes UC2
 ||2.1 The number of answers associated with question selected will be displayed along with details
-Exception Path :|2.1 EP1
+Exception Path:|2.1 EP1
 ||2.1 EP2
-Test Case ID's:| [TC#6](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc6)
+Test Case ID:| [TC#6](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc6)
 
-UC6|DONE|
+####UC6
+Name:|Upvote question 
 |---|---|
-Use case name:|Upvote question 
 Triggering event:|User upvotes a question.
 Brief description:|When a user thinks a question is a good question, user can upvote so that others will be able to see that others have voted that the particular question is a good question to read
 Actors:|User, Author
 Input:|User wants to upvote a question
 Output:|Question becomes upvoted and the counter is updated
-Normal Execution Path|1. User invokes UC1
+Normal Execution Path:|1. User invokes UC2
 ||2. User upvotes question
 ||3. System reloads the score taking new upvote into account
 ||4. System displays new score
-Exception Path :|2. EP1
+Exception Path:|2. EP1
 ||2. EP2
 Test Description| Upvotes a question and asserts the count is one.
 Test Source|[testUpvoteQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
 
-UC7|DONE|
-|---|---|
-Use case name:|Upvote answers 
+####UC7
+Name:|Upvote answers
+|---|---| 
 Triggering event:|User finds an answer they want to upvote.
 Brief description:|When a user thinks an answer answered a question particularily good, user can upvote so that others will be able to see that others have voted that the particular answer is a good question to read
 Actors:|User, Author
 Input:|User upvotes an answer.
 Output:|Increments the score on an answer
-Normal Execution Path|1. Actor invokes UC2
+Normal Execution Path:|1. Actor invokes UC3
 ||2. Actor upvotes an answer
 ||3. System reloads the score taking new upvote into account
 ||4. System displays new score
-Exception Path :|3. EP1
+Exception Path:|3. EP1
 ||3. EP2
-Test Description| Upvotes an answer and asserts the count is one.
-Test Source|[testUpvoteAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
+Test Description:| Upvotes an answer and asserts the count is one.
+Test Source:|[testUpvoteAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
 
-
-UC8||
+####UC8
+Name:|View cached questions and answers
 |---|---|
-Use case name:|View cached questions and answers
 Triggering event:|User wants to view cached questions.
 Brief description:|If there is a question or answer the user is interested but can't read at the moment, they can indicate to the system that they want to view it later regardless if they are offline or online.
 Actors:|User, Author
 Input:|User has cached questions and they choose to view them.
 Output:|Displays the list of cached questions and answers.
-Normal Execution Path|1. Actor tells system to show cached questions and answers
-||2. System loads and displays the questions that were indicated to be cached
-||3. Actor scrolls through list
-Exception Path :|2. No questions or answers have been cached.
+Normal Execution Path:|1. User clicks on "User Home" icon from Main Screen
+||2. User selects "Cached" from User Home Menu
+||3. System loads the list of cached questions
+Exception Path:|2. No questions or answers have been cached.
 ||2.1 System displays,” No saved questions or answers”
 ||2. EP1
-Test Case ID's:| [TC#7](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc7)
+Test Case:| [TC#7](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc7)
 
-UC9||
+####UC9
+Name:|Search
 |---|---|
-Use case name:|Search
 Triggering event:|There is an item the user wants to search for.
 Brief description:|The user can search for questions and answers inside the server or on their local device
 Actors:|User, Author
 Input:| Actor enters a word in the search box.
 Output:|Displays list of all related items to the keyword
-Normal Execution Path|1. Actor invokes UC1
+Normal Execution Path:|1. Actor invokes UC1
 ||2. Actor tells system to search a keyword
 ||3. System returns and displays a corresponding list of items that match the search terms
 Exception Path :|3. There are no questions/answers with that keyword
 ||3.1 System displays “That keyword has retrieved 0 results”
 ||3.2 System prompts actor to enter a new keyword
 ||3. EP2
-Test Description| Tries to search for some topics and asserts they're found
-Test Source| [testSearch](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
+Test Description:| Tries to search for some topics and asserts they're found
+Test Source:| [testSearch](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
 
-UC11|DONE (Except for saving) |
+####UC10
+Name:|Post question
 |---|---|
-Use case name:|Post question
 Triggering event:|The Author wants to post question
 Brief description:|If an author would like to ask a question to other users, the system allows them to post a question on the forum
 Actors:|Author
 Input:|Author selects to write a question 
 Output:|The system displays the new question for all users to see.
-Normal Execution Path|1. Author invokes UC1
-||2. Author tells the system they want to post a question.
-||3. The system prompts the author to provide a username,subject title, and body of question.
-||4. The Author provides the details.
+Normal Execution Path:|1. Author invokes UC1
+||2. User clicks on "Ask" button.
+||3. The system prompts the user to provide a username, subject title, and body of question.
+||4. The Author provides the details for each field.
 ||5. The system creates the question and refreshes the question lists for all other users
-||6. The system saves the question asked to local drive to be seen for future use.
-Exception Path :|4 The author doesn't provide a username or subject title or body of question.
-||4.1 The system prompts the author for the missing information.
+||6. The system saves the question asked to a local "My Questions" file.
+Exception Path:|4 The author doesn't provide a username or subject title or body of question.
+||4.1 The system does not allow the user to post.
 ||5. The user is not currently connected to the internet
 ||5.1 The system notifies that the user is not connected to the online server and will save the question to be posted later
 ||5.2 The system creates the question and stores it on the users device.
 ||5.3 When the device becomes connected to the internet, the user can upload the saved question
-Test Description| Posts a question and asserts the size of the question list to one.
-Test Source |[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
+Test Description:| Posts a question and asserts the size of the question list to one.
+Test Source:|[testPostQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PostingTest.java) 
 Test Case ID's:| [TC#8](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc8), [TC#9](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc9)
 
-UC12|DONE(System doesn't save here?)|
+####UC11
+Name:|Post answer
 |---|---|
-Use case name:|Post answer
 Triggering event:|Author wants to post an answer to a question
 Brief description:|When authors post questions, other authors can post answers to these questions.
 Actors:|Author
 Input:|The Author selects a question to answer.
 Output:|The system displays the answer to the question
-Normal Execution Path|1. Author invokes UC1
-||2. Author invokes UC2
-||3. Author tells the system that they want to create an answer.
-||4. The system asks the author for username and answer.
-||5. The author provides the system the details.
+Normal Execution Path:|1. Author invokes UC1
+||2. User invokes UC2
+||3. User clicks on "+Answer" button
+||4. The system prompts the user for username and answer.
+||5. The user fills each field in the dialog prompt.
 ||6. The system updates the question with the answer.
-Exception Path :|5. The author doesn't provide a username or answer.
+Exception Path:|5. The author doesn't provide a username or answer.
 ||5.1 The system prompts the author for the missing detail.
 ||6. If the user device is not connected to the internet then the system stores the answer on the users device.
 ||6.1 Once the device gets connected to the internet, the system pushes the answer to the server.
-Test Case ID's:| [TC#10](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc10), [TC#11](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc11), [TC#12](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc12)
+Test Case:| [TC#10](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc10), [TC#11](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc11), [TC#12](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc12)
 
 UC13||
 |---|---|
