@@ -75,7 +75,7 @@ Normal Execution Path:|1. Actor invokes UC1
 Exception Path:|4. EP1
 ||4. EP2mount
 Test Description:| Tests if methods filter properly
-Test Source:|[SortTest.Java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SortTest.java)
+Test Case ID: [TC#27]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)) [TC#28]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)) [TC#29]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java))
 
 ####UC5
 Name:|View number of answers to a question.
@@ -107,7 +107,7 @@ Normal Execution Path:|1. User invokes UC2
 Exception Path:|2. EP1
 ||2. EP2
 Test Description| Upvotes a question and asserts the count is one.
-Test Source|[testUpvoteQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
+Test Case ID: [TC#26]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java))
 
 ####UC7
 Name:|Upvote answers
@@ -124,7 +124,7 @@ Normal Execution Path:|1. Actor invokes UC3
 Exception Path:|3. EP1
 ||3. EP2
 Test Description:| Upvotes an answer and asserts the count is one.
-Test Source:|[testUpvoteAnswer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/TestBrowseQuestions.java)
+Test Case ID: 
 
 ####UC8
 Name:|View cached questions and answers
