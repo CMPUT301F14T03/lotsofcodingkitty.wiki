@@ -1,3 +1,9 @@
-[Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3))
+Part 3 of the project delivers a working prototype of the application.  Majority of the GUI is implemented and integrated with each other.  Basic functionality such as allowing the user to create new objects through the GUI is complete, and local save functionality has been implemented.  The UML has been updated to reflect the code, in addition, it includes the classes that will be implemented that will handle client-server interaction.
 
-[UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))
+[Use Case Progress](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress)  
+* [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3))  
+* [Test Cases](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases)  
+
+[UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))  
+[Release Plan (Gantt Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan-(Part-3))  
+[User Manual](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/User-Manual)
