@@ -343,8 +343,8 @@ Brief description:|When the system detects connection to the server, the System 
 Actors:| User, Author
 Input:| Application is connected to Server
 Output:| Updated set of questions, answers, and comments
-Normal Execution Path|1. User invokes UC11 and goes through exception path
-||2. System continually checks connection to server.
+Normal Execution Path|1. User selects option to sync all posts.
+||2. System checks for connection to server.
 ||3. If System is connected, questions, answers, and comments are pulled from the server 
 Exception Path:| None. If no connection to Server, data is stored locally, by default.
 Test Description:| Loads from server and asserts the load is not null.
