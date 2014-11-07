@@ -14,6 +14,8 @@
     * [UML](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/UML-(Part-3))
     * [Release Plan (Gantt Chart)](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Release-Plan-(Part-3))
     * [User Manual](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/User-Manual)
+    * [Application Source Code](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03app/src/ca/ualberta/cs/cmput301t03app)  
+    * [J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)
 * [Meeting Notes](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Meetings-Home-Page)
 * [Memos/Reminders](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Memos-And-Reminders)
 * [Research](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Research)
