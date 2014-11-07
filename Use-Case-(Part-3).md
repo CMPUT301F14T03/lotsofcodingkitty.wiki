@@ -8,7 +8,7 @@
 
 ## Use Cases
 ####UC1
-|Use case name:|Browse questions|
+|Name:|Browse questions|
 |---|---|
 |Triggering event:|Actor wants to view question list
 |Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
@@ -17,12 +17,12 @@
 |Postconditions:|System must display question list
 |Input:| User tells system to load questions
 Output:|System displays question list on screen, latest/newest by default
-Normal Execution Path|1. Actor opens application
+Normal Execution Path:|1. Actor opens application
 ||2. System loads list of questions, latest/newest by default
 ||3. System displays questions, latest/newest by default
-Exception Path :|2. EP1
+Exception Path:|2. EP1
 ||2. EP2
-Test Case ID's:| [TC#1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)
+Test Case:| [TC#1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)
 
 UC2|DONE (except for step 5)|
 |-----|----|
