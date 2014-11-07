@@ -170,7 +170,7 @@ Tests Associated: [ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofc
 
 1.It must be verified that the list of questions displayed is the same list of questions loaded from file.
 
-Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) 
+Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java) [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
 
 ***
 ### **Test case ID: TC#8**
