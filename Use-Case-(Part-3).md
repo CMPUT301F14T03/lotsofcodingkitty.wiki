@@ -75,7 +75,7 @@ Normal Execution Path:|1. Actor invokes UC1
 Exception Path:|4. EP1
 ||4. EP2mount
 Test Description:| Tests if methods filter properly
-Test Case ID: [TC#27]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)) [TC#28]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)) [TC#29]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java))
+Test Case ID: [TC#28](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc28) [TC#29](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc29) [TC#30](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc30)
 
 ####UC5
 Name:|View number of answers to a question.
@@ -107,7 +107,7 @@ Normal Execution Path:|1. User invokes UC2
 Exception Path:|2. EP1
 ||2. EP2
 Test Description| Upvotes a question and asserts the count is one.
-Test Case ID: [TC#26]([UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java))
+Test Case ID: [TC#26](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc26)
 
 ####UC7
 Name:|Upvote answers
@@ -124,7 +124,7 @@ Normal Execution Path:|1. Actor invokes UC3
 Exception Path:|3. EP1
 ||3. EP2
 Test Description:| Upvotes an answer and asserts the count is one.
-Test Case ID: 
+Test Case ID: [TC#27](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc27)
 
 ####UC8
 Name:|View cached questions and answers
@@ -158,7 +158,7 @@ Exception Path :|3. There are no questions/answers with that keyword
 ||3.2 System prompts actor to enter a new keyword
 ||3. EP2
 Test Description:| Tries to search for some topics and asserts they're found
-Test Source:| [testSearch](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/SearchTest.java)
+Test Case ID: [TC#31](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc31)
 
 ####UC10
 Name:|Post question
@@ -311,7 +311,7 @@ Exception Path:|4 The image is not of a supported type.
 ||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
 ||5.2 System prompts to attach another picture
 Test Description:| Adds picture to question and asserts picture is attached.
-Test Source:|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
+Test Case ID: [TC#32](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc32)
 
 ####UC18
 Name:|Attach pictures to an answer.
@@ -333,7 +333,7 @@ Exception Path:|4.The image is not of a supported type.
 ||5.1. Error message shown on display "That image is too large. Choose a picture less than 64KB"
 ||5.2 System prompts to attach another picture
 Test Description:| Adds picture to answer and asserts picture is attached.
-Test Source:|[testAttachPictureToQuestion](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PictureTest.java)
+Test Case ID: [TC#33](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc33)
 
 ####UC19
 Name:|Pull comments, questions and answers when connected
@@ -348,7 +348,7 @@ Normal Execution Path|1. User selects option to sync all posts.
 ||3. If System is connected, questions, answers, and comments are pulled from the server 
 Exception Path:| None. If no connection to Server, data is stored locally, by default.
 Test Description:| Loads from server and asserts the load is not null.
-Test Source:|[testPullFromServer](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/CommentTest.java)
+Test Case ID: [TC#34](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc34)
 
 ####UC20
 Name:|View favorites
@@ -394,7 +394,7 @@ Normal Execution Path:|1. User adds questions, answers, and/or comments that is 
 ||2. System continually checks connection to server.
 ||3. If System is connected, questions, answers, and comments are pushed to the server
 Exception Path:| None. If no connection to Server, data is stored locally, by default.
-Test|N/A
+Test Case ID: [TC#35](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc35)
 
 ####UC23
 Name:|View "to-read" questions
@@ -440,4 +440,4 @@ Normal Execution Path:|1. User invokes UC2
 ||4. System saves the question to local "read" file
 Exception Path:| 2. Memory in internal storage is full.
 ||2.1 Error message "Internal memory is full" is printed.|
-Test Case:|
+Test Case ID: [TC#36](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc36)
