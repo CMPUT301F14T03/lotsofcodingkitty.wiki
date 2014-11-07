@@ -9,3 +9,6 @@ Use case progress is organized here for better visibility.  Please refer to the 
 
 ## Completed
 This use cases are completed and have corresponding test cases.
+|Use Case| Test Case|
+|---------|----------|
+|[Use Case 1] (https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc1)| [Test Case 1] (https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)|
