@@ -10,6 +10,7 @@
 ####UC1
 |Name:|Browse questions|
 |---|---|
+|Status:|No server to load from
 |Triggering event:|Actor wants to view question list
 |Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
 |Actors:|User, Author
@@ -24,9 +25,9 @@ Exception Path:|2. EP1
 ||2. EP2
 Test Case:| [TC#1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)
 
-UC2|DONE (except for step 5)|
+####UC2
+Name:|View question details
 |-----|----|
-Use case name:|View question details
 Triggering event:|Actor wants to view details of a question
 Brief description:|System allows user to choose a question to view the details, eg. body text of the question
 Actors:|User, Author
@@ -41,9 +42,9 @@ Exception Path :|3. EP1
 ||3. EP2
 Test Case ID's:| [TC#2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2), [TC#3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc3)
 
-UC3|DONE|
+####UC3
+Name:|View answers
 |----|----|
-Use case name:|View answers
 Triggering event:|User wants to view answers to the selected question
 Brief description:|System allows Actor to view the list of answers to the selected question.
 Actors:|User, Author
