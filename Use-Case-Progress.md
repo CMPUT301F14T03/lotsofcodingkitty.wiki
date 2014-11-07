@@ -3,7 +3,7 @@ Use case progress is organized here for better visibility.  Please refer to the 
 ##Table Of Contents
 |Use Case Status|
 |------------|
-[Completed]()|
+[Completed](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#completed)|
 [Attempted/In Pipeline]()|
 [Not Attempted]()|
 
