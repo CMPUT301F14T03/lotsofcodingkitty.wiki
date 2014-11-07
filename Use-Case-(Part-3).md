@@ -37,7 +37,6 @@ Normal Execution Path:|1. Actor invokes UC1, UC8, UC23, UC24, or UC26
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
 ||4. System displays all details of selected question
-||5. System saves read questions to cache
 Exception Path:|3. EP1
 ||3. EP2
 Test Case:| [TC#2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2), [TC#3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc3)
@@ -428,4 +427,18 @@ Normal Execution Path:|1. User long-clicks on a question from the Main Screen
 ||4. System saves the question to local "to-read" file
 Exception Path:| 4. Memory in internal storage is full.
 ||4.1 Error message "Internal memory is full" is printed.|
+Test Case:|
+
+####UC25
+Name:|Save questions to cache/save read questions
+|---|---|
+Triggering event:| Author wants to view the questions they have marked to read later
+Brief description:| Allows Author to view their previously posted questions separate from other questions
+Actors:| Author
+Input:| Actor tells system to view saved questions 
+Output:| Saved questions from device memory is loaded on to the screen
+Normal Execution Path:|1. User invokes UC2
+||4. System saves the question to local "read" file
+Exception Path:| 2. Memory in internal storage is full.
+||2.1 Error message "Internal memory is full" is printed.|
 Test Case:|
