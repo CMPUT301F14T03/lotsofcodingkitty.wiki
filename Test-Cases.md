@@ -652,8 +652,6 @@
 **Tests Associated**:  
 [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)  
 [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
-
-
 ***
 ### **Test case ID: TC#26**
 
@@ -674,7 +672,10 @@
 2. It must be verified that the correct question is updated in local storage, and it must be updated in the server if the user is connected.  
 3. It must be verified the score displayed is the same saved in file and server.
 
-
+**Tests Associated**:  
+[MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)  
+[ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
+[QuestionModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/QuestionModelTest.java)
 ***
 ### **Test case ID: TC#27**
 
@@ -696,6 +697,10 @@
 2. It must be verified that the correct question and answer is updated in local storage, and it must be updated in the server if the user is connected.  
 3. It must be verified the score displayed is the same saved in file and server.
 
+**Tests Associated**:  
+[MainActivityUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)  
+[ViewQuestionUITest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/ViewQuestionUITest.java)
+[AnswerModelTest](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/AnswerModelTest.java)
 ***
 ### **Test case ID: TC#28**
 
