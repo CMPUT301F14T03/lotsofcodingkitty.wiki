@@ -8,8 +8,8 @@
 
 ## Use Cases
 #####UC1
-|---|---|
 |Use case name:|Browse questions
+|---|---|
 |Triggering event:|Actor wants to view question list
 |Brief description:|Allows Actor to view a list of questions that have been posted by themselves or other actors
 |Actors:|User, Author
