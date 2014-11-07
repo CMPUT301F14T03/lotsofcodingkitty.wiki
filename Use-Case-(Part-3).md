@@ -37,7 +37,7 @@ Normal Execution Path:|1. Actor invokes UC1, UC8, UC23, UC24, or UC26
 ||2. Actor selects a question to view details
 ||3. System loads the selected question and the details
 ||4. System displays all details of selected question
-||5. System saves read questions to cache 
+||5. System saves read questions to cache
 Exception Path:|3. EP1
 ||3. EP2
 Test Case:| [TC#2](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc2), [TC#3](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc3)
@@ -274,8 +274,8 @@ Input:|The selected question to favorite.
 Output:|The selected question is added to the user's favorite list and saved to internal storage.
 Normal Execution Path:|1. User invokes UC14
 ||2. Favorite list is saved to internal storage.
-Exception Path :|4.Memory in internal storage is full.
-||4.1 Error message "Internal memory is full" is printed.
+Exception Path :|2.Memory in internal storage is full.
+||2.1 Error message "Internal memory is full" is printed.
 Test Case:| [TC#19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc19)
 
 ####UC16
@@ -385,28 +385,28 @@ Exception Path:| 2. There are no posted questions
 Test Case:| [TC#24](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc24)
 
 ####UC22
+Name:|Push comments, questions and answers when connected
 |---|---|
-Use case name:|Push comments, questions and answers when connected
 Triggering event:| System gets connection to the server
 Brief description:|When the system detects connection to the server, the System pushes comments, questions and answers when connected
 Actors:| System
 Input:| Server connection
 Output:| Updated set of questions, answers, and comments
-Normal Execution Path|1. User adds questions, answers, and/or comments that is stored locally until connection to server occurs.
+Normal Execution Path:|1. User adds questions, answers, and/or comments that is stored locally until connection to server occurs.
 ||2. System continually checks connection to server.
 ||3. If System is connected, questions, answers, and comments are pushed to the server
 Exception Path:| None. If no connection to Server, data is stored locally, by default.
 Test|N/A
 
 ####UC23
+Name:|View "to-read" questions
 |---|---|
-Use case name:|View "to-read" questions
 Triggering event:| Author wants to view the questions they have marked to read later
 Brief description:| Allows Author to view their previously posted questions separate from other questions
 Actors:| Author
 Input:| Actor tells system to view saved questions 
 Output:| Saved questions from device memory is loaded on to the screen
-Normal Execution Path|1. User clicks on User Home icon from Main Screen
+Normal Execution Path:|1. User clicks on User Home icon from Main Screen
 ||2. System loads User Home Menu
 ||3. User selects "To Read" from the User Home Menu
 ||4. System loads the list of "to-read" questions
@@ -414,18 +414,18 @@ Exception Path:| 2. There are no "to-read" questions
 ||2.1 Nothing displayed in the ListView||
 Test Case:| [TC#25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
 
-####UC23
+####UC24
+Name:|Save "to-read" questions
 |---|---|
-Use case name:|View "to-read" questions
 Triggering event:| Author wants to view the questions they have marked to read later
 Brief description:| Allows Author to view their previously posted questions separate from other questions
 Actors:| Author
 Input:| Actor tells system to view saved questions 
 Output:| Saved questions from device memory is loaded on to the screen
-Normal Execution Path|1. User clicks on User Home icon from Main Screen
-||2. System loads User Home Menu
-||3. User selects "To Read" from the User Home Menu
-||4. System loads the list of "to-read" questions
-Exception Path:| 2. There are no "to-read" questions
-||2.1 Nothing displayed in the ListView||
+Normal Execution Path:|1. User long-clicks on a question from the Main Screen
+||2. System asks the user if they wish to save question "to-read"
+||3. User selects "OK" from the dialog prompt
+||4. System saves the question to local "to-read" file
+Exception Path:| 4. Memory in internal storage is full.
+||4.1 Error message "Internal memory is full" is printed.|
 Test Case:|
