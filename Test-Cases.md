@@ -688,3 +688,127 @@ Tests Associated: [DataManagerTest](https://github.com/CMPUT301F14T03/lotsofcodi
 
 
 ***
+### **Test case ID: TC#30**
+
+**Test case name**: Search by keyword
+
+**Preconditions**: 
+* Question(s) must exist
+* Must be connected to the server
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: View question list
+2|Enter search word.
+
+**Postconditions**: 
+
+1.It must be verified that the list of questions displayed contains the search word in the question subject.
+2.It must be verified that if there are no questions with the search word, the MainAcivity should be blank.
+
+
+***
+### **Test case ID: TC#31**
+
+**Test case name**: Attach a picture to a question.
+
+**Preconditions**: 
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: View question list
+2|Create Question
+3|Select picture to display
+
+**Postconditions**: 
+
+1.It must be verified that the picture is properly displayed in the ViewQuestion screen and is the same picure selected by the user.
+2.It must be verified that if the picture is successfully posted, the size is less than or equal to 64KB.
+3.It must be verified that the question is updated in file and in the server.
+
+***
+### **Test case ID: TC#32**
+
+**Test case name**: Attach a picture to a answer.
+
+**Preconditions**: 
+* Question(s) must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Scree: Create Answer
+3|Select picture to display
+
+**Postconditions**: 
+
+1.It must be verified that the picture is properly displayed in the ViewQuestion screen and is the same picure selected by the user.
+2.It must be verified that if the picture is successfully posted, the size is less than or equal to 64KB.
+3.It must be verified that the question an answer is updated in file and in the server.
+
+
+***
+### **Test case ID: TC#33**
+
+**Test case name**: Pull questions from server.
+
+**Preconditions**: 
+*Must be connected to the server
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select option to sync
+
+**Postconditions**: 
+
+1.It must be verified that the questions in the server that were not displayed prior to syncing is now displayed in the MainActivity Screen.
+2.It must be verified that if questions saved locally were changed prior to syncing are now also updated locally.
+
+
+***
+### **Test case ID: TC#34**
+
+**Test case name**: Push questions from server.
+
+**Preconditions**: 
+*Must be connected to the server
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select option to sync
+
+**Postconditions**: 
+
+1.It must be verified that the questions changed locally are now saved in the server.
+
+
+***
+### **Test case ID: TC#34**
+
+**Test case name**: Save question to cache.
+
+**Preconditions**: 
+* Question must exist
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+
+**Postconditions**: 
+
+1.It must be verified that the question is added to the "read" list of questions.
+2.It must be verified that the question is saved locally.
+
+***
