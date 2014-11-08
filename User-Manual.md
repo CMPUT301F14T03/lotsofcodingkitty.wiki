@@ -56,9 +56,13 @@ If you wish to clarify or add information to a question or answer, you can add a
 
 ###Viewing cached, favs, to-read questions:
 
-###View my written questions:
+To read questions that you've viewed before, favorited, or saved as "to-read":
 
-###View my written answers:
+1. Click the "User Home" icon in the main menu. The icon is shaped like a ball person.
+2. You are taken to "User Home" where a selection of categories are presented. 
+3. Select either Favorited, Cached (viewed), To-read, and My Questions (questions you've authored).
 
+## COMING SOON
 
+## Search stuff, Filter stuff, server stuff
 Checking your connection: <-- may not need this depending on how we implement the sync
