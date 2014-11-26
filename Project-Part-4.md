@@ -11,4 +11,4 @@ User Manual
 
 Application Source Code
 
-J-Unit Tests
+[J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)
