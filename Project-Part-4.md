@@ -1,16 +1,9 @@
-Use Case Progress
-
+Use Case Progress 
 * [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Descriptions-%28Part-4%29)
-* Test Cases
-
-UML
-
-Release Plan (Gantt Chart)
-
-User Manual
-
-[Application Source Code](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03app/src/ca/ualberta/cs/cmput301t03app)
-
-[J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)
-
+* Test Cases 
+UML 
+Release Plan (Gantt Chart) 
+User Manual 
+[Application Source Code](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03app/src/ca/ualberta/cs/cmput301t03app) 
+[J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src) 
 [Refactoring](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Refactoring)
