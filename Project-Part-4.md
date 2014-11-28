@@ -1,4 +1,4 @@
-Use Case Progress 
+Use Case Progress[https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress] 
 * [Use Case Description](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Descriptions-%28Part-4%29)
 * Test Cases  
 
