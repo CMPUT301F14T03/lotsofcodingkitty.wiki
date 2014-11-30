@@ -2,12 +2,17 @@ JDeodorant was used to get the following refactoring suggestions. The "Status" c
 
 
 ### Feature Envy  
-|RFID#|Type|Method Name|Source Entity|Target Entity|Status|
+|RFID#|Type|Method Name|Source Class|Target Class|Status|
 |----|----|----|----|----|---|
-|RF#1|Move Method|getCity|PostController|GeoLocationTracker|Accepted| 
+|1|Move Method|getCity()|PostController|GeoLocationTracker|Accepted| 
 
 ### God Class  
-|RFID#|Source Class|Re-factored Class|Status|
-|----|----|----|----|
-|RF#2|Answer|N/A|Rejected. Calls for extraction of addComment() method, the Answer object uses to add Comment objects to its Comment list; calls for extraction of upRating() method, which the Answer object uses to increment its Rating attribute.|
+|RFID#|Type|Method Name|Source Class|Target Class|Status|
+|----|----|----|----|----|----|
+|2|Extract Class|upRating()|Answer|N/A|Rejected. Answer model calls upRating() method in order to increment its Rating attribute.|
+|3|Extract Class|addComment(Comment)|Answer|N/A|Rejected.  Answer model calls addComment(Comment) method in order to add a Comment object to the Answer model's ArrayList<Comment> attribute, which keeps track of which Comment object belongs to the Answer object.|
 
+### Type Checking
+|RFID#|Type|Method Name|Source Class|Target Class|Status|
+|----|----|----|----|----|----|
+|4|Replace Type Code with State/Strategy|sortQuestions(int)|PostController|PostController|Accepted|
