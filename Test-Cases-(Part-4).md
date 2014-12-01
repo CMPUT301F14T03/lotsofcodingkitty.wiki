@@ -474,7 +474,7 @@
 |Step|User|
 |---|---|
 1|UserListActivity Screen: Select Question
-2|ViewQuestion Screen: Answer
+2|ViewQuestion Screen: Select Answer
 3|ViewComment Screen: Create comment
 5|Type in comment details:
 ||*Text Body = "How can you not know?"
@@ -919,3 +919,87 @@
 **Test Associated**:   
 [DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)   
 [UserListsUITest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/UserListsUITest.java)
+
+***
+### **Test case ID: TC#38**
+
+**Test case name**: Add location to question with GPS
+
+**Preconditions**:  
+
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Create Question
+3|Choose to include location
+5|View question in MainActivity Screen.
+
+**Postconditions**:  
+1. It must be verified that the question got the correct location.
+
+
+***
+### **Test case ID: TC#39**
+
+**Test case name**: Add location to question by setting location.
+
+**Preconditions**:  
+
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Create Question
+3|Choose to include location
+||Set city name
+5|View question in MainActivity Screen.
+
+**Postconditions**:  
+1. It must be verified that the city name entered is the same as the city name displayed.
+
+
+***
+
+### **Test case ID: TC#40**
+
+**Test case name**: Add location to question with GPS
+
+**Preconditions**:  
+
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Create Answer
+3|Choose to include location
+5|View answer in ViewQuestion Screen.
+
+**Postconditions**:  
+1. It must be verified that the answer got the correct location.
+
+
+***
+### **Test case ID: TC#41**
+
+**Test case name**: Add location to question by setting location.
+
+**Preconditions**:  
+
+
+**Flow**:
+
+|Step|User|
+|---|---|
+1|MainActivity Screen: Select Question
+2|ViewQuestion Screen: Create Answer
+3|Choose to include location
+||Set city name
+5|View answer in ViewQuestion Screen.
+
+**Postconditions**:  
+1. It must be verified that the city name entered is the same as the city name displayed.
