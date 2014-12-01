@@ -460,6 +460,7 @@ Exception Path:|3 GPS is not turned on.
 ||4 No location is found
 ||4.1 System will display "Location not found"
 ||4.2 User can set his/her location by typing in the city name
+Test Case ID:|[TC#38](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases-%28Part-4%29#test-case-id-tc38) [TC#39](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases-%28Part-4%29#test-case-id-tc39)
 
 ####UC27
 Name:|Attach location to an answer.
@@ -479,3 +480,4 @@ Exception Path:|3 GPS is not turned on.
 ||4 No location is found
 ||4.1 System will display "Location not found"
 ||4.2 User can set his/her location by typing in the city name
+Test Case ID:|[TC#40](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases-%28Part-4%29#test-case-id-tc40) [TC#41](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases-%28Part-4%29#test-case-id-tc41)
