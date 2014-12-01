@@ -72,6 +72,7 @@ Normal Execution Path:|1. Actor invokes UC1
 ||5.1. Up votes score: from highest to lowest.
 ||5.2. Date : by most recent to oldest depending on timestamp of question
 ||5.3. Has pic : by those that most recently have been added and have a picture
+||5.4. Location: by those authors whose location is closest to the user
 Exception Path:|4. EP1
 ||4. EP2mount
 Test Description:| Tests if methods filter properly
