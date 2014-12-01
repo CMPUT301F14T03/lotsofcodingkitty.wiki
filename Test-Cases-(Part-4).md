@@ -939,6 +939,8 @@
 **Postconditions**:  
 1. It must be verified that the question got the correct location.
 
+NOTE: This must be tested manually with a real phone, and not automcatically with an emulator.
+
 
 ***
 ### **Test case ID: TC#39**
@@ -960,6 +962,7 @@
 **Postconditions**:  
 1. It must be verified that the city name entered is the same as the city name displayed.
 
+NOTE: This must be tested manually with a real phone, and not automcatically with an emulator.
 
 ***
 
@@ -982,6 +985,7 @@
 **Postconditions**:  
 1. It must be verified that the answer got the correct location.
 
+NOTE: This must be tested manually with a real phone, and not automcatically with an emulator.
 
 ***
 ### **Test case ID: TC#41**
@@ -1003,3 +1007,5 @@
 
 **Postconditions**:  
 1. It must be verified that the city name entered is the same as the city name displayed.
+
+NOTE: This must be tested manually with a real phone, and not automcatically with an emulator.
