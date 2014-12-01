@@ -26,7 +26,7 @@
     * [J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)
     * [Refactoring](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Refactoring)
     * [System Sequence Diagram](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Sample-System-Sequence-Diagram)
-    * [Power Testing]()
+    * [Power Testing](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Power-Testing)
 * [Meeting Notes](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Meetings-Home-Page)
 * [Memos/Reminders](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Memos-And-Reminders)
 * [Research](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Research)
