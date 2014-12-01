@@ -11,5 +11,5 @@
 [Power Testing](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Power-Testing)
 
 [Presentation Materials]
-*[Demo Video](https://www.youtube.com/watch?v=DnAPMiuQENY&list=UUWdLZLqIg4P9tORmICt1u1g)
-*[Presentation Slides](https://docs.google.com/a/ualberta.ca/presentation/d/1JFR_VbDe6XH-9AaAnuLlvWta02ibbKFyTPYXX27hCbQ/edit?usp=sharing)
+* [Demo Video](https://www.youtube.com/watch?v=DnAPMiuQENY&list=UUWdLZLqIg4P9tORmICt1u1g)
+* [Presentation Slides](https://docs.google.com/a/ualberta.ca/presentation/d/1JFR_VbDe6XH-9AaAnuLlvWta02ibbKFyTPYXX27hCbQ/edit?usp=sharing)
