@@ -59,9 +59,6 @@ Implementation of these use cases were attempted but are not complete.
 |Use Case Number | Test Case Number|
 |---|---|
 
-|| Note: This is not completely implemented because the server/Elastic search does not work at the moment
-
-
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#table-of-contents)
 
 ##Incomplete
