@@ -32,3 +32,7 @@ A **_Pull_** is the process in which a user gets information from the server or 
 A **_Push_** is the process in which an author sends questions, answers, and comments, written while offline, to the server once the author's device is able to connect to a network.
 
 **_User Home_** is where the user can access their local saved data such as favorites, cached questions and questions an author has written from the local device.
+
+**_Location_** is the GPS determined place on Earth where the user is posting from.  Also referred to as **_Geolocation_**
+
+ 
