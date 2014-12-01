@@ -851,8 +851,7 @@
 2. It must be verified that if questions saved locally were changed prior to syncing are now also updated locally.
 
 **Test Associated**:  
-[DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)  
-[MainActivity.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
+[PushPullTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PushPullTest.java)  
 
 ***
 ### **Test case ID: TC#35**
@@ -872,8 +871,7 @@
 1. It must be verified that the questions changed locally are now saved in the server.
 
 **Test Associated**:  
-[DataManagerTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/DataManagerTest.java)  
-[MainActivity.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/MainActivityUITest.java)
+[PushPullTest.java](https://github.com/CMPUT301F14T03/lotsofcodingkitty/blob/master/cmput301t03appTEST-test/src/PushPullTest.java)  
 
 ***
 ### **Test case ID: TC#36**
