@@ -1,6 +1,11 @@
 JDeodorant was used to get the following refactoring suggestions. The "Status" column indicates whether the suggestion was accepted or reject. All rejected suggestions provide a reason to why it was rejected.
-
-### Feature Envy  
+##Table Of Contents
+|Bad Smell|
+|------------|
+[Feature Envy](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Refactoring#feature-envy)|
+[God Class](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Refactoring#god-class)|
+[Type Checking](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Refactoring#type-checking)|
+## Feature Envy  
 |RFID#|Type|Method Name|Source Class|Target Class|Status|
 |----|----|----|----|----|---|
 |1|Move Method|getCity()|PostController|GeoLocationTracker|Accepted| 
@@ -11,7 +16,7 @@ JDeodorant was used to get the following refactoring suggestions. The "Status" c
 
 
 
-### God Class  
+## God Class  
 |RFID#|Type|Method Name|Source Class|Target Class|Status|
 |----|----|----|----|----|----|
 |2|Extract Class|upRating()|Answer|N/A|Rejected. Answer model calls upRating() method in order to increment its Rating attribute.|
@@ -19,7 +24,7 @@ JDeodorant was used to get the following refactoring suggestions. The "Status" c
 |9|Extract Class|addAnswer(...)|Question|N/A|Rejected.  Question model calls addAnswer(...) method in order to add an Answer object to the Question model's ArrayList<Answer> attribute, which keeps track of which Answer object belongs to the Question object.|
 |10|Extract Class|setAnswerAdapter()|ViewQuestion|N/A|Rejected.  This method is used to set this view's adapter, which contains all the XML elements used to graphically convey the attributes of the Answer object.|
 
-### Type Checking
+## Type Checking
 |RFID#|Type|Method Name|Source Class|Target Class|Status|
 |----|----|----|----|----|----|
 |4|Replace Type Code with State/Strategy|sortQuestions(...)|PostController|PostController|Accepted|
