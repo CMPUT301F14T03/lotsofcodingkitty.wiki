@@ -8,3 +8,4 @@
 [J-Unit Tests](https://github.com/CMPUT301F14T03/lotsofcodingkitty/tree/master/cmput301t03appTEST-test/src)  
 [Refactoring](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Refactoring)  
 [System Sequence Diagram](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Sample-System-Sequence-Diagram)
+[Power Testing]()
