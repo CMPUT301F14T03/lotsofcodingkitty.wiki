@@ -41,6 +41,15 @@ This use cases are completed and have corresponding test cases.
 |[Use Case 23](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc23)| [Test Case 25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc25)
 |[Use Case 24](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc24)| [Test Case 37](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc37)
 |[Use Case 25](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc25)| [Test Case 36](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc36)
+|[Use Case 1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc1) |[Test Case 1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)
+|[Use Case 4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc4) |[Test Case 28](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc28)
+||[Test Case 29](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc29)
+||[Test Case 30](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc30)
+|[Use Case 9](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc9) |[Test Case 31](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc31)
+|[Use Case 17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc17) |[Test Case 32](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc32)
+|[Use Case 18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc18) |[Test Case 33](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc33)
+|[Use Case 19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc19) |[Test Case 34](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc34)
+|[Use Case 22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc22) |[Test Case 35](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc35)
 
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#table-of-contents)
 
@@ -49,7 +58,7 @@ Implementation of these use cases were attempted but are not complete.
 
 |Use Case Number | Test Case Number|
 |---|---|
-|[Use Case 1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc1) |[Test Case 1](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc1)
+
 || Note: This is not completely implemented because the server/Elastic search does not work at the moment
 
 
@@ -60,13 +69,6 @@ These use cases were not attempted at all.  Code for these use cases are mostly 
 
 |Use Case Number | Test Case Number|
 |---|---|
-|[Use Case 4](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc4) |[Test Case 28](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc28)
-||[Test Case 29](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc29)
-||[Test Case 30](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc30)
-|[Use Case 9](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc9) |[Test Case 31](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc31)
-|[Use Case 17](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc17) |[Test Case 32](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc32)
-|[Use Case 18](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc18) |[Test Case 33](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc33)
-|[Use Case 19](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc19) |[Test Case 34](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc34)
-|[Use Case 22](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-(Part-3)#uc22) |[Test Case 35](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Test-Cases#test-case-id-tc35)
+
 
 [Return to top](https://github.com/CMPUT301F14T03/lotsofcodingkitty/wiki/Use-Case-Progress#table-of-contents)
